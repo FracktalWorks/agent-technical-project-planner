@@ -1,0 +1,91 @@
+{
+  "query": "n8n Activepieces Windmill Trigger.dev 2026 workflow automation self-hosted",
+  "mode": "search",
+  "total_results": 75,
+  "results": [
+    {
+      "title": "[REVIEW] I tried n8n, Automatisch and Activepieces",
+      "url": "https://www.reddit.com/r/selfhosted/comments/163vmtt/review_i_tried_n8n_automatisch_and_activepieces/",
+      "snippet": "n8n is the self-hostable Automator tool I'd recommend out of the three I compared. Activepieces and Automatisch. I was able to handle my use case perfectly ...",
+      "position": 1,
+      "source": "50+ comments · 2 years ago"
+    },
+    {
+      "title": "Trigger.dev vs n8n",
+      "url": "https://trigger.dev/vs/n8n",
+      "snippet": "n8n is used by teams ranging from solo operators automating CRM workflows to enterprises running internal tooling. It can be self-hosted or run ...",
+      "position": 2,
+      "source": "https://trigger.dev › n8n"
+    },
+    {
+      "title": "4 Best Self‑hosted Alternatives to Make or n8n with AI ...",
+      "url": "https://www.activepieces.com/blog/4-best-self-hosted-alternatives-to-make-or-n8n-with-ai-features",
+      "snippet": "Windmill.dev is a new self-hosted automation platform. It is designed as a developer-first automation tool, requiring scripting to create ...",
+      "position": 3,
+      "source": "https://www.activepieces.com › blog › 4-best-self-hoste..."
+    },
+    {
+      "title": "n8n vs Activepieces vs Windmill — Open Source Automation",
+      "url": "https://www.booleanbeyond.com/en/insights/n8n-vs-activepieces-vs-windmill-open-source-automation",
+      "snippet": "Comparing n8n, Activepieces, and Windmill for open-source workflow automation. Features, integrations, pricing, self-hosting, and when to choose each.",
+      "position": 4,
+      "source": "https://www.booleanbeyond.com › Home › Insights"
+    },
+    {
+      "title": "Workflow Automation Tools: Top 9 Picks",
+      "url": "https://www.stacksync.com/blog/workflow-automation-tools-guide",
+      "snippet": "Looking for the best workflow automation tools? Start with n8n or Activepieces for open-source ease, Windmill for developer-first speed, ...",
+      "position": 5,
+      "source": "https://www.stacksync.com › blog › workflow-automati..."
+    },
+    {
+      "title": "n8n vs Activepieces: Best Self-Hosted Automation? [Review]",
+      "url": "https://n8nlab.io/blog/n8n-vs-activepieces-self-hosted-automation-comparison",
+      "snippet": "n8n (nodemation) is widely regarded as the most powerful n8n workflow automation tool in the self-hosted market. Launched in 2019, it pioneered ...",
+      "position": 6,
+      "source": "https://n8nlab.io › blog › n8n-vs-activepieces-self-hosted..."
+    },
+    {
+      "title": "Alternatives to Windmill",
+      "url": "https://www.windmill.dev/docs/compared_to/peers",
+      "snippet": "n8n only supports JavaScript and is not centered around organizing your scripts, it is mostly around building workflows with pre-made integrations and inlined ...",
+      "position": 7,
+      "source": "https://www.windmill.dev › docs › compared_to › peers"
+    },
+    {
+      "title": "FREE ActivePieces AI Automation Zapier Make.com & n8n ...",
+      "url": "https://www.youtube.com/watch?v=dVsJdyg7yOY",
+      "snippet": "Active Pieces an automation software that's AI first no code and open source I'm going to walk you through step-by-step you can host it locally.",
+      "position": 8,
+      "source": "5.6K+ views · 1 year ago"
+    },
+    {
+      "title": "Top 10 Open-Source Automation Tools for Enterprise (2026)",
+      "url": "https://agent.nexus/blog/top-10-open-source-automation-tools",
+      "snippet": "Workflow builders (n8n, Activepieces, Automatisch): Visual, trigger-action tools. Connect apps, route data, automate repetitive SaaS workflows.",
+      "position": 9,
+      "source": "https://agent.nexus › Blog"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the difference between n8n and Activepieces?",
+      "snippet": "n8n: n8n workflows can handle complex logic and heavy API calls, but performance can sometimes vary depending on the server setup, plugin usage, or size of the node tree. Execution is powerful but may feel sluggish in larger flows. Activepieces: Activepieces, on the other hand, is optimized for speed and simplicity."
+    },
+    {
+      "question": "Is n8n free for workflow automation?",
+      "snippet": "Unlike other tools that charge per step or user, n8n lets you build freely and only pay when a workflow runs from start to finish."
+    },
+    {
+      "question": "Is Activepieces better than Make (Integromat)?",
+      "snippet": "Is Activepieces better than Make (Integromat)? Activepieces is often a better choice if you want open-source automation, AI integrations, and full control through self-hosting. Make is for visual workflows, but Activepieces gives teams more flexibility and customization as automation grows."
+    },
+    {
+      "question": "Is Activepieces free to use?",
+      "snippet": "Activepieces offers two pricing models. The cloud version includes a free plan with 1,000 tasks/month, a Plus plan at $25/month with unlimited tasks, a Business plan at $150/month with advanced team features, and an Embed plan at $800/month for SaaS product integration."
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:26:51.105412",
+  "cached_at": "2026-05-25T15:26:51.105650"
+}

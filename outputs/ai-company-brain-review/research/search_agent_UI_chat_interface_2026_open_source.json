@@ -1,0 +1,81 @@
+{
+  "query": "agent UI chat interface 2026 open source CopilotKit AssistantUI OpenWebUI",
+  "mode": "search",
+  "total_results": 375,
+  "results": [
+    {
+      "title": "The Complete Guide to Generative UI Frameworks in 2026",
+      "url": "https://medium.com/@akshaychame2/the-complete-guide-to-generative-ui-frameworks-in-2026-fde71c4fa8cc",
+      "snippet": "CopilotKit. The most mature open-source framework for in-app AI copilots. CopilotKit positions itself as “the Agentic Application Framework” and ...",
+      "position": 1,
+      "source": "50+ likes · 4 months ago"
+    },
+    {
+      "title": "CopilotKit",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "snippet": "CopilotKit is a best-in-class SDK for building full-stack agentic applications, Generative UI, and chat applications. We are the company behind the AG-UI ...",
+      "position": 2,
+      "source": "https://github.com › CopilotKit › CopilotKit"
+    },
+    {
+      "title": "AG-UI Protocol: Bridging Agents to Any Front End | Blog",
+      "url": "https://www.copilotkit.ai/blog/ag-ui-protocol-bridging-agents-to-any-front-end",
+      "snippet": "AG-UI (Agent–User Interaction) is the general-purpose, bi-directional connection between a user-facing application and any agentic backend.",
+      "position": 3,
+      "source": "https://www.copilotkit.ai › blog › ag-ui-protocol-bridgin..."
+    },
+    {
+      "title": "How to create a web interface for my agent : r/LangChain",
+      "url": "https://www.reddit.com/r/LangChain/comments/1jqnfw9/how_to_create_a_web_interface_for_my_agent/",
+      "snippet": "Hi, new to building agents. I have built a few basic agents. But that is mostly CLI-based.I want to build a chatbot around it. There are a few requirements ...",
+      "position": 4,
+      "source": "7 comments · 1 year ago"
+    },
+    {
+      "title": "Introducing Agent Chat UI",
+      "url": "https://www.youtube.com/watch?v=lInrwVnZ83o",
+      "snippet": "This is a react and beat application we've built to allow anyone to connect to their Lang graph or any Lang graph deployment.",
+      "position": 5,
+      "source": "84.6K+ views · 1 year ago"
+    },
+    {
+      "title": "assistant-ui — React Chat UI for AI Apps",
+      "url": "https://www.assistant-ui.com/",
+      "snippet": "Open-source React components and runtimes for building AI chat — ChatGPT-style UIs, copilots, and agents in TypeScript with streaming, tools, ...",
+      "position": 6,
+      "source": "https://www.assistant-ui.com"
+    },
+    {
+      "title": "Easily Build a UI for Your AI Agent in Minutes (LangGraph ...",
+      "url": "https://dev.to/copilotkit/easily-build-a-ui-for-your-langgraph-ai-agent-in-minutes-with-copilotkit-1khj",
+      "snippet": "In this article, you will learn how to build an agent-native research canvas app that combines human-in-the-loop capabilities using Langraph, CopilotKit, and ...",
+      "position": 7,
+      "source": "https://dev.to › copilotkit › easily-build-a-ui-for-your-la..."
+    },
+    {
+      "title": "assistant-ui: Open Source React.js Library for AI Chat",
+      "url": "https://www.ycombinator.com/companies/assistant-ui",
+      "snippet": "assistant-ui helps frontend developers add AI chat to their apps. Our product is used by several dozen companies, like LangChain, Stack AI, Browser Use, and ...",
+      "position": 8,
+      "source": "https://www.ycombinator.com › companies › assistant-ui"
+    },
+    {
+      "title": "CopilotKit: Building AI Assistants That Actually Live Inside ...",
+      "url": "https://pub.towardsai.net/copilotkit-building-ai-assistants-that-actually-live-inside-your-app-c4c050a8c6d4",
+      "snippet": "CopilotKit implements the AG-UI (Agent-User Interaction) protocol ... The Open Source Angle. MIT licensed, fully open source. You can ...",
+      "position": 9,
+      "source": "https://pub.towardsai.net › copilotkit-building-ai-assista..."
+    },
+    {
+      "title": "7 Best UI Frameworks for AI Agents (2026 Guide) | Fastio",
+      "url": "https://fast.io/resources/best-ui-frameworks-ai-agents/",
+      "snippet": "7 UI frameworks tested for AI agent interfaces. Chainlit, Streamlit, Vercel AI SDK, and more ranked by streaming support and developer experience.",
+      "position": 10,
+      "source": "https://fast.io › Resources"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:16.094692",
+  "cached_at": "2026-05-25T15:43:16.094938"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "technical-project-planner",
+  "description": "Technical project planning agent for hardware-software, multi-disciplinary systems engineering. Produces three research-backed deliverables: (1) technical feasibility reports surveying state-of-the-art papers, projects and products; (2) high-level product requirements documents (PRD) + systems engineering plans with architecture; (3) detailed project plans with WBS, Gantt charts, risk registers and references. Trigger on: feasibility study, prior art, state of the art, PRD, system architecture, requirements, work breakdown structure, Gantt chart, risk register, project plan, technology trade study.",
+  "version": "0.2.0",
+  "skill_repos": [],
+  "integrations": [],
+  "optional_integrations": [
+    "serpapi",
+    "anthropic",
+    "openai"
+  ],
+  "tags": [
+    "engineering",
+    "systems-engineering",
+    "project-planning",
+    "research",
+    "feasibility"
+  ],
+  "tool_scope": [
+    "web_search",
+    "fetch_page",
+    "write_artifact",
+    "manage_todo_list",
+    "ask_user",
+    "save_note",
+    "recall_notes"
+  ],
+  "max_mutation_attempts": 1,
+  "mcp_servers": {},
+  "icon": "ClipboardList",
+  "category": "engineering",
+  "webhook_routes": []
+}

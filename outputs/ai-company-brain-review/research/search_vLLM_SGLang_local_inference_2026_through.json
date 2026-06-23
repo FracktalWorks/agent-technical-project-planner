@@ -1,0 +1,74 @@
+{
+  "query": "vLLM SGLang local inference 2026 throughput agents",
+  "mode": "search",
+  "total_results": 108,
+  "results": [
+    {
+      "title": "SGLang vs vLLM: Complete LLM Inference Engine ...",
+      "url": "https://localaimaster.com/blog/sglang-vs-vllm-comparison",
+      "snippet": "SGLang vs vLLM technical comparison. Benchmarks show SGLang 29% faster. RadixAttention vs PagedAttention, installation, ...",
+      "position": 1,
+      "source": "https://localaimaster.com › Blog"
+    },
+    {
+      "title": "LLM Frameworks: vLLM vs SGLang GPU Memory Efficiency",
+      "url": "https://www.linkedin.com/posts/emi-andere_vllm-and-sglang-are-the-two-dominant-llm-activity-7424304395225432064-gEBE",
+      "snippet": "Recent benchmarks show SGLang maintains a throughput advantage over vLLM ... AirCELA is a high-performance inference engine that bypasses the ...",
+      "position": 2,
+      "source": "310+ reactions · 3 months ago"
+    },
+    {
+      "title": "vLLM vs SGLang: Which Inference Engine Should You Use ...",
+      "url": "https://www.yottalabs.ai/post/vllm-vs-sglang-which-inference-engine-should-you-use-in-2026",
+      "snippet": "vLLM is optimized for efficiency and throughput at scale. SGLang is optimized for structured reasoning and agent-based workflows.In 2026 ...",
+      "position": 3,
+      "source": "https://www.yottalabs.ai › post › vllm-vs-sglang-which-..."
+    },
+    {
+      "title": "vLLM vs TensorRT-LLM vs SGLang: H100 Benchmarks ...",
+      "url": "https://www.spheron.network/blog/vllm-vs-tensorrt-llm-vs-sglang-benchmarks/",
+      "snippet": "vLLM, TensorRT-LLM, and SGLang are the three engines that matter for production LLM inference in 2026, and they make very different tradeoffs.",
+      "position": 4,
+      "source": "https://www.spheron.network › Blog"
+    },
+    {
+      "title": "a comparison of Ollama, vLLM, SGLang and TensorRT-LLM",
+      "url": "https://medium.com/ordina-data/choosing-your-llm-framework-a-comparison-of-ollama-vllm-sglang-and-tensorrt-llm-e0cb4a0d1cb8",
+      "snippet": "SGLang: vLLM's faster brother. The same organization that has developed vLLM has later developed another LLM inference framework: SGLang. The ...",
+      "position": 5,
+      "source": "40+ likes · 9 months ago"
+    },
+    {
+      "title": "vllm-project/vllm: A high-throughput and memory-efficient ...",
+      "url": "https://github.com/vllm-project/vllm",
+      "snippet": "vLLM is a fast and easy-to-use library for LLM inference and serving. Originally developed in the Sky Computing Lab at UC Berkeley.",
+      "position": 6,
+      "source": "https://github.com › vllm-project › vllm"
+    },
+    {
+      "title": "SGLang vs vLLM on H200: Which one do you prefer ...",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1odp8pe/sglang_vs_vllm_on_h200_which_one_do_you_prefer/",
+      "snippet": "I ran both SGLang and vLLM on Qwen3-Coder-30B with NVIDIA H200 and 500GB memory. Here are the numbers: * TTFT (Time to First Token): SGLang 2333ms ...",
+      "position": 7,
+      "source": "30+ comments · 7 months ago"
+    },
+    {
+      "title": "Ollama vs llama.cpp vs vLLM vs TGI vs SGLang",
+      "url": "https://sesamedisk.com/local-inference-engines-2026-comparison/",
+      "snippet": "Discover the top local inference engines for large language models in 2026, comparing Ollama, llama.cpp, vLLM, TGI, and SGLang to help you ...",
+      "position": 8,
+      "source": "https://sesamedisk.com › Blog"
+    },
+    {
+      "title": "vLLM docs",
+      "url": "https://docs.vllm.ai/en/latest/",
+      "snippet": "High-throughput serving with various decoding algorithms, including parallel sampling, beam search, and more; Tensor, pipeline, data, expert, and context ...",
+      "position": 9,
+      "source": "https://docs.vllm.ai › latest"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:35.653264",
+  "cached_at": "2026-05-25T15:25:35.653466"
+}

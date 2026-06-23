@@ -1,0 +1,297 @@
+{
+  "topic": "high altitude balloon communication relay IoT sensor data mule",
+  "searched_at": "2026-06-22T20:44:10.262951",
+  "year_range": null,
+  "sources": "all",
+  "total_found": 30,
+  "unique_papers": 29,
+  "papers": [
+    {
+      "source": "google_scholar",
+      "id": "vFUe0Ij7NiMJ",
+      "title": "Emerging UAV technology for disaster detection, mitigation, response, and preparedness",
+      "authors": [
+        "A Khan",
+        "S Gupta",
+        "SK Gupta"
+      ],
+      "year": 2022,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 of a Low Altitude Platform (LAP)/High Altitude Platform (HAP) in \u2026 It is used to collect data, transmit data to other IoT modules or \u2026 -sensors Using a UAV as a data mule to gather data in a \u2026",
+      "citation_count": 394,
+      "venue": "A Khan, S Gupta, SK Gupta - Journal of Field Robotics, 2022 - Wiley Online Library",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/rob.22075",
+      "publication_date": null,
+      "relevance_score": 31.965970956264602
+    },
+    {
+      "source": "google_scholar",
+      "id": "SHcZdljFpBEJ",
+      "title": "A key 6G challenge and opportunity\u2014Connecting the base of the pyramid: A survey on rural connectivity",
+      "authors": [
+        "E Yaacoub",
+        "MS Alouini"
+      ],
+      "year": 2020,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 the measurements from IoT sensors and relay them to the \u2026 Pioneering work using buses as \u201cdata mules\u201d to carry data in \u2026 Since these devices hover at a higher altitude, they are less \u2026",
+      "citation_count": 514,
+      "venue": "E Yaacoub, MS Alouini - Proceedings of the IEEE, 2020 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/9042251/",
+      "publication_date": null,
+      "relevance_score": 31.118072290411913
+    },
+    {
+      "source": "google_scholar",
+      "id": "eQpB0dmDzwYJ",
+      "title": "Airborne communication networks: A survey",
+      "authors": [
+        "X Cao",
+        "P Yang",
+        "M Alzenad",
+        "X Xi",
+        "D Wu"
+      ],
+      "year": 2018,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 with transceivers and sensors, to build communication access \u2026 of various types of highaltitude airborne platforms and have \u2026 networking, communication relays, and data mules, in \u2026",
+      "citation_count": 413,
+      "venue": "X Cao, P Yang, M Alzenad, X Xi, D Wu\u2026 - \u2026 in Communications, 2018 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/8438489/",
+      "publication_date": null,
+      "relevance_score": 28.17000341120899
+    },
+    {
+      "source": "google_scholar",
+      "id": "dRb7KTS4vYMJ",
+      "title": "Unmanned aerial vehicles for disaster management",
+      "authors": [
+        "C Luo",
+        "W Miao",
+        "H Ullah",
+        "S McClean",
+        "G Parr"
+      ],
+      "year": 2018,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 : balloons deployed by Google at the high altitude around 18 \u2026 used as communication relays to bridge communication in \u2026 a data mule that moves across the network to collect data from \u2026",
+      "citation_count": 129,
+      "venue": "C Luo, W Miao, H Ullah, S McClean, G Parr\u2026 - \u2026 based on sensor \u2026, 2018 - Springer",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-13-0992-2_7",
+      "publication_date": null,
+      "relevance_score": 23.13943352306837
+    },
+    {
+      "source": "google_scholar",
+      "id": "dN_rwX-XSWQJ",
+      "title": "Drone services: issues in drones for location-based services from human-drone interaction to information processing",
+      "authors": [
+        "M Alwateer",
+        "SW Loke",
+        "AM Zuchowicz"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 in data management and airborne Internet-of-Things (IoT) \u2026 of data mules where drones are used to fly near to sensor \u2026 primarily in cloud data centres), communication (rather than \u2026",
+      "citation_count": 95,
+      "venue": "M Alwateer, SW Loke, AM Zuchowicz - \u2026 of Location Based Services, 2019 - Taylor & Francis",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/17489725.2018.1564845",
+      "publication_date": null,
+      "relevance_score": 22.822712330395685
+    },
+    {
+      "source": "google_scholar",
+      "id": "yafP3uzwmC8J",
+      "title": "Dynamic characterization of a high-altitude balloon during a flight campaign for the detection of ISM radio background in the stratosphere",
+      "authors": [
+        "M Gemignani",
+        "S Marcuccio"
+      ],
+      "year": 2021,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 is especially appealing for Internet of Things (IoT) applications [2], \u2026 is only activated at landing, using a relay controlled by a \u2026 the collection of dynamic data using inertial sensors of better \u2026",
+      "citation_count": 30,
+      "venue": "M Gemignani, S Marcuccio - Aerospace, 2021 - mdpi.com",
+      "url": "https://www.mdpi.com/2226-4310/8/1/21",
+      "publication_date": null,
+      "relevance_score": 19.913616938342727
+    },
+    {
+      "source": "google_scholar",
+      "id": "i3quk5PAmd8J",
+      "title": "Internet of Things (IoT) and cloud computing enabled disaster management",
+      "authors": [
+        "R Gaire",
+        "C Sriharsha",
+        "D Puthal",
+        "H Wijaya",
+        "J Kim"
+      ],
+      "year": 2020,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 As a part of the framework, we conceptualise TSN over DTNs through a mule transport layer \u2026 through High Altitude Aeronautical Platform Stations (HAAPS) for radio relay capabilities [23\u2026",
+      "citation_count": 33,
+      "venue": "R Gaire, C Sriharsha, D Puthal, H Wijaya, J Kim\u2026 - \u2026 and Internet of Things, 2020 - Springer",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-43795-4_12",
+      "publication_date": null,
+      "relevance_score": 19.31478917042255
+    },
+    {
+      "source": "google_scholar",
+      "id": "EAlqykHDvq8J",
+      "title": "Heterogeneous wireless IoT architecture for natural disaster monitorization",
+      "authors": [
+        "J Porte",
+        "A Briones",
+        "JM Maso",
+        "C Pares"
+      ],
+      "year": 2020,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 , satellite communications, and mini-HAPs (High Altitude \u2026 to relay messages to disconnected parts of the network, enforced routing solutions such as message ferries and data mules can \u2026",
+      "citation_count": 27,
+      "venue": "J Porte, A Briones, JM Maso, C Pares\u2026 - \u2026 Communications and \u2026, 2020 - Springer",
+      "url": "https://link.springer.com/article/10.1186/s13638-020-01793-3",
+      "publication_date": null,
+      "relevance_score": 18.471580313422194
+    },
+    {
+      "source": "google_scholar",
+      "id": "1SF7enG-tZoJ",
+      "title": "Dynamic speed control of unmanned aerial vehicles for data collection under internet of things",
+      "authors": [
+        "Q Pan",
+        "X Wen",
+        "Z Lu",
+        "L Li",
+        "W Jing"
+      ],
+      "year": 2018,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 Furthermore, the high altitude of UAVs can enable line-of-sight (LoS) communication links to the \u2026 a good solution for the data mule scheduling (DMS) problem. In Ref. [27], a cooperative \u2026",
+      "citation_count": 40,
+      "venue": "Q Pan, X Wen, Z Lu, L Li, W Jing - Sensors, 2018 - mdpi.com",
+      "url": "https://www.mdpi.com/1424-8220/18/11/3951",
+      "publication_date": null,
+      "relevance_score": 18.127838567197355
+    },
+    {
+      "source": "google_scholar",
+      "id": "R9K4n4q4IPwJ",
+      "title": "A key 6G challenge and opportunity--connecting the remaining 4 billions: a survey on rural connectivity",
+      "authors": [
+        "E Yaacoub",
+        "MS Alouini"
+      ],
+      "year": 1906,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 Since these devices hover at higher altitude, they are less \u2026 from IoT sensors in farming applications, and relay them to 5G \u2026 Pioneering work using buses as \u201cdata mules\u201d to carry data in \u2026",
+      "citation_count": 51,
+      "venue": "E Yaacoub, MS Alouini - arXiv preprint arXiv:1906.11541, 2019 - arxiv.org",
+      "url": "https://arxiv.org/abs/1906.11541",
+      "publication_date": null,
+      "relevance_score": 17.16003343634799
+    },
+    {
+      "source": "crossref",
+      "id": "10.1109/comnetsat68601.2025.11324598",
+      "title": "High-Altitude Balloon (HAB) based Validation of CubeSat Communication Links for IoT Applications",
+      "authors": [
+        "Katakam Sowmyagiri",
+        "Erlapally Sai Prakash Goud",
+        "Sunnam Venkata Srikanth"
+      ],
+      "year": 2025,
+      "doi": "10.1109/comnetsat68601.2025.11324598",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 1,
+      "venue": "2025 IEEE International Conference on Communication, Networks and Satellite (COMNETSAT)",
+      "url": "https://doi.org/10.1109/comnetsat68601.2025.11324598",
+      "publication_date": null,
+      "relevance_score": 12.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "6UlN_b5EeBsJ",
+      "title": "Satellite assisted disrupted communications in OMNeT++: Experiments and IoT case study",
+      "authors": [
+        "G Koukis"
+      ],
+      "year": 2022,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 real measurements from sensors of the SmartSantander test-\u2026 We proceed with the cases of communication relays such as \u2026 as a \u201cdata mule\u201d, receiving, carrying, and delivering data from \u2026",
+      "citation_count": 2,
+      "venue": "G Koukis - arXiv preprint arXiv:2207.01436, 2022 - arxiv.org",
+      "url": "https://arxiv.org/abs/2207.01436",
+      "publication_date": null,
+      "relevance_score": 10.771212547196624
+    },
+    {
+      "source": "google_scholar",
+      "id": "ZF5E9sv7DWMJ",
+      "title": "Modeling and performance evaluation of DTN-integrated publish\u2013subscribe middleware for UAV-assisted IoT: MQTT vs DDS",
+      "authors": [
+        "A Mebarkia",
+        "B Almadani",
+        "F Aliyu"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 IoT sensors, a fleet of autonomous UAVs serving as mobile data mules, and a designated sink node responsible for data \u2026 data to the nearest UAV over a ZigBee link, while UAVs relay \u2026",
+      "citation_count": 0,
+      "venue": "A Mebarkia, B Almadani, F Aliyu - Computer Networks, 2026 - Elsevier",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1389128626004408",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "google_scholar",
+      "id": "FxA7-fmpSUgJ",
+      "title": "Satellite assisted disrupted communications in OMNeT++",
+      "authors": [
+        "G Koukis"
+      ],
+      "year": null,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 We conclude with an IoT Case Study in which we import real \u2026 We proceed with the cases of communication relays such as \u2026 as a \u201cdata mule\u201d, receiving, carrying, and delivering data from \u2026",
+      "citation_count": 0,
+      "venue": "G Koukis - repo.lib.duth.gr",
+      "url": "https://repo.lib.duth.gr/jspui/handle/123456789/15389",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "google_scholar",
+      "id": "gurVjqM1XhMJ",
+      "title": "Efficient data collection using aerial mobile sinks for delay tolerant wireless sensor networks",
+      "authors": [
+        "DI Adamou",
+        "V V\u00e8que",
+        "A Mouradian"
+      ],
+      "year": 2021,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 long-range communication between aircraft and sensors on land. Our \u2026 aircraft as opportunistic data MULES in WWA DTN. \u2026 We aim at finding a quite minimal set of relay nodes R \u2282 R. \u2026",
+      "citation_count": 2,
+      "venue": "DI Adamou, V V\u00e8que, A Mouradian\u2026 - 2021 13th IFIP \u2026, 2021 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/9618998/",
+      "publication_date": null,
+      "relevance_score": 9.771212547196624
+    }
+  ]
+}

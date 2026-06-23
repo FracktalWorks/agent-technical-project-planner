@@ -1,0 +1,98 @@
+{
+  "query": "MCP Model Context Protocol servers ClickUp Zoho Odoo 2026",
+  "mode": "search",
+  "total_results": 7650,
+  "results": [
+    {
+      "title": "ClickUp's MCP Server",
+      "url": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+      "snippet": "The Model Context Protocol (MCP) is a secure, standardized framework that lets external AI agents interact with ClickUp Workspace data—like tasks, lists, ...",
+      "position": 1,
+      "source": "https://developer.clickup.com › docs › connect-an-ai-assi..."
+    },
+    {
+      "title": "PipedreamHQ/awesome-mcp-servers",
+      "url": "https://github.com/PipedreamHQ/awesome-mcp-servers",
+      "snippet": "What is MCP? MCP is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations.",
+      "position": 2,
+      "source": "https://github.com › PipedreamHQ › awesome-mcp-servers"
+    },
+    {
+      "title": "What is Model Context Protocol (MCP)? A Guide for ...",
+      "url": "https://unified.to/blog/what_is_model_context_protocol_mcp_a_guide_for_product_managers",
+      "snippet": "An MCP server makes integrations available as permissioned tools (e.g. listCandidates , updateDeal , postMessage ) that an LLM can safely call.",
+      "position": 3,
+      "source": "https://unified.to › blog › what_is_model_context_prot..."
+    },
+    {
+      "title": "OpenAI MCP CRM Integration: HubSpot & Zoho Setup Guide",
+      "url": "https://www.digitalapplied.com/blog/openai-mcp-crm-integration-guide",
+      "snippet": "Transform your CRM workflows with OpenAI Model Context Protocol. Connect ChatGPT directly to HubSpot and Zoho for AI-powered customer insights, ...",
+      "position": 4,
+      "source": "https://www.digitalapplied.com › Blog"
+    },
+    {
+      "title": "MCP Server",
+      "url": "https://apps.odoo.com/apps/modules/19.0/mcp_server",
+      "snippet": "MCP Server for Odoo seamlessly connects any AI assistant that supports the Model Context Protocol to your Odoo instance, giving you the power to search, ...",
+      "position": 5,
+      "source": "https://apps.odoo.com › apps › modules › mcp_server"
+    },
+    {
+      "title": "Everything your team needs to know about MCP in 2026",
+      "url": "https://workos.com/blog/everything-your-team-needs-to-know-about-mcp-in-2026",
+      "snippet": "The Model Context Protocol (MCP) is an open standard that gives AI models a universal way to connect to external tools, data sources, and ...",
+      "position": 6,
+      "source": "https://workos.com › blog › everything-your-team-nee..."
+    },
+    {
+      "title": "Get Started With Zoho MCP",
+      "url": "https://help.zoho.com/portal/en/kb/mcp/getting-started/articles/zoho-mcp-help-documentation",
+      "snippet": "Model Context Protocol (MCP) is an open protocol that establishes the standardized manner in which applications can interact with Large Language Models (LLMs).",
+      "position": 7,
+      "source": "https://help.zoho.com › zoho-mcp-help-documentation"
+    },
+    {
+      "title": "The 2026-07-28 MCP Specification Release Candidate",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/",
+      "snippet": "The release candidate for the next Model Context Protocol (MCP) specification is now available: a stateless protocol core, the Extensions ...",
+      "position": 8,
+      "source": "https://blog.modelcontextprotocol.io › Posts"
+    },
+    {
+      "title": "How MCP apps are turning SaaS into context engines",
+      "url": "https://www.linkedin.com/pulse/how-mcp-apps-turning-saas-context-engines-ravi-madabhushi-7eh5c",
+      "snippet": "When Anthropic launched Model Context Protocol in November 2024. The protocol was elegant in its simplicity, like a USB-C port for AI ...",
+      "position": 9,
+      "source": "30+ reactions · 3 months ago"
+    },
+    {
+      "title": "MCP Odoo Integration",
+      "url": "https://www.youtube.com/watch?v=7HS1ZrHogqk",
+      "snippet": "Model Context Protocol (MCP) server implementation for legal document analysis, search, and question answering ... Is Odoo Worth it in 2026?",
+      "position": 10,
+      "source": "1.2K+ views · 1 year ago"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Does ClickUp have a MCP server?",
+      "snippet": null
+    },
+    {
+      "question": "What is an MCP model context protocol server?",
+      "snippet": "The MCP server is the external service that provides context, data, or capabilities to the LLM. It helps LLMs by connecting to external systems like databases and web services, translating their responses into a format the LLM can understand which helps developers provide diverse functionalities."
+    },
+    {
+      "question": "What is the model context protocol in ClickUp?",
+      "snippet": "The Model Context Protocol (MCP) is a secure, standardized framework that lets external AI agents interact with ClickUp Workspace data—like tasks, lists, folders, and docs—using natural language."
+    },
+    {
+      "question": "How to setup ClickUp MCP?",
+      "snippet": null
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:44.264926",
+  "cached_at": "2026-05-25T15:25:44.265168"
+}

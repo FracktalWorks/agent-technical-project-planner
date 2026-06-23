@@ -1,0 +1,81 @@
+{
+  "query": "ambient AI agent proactive notifications anti-hallucination guardrails enterprise",
+  "mode": "search",
+  "total_results": 3750,
+  "results": [
+    {
+      "title": "5 Techniques to Stop AI Agent Hallucinations in Production",
+      "url": "https://dev.to/aws/5-techniques-to-stop-ai-agent-hallucinations-in-production-oik",
+      "snippet": "This post deploys 5 production-ready techniques to stop them — using managed hosting, serverless tools, database-driven guardrails, semantic ...",
+      "position": 1,
+      "source": "https://dev.to › aws › 5-techniques-to-stop-ai-agent-hall..."
+    },
+    {
+      "title": "Safety, hallucinations, and guardrails: How to build voice AI ...",
+      "url": "https://www.gladia.io/blog/safety-voice-ai-hallucinations",
+      "snippet": "How to design voice agents you can trust: preventing hallucinations, enforcing safety rules, and grounding AI with real-time, ...",
+      "position": 2,
+      "source": "https://www.gladia.io › Blog"
+    },
+    {
+      "title": "Hallucination Guardrail",
+      "url": "https://docs.crewai.com/en/enterprise/features/hallucination-guardrail",
+      "snippet": "The Hallucination Guardrail is an enterprise feature that validates AI-generated content to ensure it's grounded in facts and doesn't contain hallucinations.",
+      "position": 3,
+      "source": "https://docs.crewai.com › enterprise › features › halluci..."
+    },
+    {
+      "title": "AI Agent Risks & Guardrails: 2026 Enterprise Security Guide",
+      "url": "https://atlan.com/know/ai-agent-risks-guardrails/",
+      "snippet": "Guardrails are the technical and organizational controls that constrain what AI agents can access, decide, and execute in order to prevent them ...",
+      "position": 4,
+      "source": "https://atlan.com › Learn with Atlan"
+    },
+    {
+      "title": "Ambient Agents Explained: Applications, Architecture ... - ZBrain",
+      "url": "https://zbrain.ai/ambient-agents/",
+      "snippet": "Explore ambient agents that act on real-time events without prompts. Learn their enterprise applications, architecture, and how to build them with ZBrain.",
+      "position": 5,
+      "source": "https://zbrain.ai › ambient-agents"
+    },
+    {
+      "title": "Building Guardrails Against Hallucinations in AI SRE Agents",
+      "url": "https://neubird.ai/blog/ai-sre-hallucination-guardrails/",
+      "snippet": "Building Guardrails Against Hallucinations in AI SRE Agents · 1. Treat LLM systems as production software · 2. Use structured and typed outputs · 3 ...",
+      "position": 6,
+      "source": "https://neubird.ai › blog › ai-sre-hallucination-guardrails"
+    },
+    {
+      "title": "Ambient Agents and the Future of Always-On Intelligence",
+      "url": "https://medium.com/@fahey_james/ambient-agents-and-the-future-of-always-on-intelligence-85c21137d070",
+      "snippet": "Ambient agents are basically what happens when “copilots” stop waiting to be asked and start doing the right thing on their own.",
+      "position": 7,
+      "source": "6 months ago"
+    },
+    {
+      "title": "Preventing hallucinations in generative AI agent",
+      "url": "https://www.asapp.com/blog/preventing-hallucinations-in-generative-ai-agent",
+      "snippet": "In this blog post, we will explore what hallucinations are, why they occur, and how to ensure that AI responses are safely grounded to prevent these errors.",
+      "position": 8,
+      "source": "https://www.asapp.com › blog › preventing-hallucinatio..."
+    },
+    {
+      "title": "What Is an Ambient Agent? The Future of Enterprise AI",
+      "url": "https://www.moveworks.com/us/en/resources/blog/what-is-an-ambient-agent",
+      "snippet": "Discover what an ambient agent is and how proactive AI can automate workflows across your enterprise — before you even know there's work to ...",
+      "position": 9,
+      "source": "https://www.moveworks.com › Resources › Blogs"
+    },
+    {
+      "title": "Guardrails for AI Agents",
+      "url": "https://www.agno.com/blog/guardrails-for-ai-agents",
+      "snippet": "With Agno's built-in and customizable guardrails, teams can apply purpose-based safeguards—covering appropriateness, hallucination, regulatory ...",
+      "position": 10,
+      "source": "https://www.agno.com › blog › guardrails-for-ai-agents"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:58:24.233294",
+  "cached_at": "2026-05-25T14:58:24.233948"
+}

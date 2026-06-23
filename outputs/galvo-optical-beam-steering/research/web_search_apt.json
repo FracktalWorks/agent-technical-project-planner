@@ -1,0 +1,81 @@
+{
+  "query": "free space optical communication acquisition pointing tracking APT feedback loop low bandwidth",
+  "mode": "search",
+  "total_results": 302000,
+  "results": [
+    {
+      "title": "Miniaturized FSO breakthrough unlocks high-speed ...",
+      "url": "https://spie.org/news/miniaturized-fso-breakthrough-unlocks-high-speed-wireless-communication-anywhere",
+      "snippet": "The APT device stands out with its low-diffraction optical design and a highly efficient 4-stage closed-loop feedback control system.",
+      "position": 1,
+      "source": "https://spie.org › news › miniaturized-fso-breakthrough-..."
+    },
+    {
+      "title": "Acquisition, Pointing, and Tracking | Springer Nature Link",
+      "url": "https://link.springer.com/rwe/10.1007/978-981-97-1522-0_12",
+      "snippet": "The acquisition, pointing, and tracking (APT) system is the premise of establishing an optical wireless communication system.",
+      "position": 2,
+      "source": "https://link.springer.com › rwe"
+    },
+    {
+      "title": "High-speed free-space optical communication using ...",
+      "url": "https://www.spiedigitallibrary.org/journals/advanced-photonics-nexus/volume-2/issue-06/065001/High-speed-free-space-optical-communication-using-standard-fiber-communication/10.1117/1.APN.2.6.065001.full",
+      "snippet": "To establish FSO links, flexible, fast, and fully automatic acquisition, pointing, and tracking (APT) systems are necessary, which requires a complex sensing ...",
+      "position": 3,
+      "source": "https://www.spiedigitallibrary.org › 1.APN.2.6.065001.full"
+    },
+    {
+      "title": "Free space optical-communication APT system and ...",
+      "url": "https://patents.google.com/patent/CN103326780A/en",
+      "snippet": "The aiming of the APT system is completed by using the low bandwidth of rough tracking, the high bandwidth and high-precision tracking capabilities of large- ...",
+      "position": 4,
+      "source": "https://patents.google.com › patent"
+    },
+    {
+      "title": "A Survey on Acquisition, Tracking, and Pointing ...",
+      "url": "https://web.njit.edu/~rojasces/publications/2018kayrocomst.pdf",
+      "snippet": "Abstract—This paper presents a comprehensive survey on ac- quisition, tracking, and pointing (ATP) mechanisms used in free- space optical (FSO) communications ...",
+      "position": 5,
+      "source": "https://web.njit.edu › ~rojasces › publications"
+    },
+    {
+      "title": "Pointing, Acquisition, and Tracking Systems for Free-Space ...",
+      "url": "https://drum.lib.umd.edu/items/f2a7731e-759f-4759-9520-c44259ad08a4",
+      "snippet": "Pointing, acquisition, and tracking (PAT) systems have been widely applied in many applications, from short-range (e.g. human motion tracking) to long-haul ...",
+      "position": 6,
+      "source": "https://drum.lib.umd.edu › items"
+    },
+    {
+      "title": "A Review of Pointing Modules and Gimbal Systems for ...",
+      "url": "https://www.preprints.org/manuscript/202509.0406",
+      "snippet": "Free-space optical (FSO) communication has emerged as a viable solution to conventional radio frequency (RF) systems' limited spectrum, low data ...",
+      "position": 7,
+      "source": "https://www.preprints.org › manuscript"
+    },
+    {
+      "title": "Tutorial - New Trends in Free Space Optical Communication ...",
+      "url": "https://www.youtube.com/watch?v=2ogAdUlYk2g",
+      "snippet": "In this tutorial, we discuss the fundamentals and applications of a laser communications. We go over the pointing, acquisition and tracking ...",
+      "position": 8,
+      "source": "770+ views · 1 year ago"
+    },
+    {
+      "title": "Demonstration of 100 Gbps coherent free-space optical ...",
+      "url": "https://www.nature.com/articles/s41598-022-22027-0",
+      "snippet": "In this paper we present results from a coherent 1550 nm link across turbulent atmosphere between a deployable optical terminal and a drone-mounted ...",
+      "position": 9,
+      "source": "https://www.nature.com › scientific reports › articles"
+    },
+    {
+      "title": "Modeling Pointing, Acquisition, and Tracking Delays in ...",
+      "url": "https://arxiv.org/html/2511.16063v1",
+      "snippet": "Free-space optical (FSO) communications offer a compelling solution to address network capacity limitations by providing significantly higher ...",
+      "position": 10,
+      "source": "https://arxiv.org › html"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-06T09:01:11.080723",
+  "cached_at": "2026-06-06T09:01:11.081001"
+}

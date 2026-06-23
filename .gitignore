@@ -1,0 +1,38 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+credentials.json
+token.json
+*.token_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv/
+
+# .tmp/ — scratch + regenerable caches; never committed.
+# (Durable research artefacts live in outputs/<slug>/research/.)
+.tmp/
+*.tmp
+*.temp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Keep .vscode/ settings
+!.vscode/

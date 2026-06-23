@@ -1,0 +1,47 @@
+{
+  "total_searches": 8,
+  "successful": 8,
+  "results": {
+    "Anthropic Claude Agent Skills SKILL.md f": {
+      "mode": "search",
+      "file": "search_Anthropic_Claude_Agent_Skills_SKILL_md_f.json",
+      "result_count": 8
+    },
+    "OpenHands sandbox agent skill developmen": {
+      "mode": "search",
+      "file": "search_OpenHands_sandbox_agent_skill_developmen.json",
+      "result_count": 8
+    },
+    "agent UI chat interface 2026 open source": {
+      "mode": "search",
+      "file": "search_agent_UI_chat_interface_2026_open_source.json",
+      "result_count": 10
+    },
+    "LangGraph Studio Agent Inbox skill manag": {
+      "mode": "search",
+      "file": "search_LangGraph_Studio_Agent_Inbox_skill_manag.json",
+      "result_count": 10
+    },
+    "git-backed prompt skill registry version": {
+      "mode": "search",
+      "file": "search_git-backed_prompt_skill_registry_version.json",
+      "result_count": 10
+    },
+    "E2B Daytona Modal sandbox code execution": {
+      "mode": "search",
+      "file": "search_E2B_Daytona_Modal_sandbox_code_execution.json",
+      "result_count": 9
+    },
+    "Deep Agents skills directory format exam": {
+      "mode": "search",
+      "file": "search_Deep_Agents_skills_directory_format_exam.json",
+      "result_count": 8
+    },
+    "Promptfoo Inspect AI agent eval suite 20": {
+      "mode": "search",
+      "file": "search_Promptfoo_Inspect_AI_agent_eval_suite_20.json",
+      "result_count": 10
+    }
+  },
+  "timestamp": "2026-05-25T15:43:37.317125"
+}

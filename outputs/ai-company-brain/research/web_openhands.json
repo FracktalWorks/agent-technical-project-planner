@@ -1,0 +1,81 @@
+{
+  "query": "OpenHands OpenDevin self-improving coding agent open source",
+  "mode": "search",
+  "total_results": 99,
+  "results": [
+    {
+      "title": "OpenHands | The Open Platform for Cloud Coding Agents",
+      "url": "https://openhands.dev/",
+      "snippet": "Meet OpenHands, the open-source, model-agnostic platform for cloud coding agents. Automate real engineering work securely and transparently.",
+      "position": 1,
+      "source": "https://openhands.dev"
+    },
+    {
+      "title": "OpenHands: AI-Driven Development",
+      "url": "https://github.com/OpenHands/openhands",
+      "snippet": "OpenHands Software Agent SDK ... The SDK is a composable Python library that contains all of our agentic tech. It's the engine that powers everything else below.",
+      "position": 2,
+      "source": "https://github.com › OpenHands › openhands"
+    },
+    {
+      "title": "OpenHands (formerly OpenDevin): is this the closest we've ...",
+      "url": "https://www.reddit.com/r/OpenSourceeAI/comments/1s8g7t1/openhands_formerly_opendevin_is_this_the_closest/",
+      "snippet": "I've been exploring open-source AI agents over the past few days, and OpenHands (formerly OpenDevin) stood out more than I expected.",
+      "position": 3,
+      "source": "3 comments · 1 month ago"
+    },
+    {
+      "title": "Open-Source Coding Agents: A Survey - Applied Responsible AI",
+      "url": "https://airesponsibly.substack.com/p/open-source-ai-coding-agents-a-survey",
+      "snippet": "OpenHands is an open-source platform for “AI software development agents for everyone, in the open,” maintained by All Hands AI. The ecosystem ...",
+      "position": 4,
+      "source": "2 likes · 2 months ago"
+    },
+    {
+      "title": "OpenHands Brings 65K-Star Open-Source Coding Agents to ...",
+      "url": "https://memu.pro/blog/openhands-open-source-coding-agent-memory",
+      "snippet": "OpenHands (formerly OpenDevin) delivers open-source coding agents with SDK, CLI, and cloud. But agents without project memory restart discovery every ...",
+      "position": 5,
+      "source": "https://memu.pro › blog › openhands-open-source-codi..."
+    },
+    {
+      "title": "OpenHands: An Open Platform for AI Software Developers ...",
+      "url": "https://arxiv.org/abs/2407.16741",
+      "snippet": "In this paper, we introduce OpenHands (fka OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world.",
+      "position": 6,
+      "source": "https://arxiv.org › cs"
+    },
+    {
+      "title": "Local AI for Developers OpenHands AMD Bring Coding ...",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2025/OpenHands.html",
+      "snippet": "OpenHands is the leading open-source AI coding agent, consistently ranked as a top performing agent on benchmarks like SWE-bench. Unlike ...",
+      "position": 7,
+      "source": "https://www.amd.com › resources › technical-articles › O..."
+    },
+    {
+      "title": "Xingyao Wang - OpenDevin: An Open Platform for AI Software ...",
+      "url": "https://www.youtube.com/watch?v=4QGeSEXh9NM",
+      "snippet": "Xingyao Wang is co-founder and Chief AI Officer at All Hands AI, building open-source AI agents OpenHands for software developers.",
+      "position": 8,
+      "source": "810+ views · 1 year ago"
+    },
+    {
+      "title": "OpenHands — Agents",
+      "url": "https://enterprisedna.co/directories/agents/openhands/",
+      "snippet": "OpenHands (formerly OpenDevin) is the leading open-source attempt at a Devin-style autonomous coding agent. It runs in a sandboxed container ...",
+      "position": 9,
+      "source": "https://enterprisedna.co › directories › agents › openhands"
+    },
+    {
+      "title": "Exploring OpenHands — An Open-Source AI Developer ...",
+      "url": "https://medium.com/@niarsdet/redefining-dev-workflows-exploring-openhands-an-open-source-ai-developer-agent-4d579c6e5f40",
+      "snippet": "What is OpenHands? Originally known as OpenDevin, OpenHands is an MIT-licensed open-source project supported by research from All-Hands-AI.",
+      "position": 10,
+      "source": "10 months ago"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:57:34.619927",
+  "cached_at": "2026-05-25T14:57:34.620160"
+}

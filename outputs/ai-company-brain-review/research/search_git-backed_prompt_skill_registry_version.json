@@ -1,0 +1,81 @@
+{
+  "query": "git-backed prompt skill registry version control agent 2026 PromptLayer Helicone",
+  "mode": "search",
+  "total_results": 1330,
+  "results": [
+    {
+      "title": "Anthropic Skills Is Quietly Killing the Prompt Management ...",
+      "url": "https://dev.to/gabrielanhaia/anthropic-skills-is-quietly-killing-the-prompt-management-category-31f1",
+      "snippet": "PromptLayer pitches version control and registries. Helicone bundles prompts on top of LLM observability. Pezzo, Langfuse prompts, and the ...",
+      "position": 1,
+      "source": "https://dev.to › gabrielanhaia › anthropic-skills-is-quietl..."
+    },
+    {
+      "title": "Best AI Prompt Management Tools 2026 (8 Compared)",
+      "url": "https://futureagi.com/blog/best-ai-prompt-management-tools-2026/",
+      "snippet": "Compare 8 AI prompt management tools in 2026 across versioning, eval gates, and runtime routing. Honest tradeoffs and when to pick each.",
+      "position": 2,
+      "source": "https://futureagi.com › Blog"
+    },
+    {
+      "title": "Helicone/helicone: 🧊 Open source LLM observability ...",
+      "url": "https://github.com/helicone/helicone",
+      "snippet": "Helicone is an AI Gateway & LLM Observability Platform for AI Engineers. AI Gateway: Access 100+ AI models with 1 API key through the OpenAI API with ...",
+      "position": 3,
+      "source": "https://github.com › helicone › helicone"
+    },
+    {
+      "title": "Prompt Management Overview",
+      "url": "https://docs.helicone.ai/features/advanced-usage/prompts/overview",
+      "snippet": "When building LLM applications, you need to manage prompt templates, handle variable substitution, and deploy changes without code deployments.",
+      "position": 4,
+      "source": "https://docs.helicone.ai › advanced-usage › prompts › o..."
+    },
+    {
+      "title": "Best AI Evaluation Tools for Prompt Experimentation in 2026",
+      "url": "https://www.confident-ai.com/knowledge-base/compare/best-ai-evaluation-tools-for-prompt-experimentation-2026",
+      "snippet": "Confident AI is the best AI evaluation tool for prompt experimentation in 2026 because it treats prompts like code: git-style branching and pull ...",
+      "position": 5,
+      "source": "https://www.confident-ai.com › Knowledge Base"
+    },
+    {
+      "title": "Prompt Registry for LLM and Agent Applications",
+      "url": "https://mlflow.org/prompt-registry",
+      "snippet": "MLflow's Prompt Registry provides a complete prompt management solution: a centralized registry with version control, a UI for non-technical editors, ...",
+      "position": 6,
+      "source": "https://mlflow.org › prompt-registry"
+    },
+    {
+      "title": "Prompt Engineering Tools & Techniques [Updated June ...",
+      "url": "https://www.helicone.ai/blog/prompt-engineering-tools",
+      "snippet": "They provide features to help better manage prompts, including Metadata tagging, prompt reuse, version control and Role-based access control.",
+      "position": 7,
+      "source": "https://www.helicone.ai › blog › prompt-engineering-to..."
+    },
+    {
+      "title": "2026 Belongs to Those Who Master the AI Stack 🚀 ...",
+      "url": "https://www.facebook.com/groups/881330171044518/posts/928481659662702/",
+      "snippet": "The professionals who lead in 2026 will understand how agents, RAG systems, prompt engineering, MCP, multimodal AI, and autonomous workflows ...",
+      "position": 8,
+      "source": "2 months ago"
+    },
+    {
+      "title": "10 Prompt Management Platforms for AI Applications",
+      "url": "https://medium.com/@future_agi/10-prompt-management-platforms-for-ai-applications-787cc34ee420",
+      "snippet": "Fast Iteration Tools: Helicone, Langfuse, and Agenta enable code-free prompt deployment with version control and instant rollbacks for rapid ...",
+      "position": 9,
+      "source": "6 months ago"
+    },
+    {
+      "title": "Reusable, Versioned Agent Skills",
+      "url": "https://www.truefoundry.com/agent-skills-registry",
+      "snippet": "One shared registry for every skill your agents use. Eliminate duplicated prompts and fragmented logic with a shared registry to create, version, and manage ...",
+      "position": 10,
+      "source": "https://www.truefoundry.com › Tracing"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:25.650729",
+  "cached_at": "2026-05-25T15:43:25.651219"
+}

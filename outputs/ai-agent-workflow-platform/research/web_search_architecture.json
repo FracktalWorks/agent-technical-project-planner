@@ -1,0 +1,74 @@
+{
+  "query": "AI agent workflow orchestration platform architecture enterprise SaaS",
+  "mode": "search",
+  "total_results": 7850000,
+  "results": [
+    {
+      "title": "SaaS to AI Agents | Enterprise Transformation",
+      "url": "https://www.charterglobal.com/from-saas-platforms-to-ai-agents-how-enterprises-can-build-agentic-systems-faster/",
+      "snippet": "Learn how enterprises can move from SaaS platforms to AI agents by building agentic systems that automate workflows and enable intelligent ...",
+      "position": 1,
+      "source": "https://www.charterglobal.com › from-saas-platforms-to..."
+    },
+    {
+      "title": "AI Agent Orchestration Patterns - Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns",
+      "snippet": "Learn about fundamental orchestration patterns for AI agent architectures, including sequential, concurrent, group chat, handoff, ...",
+      "position": 2,
+      "source": "https://learn.microsoft.com › ... › Architecture Center"
+    },
+    {
+      "title": "Compare top 8 AI agent orchestration platforms now",
+      "url": "https://redis.io/blog/ai-agent-orchestration-platforms/",
+      "snippet": "Maestro provides BPMN (Business Process Model and Notation)-based workflow modeling coordinating AI agents, RPA bots, and human reviewers.",
+      "position": 3,
+      "source": "https://redis.io › blog › ai-agent-orchestration-platforms"
+    },
+    {
+      "title": "Multi Agent AI Orchestration: SaaS Architecture Guide 2026",
+      "url": "https://digiwagon.com/blogs/how-to-architect-saas-platforms-for-multi-agent-ai-orchestration/",
+      "snippet": "The future of SaaS is agent-driven. Learn how LangGraph, CrewAI, and MCP help build scalable multi-agent AI systems for B2B automation in 2026.",
+      "position": 4,
+      "source": "https://digiwagon.com › Blogs"
+    },
+    {
+      "title": "Here's how agent-native orchestration actually works in ...",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1qchm4u/heres_how_agentnative_orchestration_actually/",
+      "snippet": "1. Clear Roles, Not One Monolithic AI · 2. Specifications Are the Contract · 3. Controlled Handoffs and Workflows · 4. Persistent State and Context",
+      "position": 5,
+      "source": "5 comments · 4 months ago"
+    },
+    {
+      "title": "What is AI Agent Orchestration?",
+      "url": "https://www.ibm.com/think/topics/ai-agent-orchestration",
+      "snippet": "AI agent orchestration is the process of coordinating multiple specialized AI agents within a unified system to efficiently achieve shared objectives.",
+      "position": 6,
+      "source": "https://www.ibm.com › think › topics › ai-agent-orchest..."
+    },
+    {
+      "title": "Open-Source vs SaaS Agent Platforms: Pros & Cons for ...",
+      "url": "https://onereach.ai/blog/open-source-frameworks-vs-saas-agent-platforms/",
+      "snippet": "Should you build with open-source AI frameworks or scale with SaaS agent platforms? Explore pros & cons, costs, scalability, and governance ...",
+      "position": 7,
+      "source": "https://onereach.ai › blog › open-source-frameworks-vs-..."
+    },
+    {
+      "title": "AI Agent Platform | Agentic AI Platform for Enterprise ...",
+      "url": "https://www.kore.ai/ai-agent-platform",
+      "snippet": "A unified platform to build, orchestrate, and optimize AI agents and agentic workflows end to end across teams, systems, and environments. Request a demo.",
+      "position": 8,
+      "source": "https://www.kore.ai › ai-agent-platform"
+    },
+    {
+      "title": "10 Best AI Agent Orchestration Platforms and Frameworks ...",
+      "url": "https://gogloby.com/insights/best-ai-agent-orchestration-platforms-and-frameworks/",
+      "snippet": "Key orchestration capabilities: Copilot Studio lets you build and orchestrate AI agents that can work together and connect to business systems.",
+      "position": 9,
+      "source": "https://gogloby.com › Insights"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-16T14:44:42.417277",
+  "cached_at": "2026-05-16T14:44:42.417641"
+}

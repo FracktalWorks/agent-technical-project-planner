@@ -1,0 +1,74 @@
+{
+  "query": "semantic cache GPTCache redis vector LLM 2026",
+  "mode": "search",
+  "total_results": 950,
+  "results": [
+    {
+      "title": "Semantic Caching for LLM Inference: GPTCache, Redis ...",
+      "url": "https://www.spheron.network/blog/semantic-cache-llm-inference-gpu-cloud/",
+      "snippet": "Semantic caching cuts LLM inference costs 30-70% by reusing similar query results. This guide covers GPTCache vs Redis vector cache, ...",
+      "position": 1,
+      "source": "https://www.spheron.network › Blog"
+    },
+    {
+      "title": "zilliztech/GPTCache: Semantic cache for LLMs. Fully ...",
+      "url": "https://github.com/zilliztech/gptcache",
+      "snippet": "GPTCache : A Library for Creating Semantic Cache for LLM Queries ... Support Milvus, an open-source vector database for production-ready AI/LLM applications.",
+      "position": 2,
+      "source": "https://github.com › zilliztech › gptcache"
+    },
+    {
+      "title": "Top Semantic Caching Solutions for AI Applications in 2026",
+      "url": "https://www.getmaxim.ai/articles/top-semantic-caching-solutions-for-ai-applications-in-2026/",
+      "snippet": "GPTCache, developed by Zilliz, is an open-source Python library purpose-built for semantic caching of LLM responses. It integrates directly into ...",
+      "position": 3,
+      "source": "https://www.getmaxim.ai › articles › top-semantic-cachi..."
+    },
+    {
+      "title": "What is semantic caching? Guide to faster, smarter LLM apps",
+      "url": "https://redis.io/blog/what-is-semantic-caching/",
+      "snippet": "Redis LangCache is our fully-managed semantic caching service, built to drop LLM costs and speed up responses without the infrastructure ...",
+      "position": 4,
+      "source": "https://redis.io › blog › what-is-semantic-caching"
+    },
+    {
+      "title": "GPTCache: An Open-Source Semantic Cache for LLM ...",
+      "url": "https://openreview.net/pdf?id=ivwM8NwM4Z",
+      "snippet": "GPTCache is an open-source semantic cache designed to improve the efficiency and speed of. GPT-based applications by storing and retrieving the responses ...",
+      "position": 5,
+      "source": "https://openreview.net › pdf"
+    },
+    {
+      "title": "Benchmarking LLM Exact and Semantic Caching with Redis",
+      "url": "https://aiechoes.substack.com/p/benchmarking-llm-exact-and-semantic",
+      "snippet": "Benchmarking LLM Exact and Semantic Caching with Redis. Implementing Hash-Based and Vector-Based Caching to Speed Up Local LLM Inference. Benito ...",
+      "position": 6,
+      "source": "5 likes · 2 months ago"
+    },
+    {
+      "title": "GPTCache: A semantic cache for LLMs powered by vector ...",
+      "url": "https://www.reddit.com/r/vectordatabase/comments/12e2ita/gptcache_a_semantic_cache_for_llms_powered_by/",
+      "snippet": "GPTCache provides several benefits: 1) reduced expenses due to minimizing the number of requests and tokens sent to the LLM service, 2 ...",
+      "position": 7,
+      "source": "5 comments · 3 years ago"
+    },
+    {
+      "title": "What Is Semantic Caching for LLMs? A 2026 Guide",
+      "url": "https://futureagi.com/blog/what-is-semantic-caching-llms-2026/",
+      "snippet": "Semantic caching for LLMs is a request-side cache layer that, before an LLM call is made, embeds the incoming prompt into a vector, looks it up ...",
+      "position": 8,
+      "source": "https://futureagi.com › Blog"
+    },
+    {
+      "title": "Semantic Caching for LLM Apps: Reduce Costs by 40-80 ...",
+      "url": "https://www.percona.com/blog/semantic-caching-for-llm-apps-reduce-costs-by-40-80-and-speed-up-by-250x/",
+      "snippet": "Semantic caching caches my meaning rather than exact match and can reduce costs and speed up results significantly.",
+      "position": 9,
+      "source": "https://www.percona.com › Blog"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:39.025832",
+  "cached_at": "2026-05-25T15:25:39.026877"
+}

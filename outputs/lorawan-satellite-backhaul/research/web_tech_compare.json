@@ -1,0 +1,77 @@
+{
+  "query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data",
+  "mode": "tech-compare",
+  "results": [
+    {
+      "title": "What Hardware Are Companies Actually Using for Satellite ...",
+      "url": "https://hubble.com/community/comparisons/what-hardware-are-companies-actually-using-for-satellite-iot-in-production/",
+      "snippet": "The Iridium Short Burst Data (SBD) service is the backbone of most production satellite IoT deployments today. Iridium SBD data plans are expensive per byte. ...",
+      "source": "https://hubble.com › community › comparisons › what-...",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "Swarm vs. Iridium For Satellite IoT | Project Lab",
+      "url": "https://nootropicdesign.com/projectlab/2022/07/30/swarm-vs-iridium-for-satellite-iot/",
+      "snippet": "This article compares Swarm's offering to the well-established Iridium Short Burst Data (SBD) service. This isn't just a comparison of the features and costs.",
+      "source": "https://nootropicdesign.com › projectlab › 2022/07/30",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "What's the Best Satellite Network for Your IoT Application?",
+      "url": "https://www.groundcontrol.com/blog/best-satellite-network-for-iot/",
+      "snippet": "For 100% global coverage, including the polar regions, have a look at Iridium which has the only truly global IoT network in operation.",
+      "source": "https://www.groundcontrol.com › blog › best-satellite-ne...",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "Globalstar Simplex, Iridium SBD, and Argos 3",
+      "url": "https://scripps.ucsd.edu/system/files/2021-01/2007-02%20STF%20-%20Sybrandy%20-%20Telemetry.pdf",
+      "snippet": "Iridium practically real time – Satellite to satellite eliminates latency • Globalstar message sent every 1⁄2 hour – This will improve, really, probably soon.",
+      "source": "https://scripps.ucsd.edu › system › files",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "Swarm Vs. Iridium: Which Satellite IoT Service Is Right For ...",
+      "url": "https://hackaday.com/2022/08/12/swarm-vs-iridium-which-satellite-iot-service-is-right-for-you/",
+      "snippet": "Iridium was the clear winner on uplink and downlink times, Swarm wins the day; a mere $60 with Swarm.",
+      "source": "https://hackaday.com › 2022/08/12 › swarm-vs-iridium...",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "Has anyone tried a LoRaWAN gateway with satellite ...",
+      "url": "https://www.reddit.com/r/IOT/comments/1rrhevn/has_anyone_tried_a_lorawan_gateway_with_satellite/",
+      "snippet": "Just watched this teardown of the APAL Hestia A2 — it's a LoRaWAN gateway that uses satellite (3GPP NTN via Skylo) instead of WiFi or cellular for backhaul. ...",
+      "source": "7 comments · 3 months ago",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "Iridium vs Globalstar: Complete Comparison 2026 | SpaceNexus",
+      "url": "https://spacenexus.us/compare/iridium-vs-globalstar",
+      "snippet": "The two pioneer satellite phone and messaging constellations — comparing coverage, network architecture, data speeds, subscriber base, and modern use cases",
+      "source": "https://spacenexus.us › Compare",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "IoT",
+      "url": "https://www.iridium.com/markets/iot",
+      "snippet": "Data Services From Short Burst Data® (SBD®) and Iridium. Designed for long deployments and remote sensors with minimal power consumption.",
+      "source": "https://www.iridium.com › markets › iot",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "Real-World Satellite IoT Deployments",
+      "url": "https://echostarmobile.com/blog/real-world-satellite-iot-deployments/",
+      "snippet": "This guide is designed to showcase the vast potential of real-world satellite IoT deployments, highlighting how this technology can help overcome challenges.",
+      "source": "https://echostarmobile.com › blog › real-world-satellite-...",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data comparison"
+    },
+    {
+      "title": "Satellite IoT for remote deployments: What works best",
+      "url": "https://www.hologram.io/blog/satellite-iot-remote-deployments/",
+      "snippet": "Two main satellite types serve IoT applications, and each comes with distinct trade-offs. ... satellite links can keep critical data ...",
+      "source": "https://www.hologram.io › blog › satellite-iot-remote-d...",
+      "search_query": "Iridium SBD vs Swarm vs Globalstar vs LoRa satellite backhaul remote IoT data pros cons trade-offs"
+    }
+  ],
+  "timestamp": "2026-06-22T20:42:58.867925"
+}

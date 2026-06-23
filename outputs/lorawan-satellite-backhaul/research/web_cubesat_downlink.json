@@ -1,0 +1,81 @@
+{
+  "query": "CubeSat ground station network store forward data downlink LEO satellite internet gateway architecture",
+  "mode": "search",
+  "total_results": 3750,
+  "results": [
+    {
+      "title": "11.0 Ground Data Systems and Mission Operations",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/ground-data-systems-and-mission-operations/",
+      "snippet": "Relay communication satellites for LEO spacecraft can be about 36,000 km from Earth, or in LEO. mission data downlink (top)",
+      "position": 1,
+      "source": "https://www.nasa.gov › smallsat-institute › sst-soa › gro..."
+    },
+    {
+      "title": "AWS Ground Station as a Service",
+      "url": "https://aws.amazon.com/ground-station/",
+      "snippet": "AWS Ground Station is a fully managed service that lets you control satellite communications, downlink and process satellite data, and scale your satellite ...",
+      "position": 2,
+      "source": "https://aws.amazon.com › ground-station"
+    },
+    {
+      "title": "Ground Stations Explained: How Does Satellite Data ...",
+      "url": "https://geoawesome.com/eo-hub/ground-stations-explained-how-does-satellite-data-travel-from-space-to-earth/",
+      "snippet": "Satellites in operation – first, satellites accumulate data and store it on board, awaiting the next ground station downlink opportunity.",
+      "position": 3,
+      "source": "https://geoawesome.com › EO Hub"
+    },
+    {
+      "title": "Low-Earth Orbit satellites: Enhancing global connectivity ...",
+      "url": "https://www.digitalrealty.com/resources/blog/low-earth-orbit-satellite-capabilities",
+      "snippet": "Ground stations with antennas to receive satellite signals, have on average 20 to 30 minutes of LEO satellite visibility. These ground stations ...",
+      "position": 4,
+      "source": "https://www.digitalrealty.com › resources › blog › low-e..."
+    },
+    {
+      "title": "Satellite NTN Architectures - Mobile Network Integration - Enea",
+      "url": "https://www.enea.com/insights/satellite-ntn-architectures-incorporating-leo-d2c-satellites/",
+      "snippet": "The satellite provider uses ground stations to route traffic securely to the operator's core network and performs radio gateway functions and ...",
+      "position": 5,
+      "source": "https://www.enea.com › insights › satellite-ntn-architect..."
+    },
+    {
+      "title": "A Distributed and Hybrid Ground Station Network for Low ...",
+      "url": "https://deepakv.web.illinois.edu/assets/papers/dgs_hotnets_21.pdf",
+      "snippet": "Some. LEO satellites have reported up to 88% packet loss [8]. Third, this design adds latency to the downlink. Any data collected in orbit can.",
+      "position": 6,
+      "source": "https://deepakv.web.illinois.edu › dgs_hotnets_21"
+    },
+    {
+      "title": "IoT-NTN Communications via Store-and-Forward Core ...",
+      "url": "https://upcommons.upc.edu/server/api/core/bitstreams/c42ceed8-9791-4346-8b9e-4968d9a25c42/content",
+      "snippet": "This paper proposes adopting the S&F architecture in LEO multi-satellite IoT-NTN deployments, analyzing specific core network procedures that need to be adapted ...",
+      "position": 7,
+      "source": "https://upcommons.upc.edu › bitstreams › content"
+    },
+    {
+      "title": "Satellite Ground Stations - an overview",
+      "url": "https://www.sciencedirect.com/topics/engineering/satellite-ground-stations",
+      "snippet": "A satellite ground station is defined as a component of the ground network that includes facilities for communication with satellites, facilitating data ...",
+      "position": 8,
+      "source": "https://www.sciencedirect.com › topics › engineering › s..."
+    },
+    {
+      "title": "A Network Approach to Ground Station Services",
+      "url": "https://repository.library.noaa.gov/view/noaa/71335/noaa_71335_DS1.pdf",
+      "snippet": "KSAT Ground Station Layer. • Satellite downlink captures raw data. • Ground station antenna receives the signal and securely transfers data. • ...",
+      "position": 9,
+      "source": "https://repository.library.noaa.gov › view › noaa"
+    },
+    {
+      "title": "Small satellites and CubeSats: Survey of structures, ...",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/sat.1277",
+      "snippet": "In CubeSat networks, satellites could also or only act as relays, forwarding data received from other satellites or ground stations and destined ...",
+      "position": 10,
+      "source": "https://onlinelibrary.wiley.com › doi › sat"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T21:06:28.092385",
+  "cached_at": "2026-06-22T21:06:28.092667"
+}

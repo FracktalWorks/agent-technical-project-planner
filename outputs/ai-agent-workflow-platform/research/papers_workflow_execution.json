@@ -1,0 +1,392 @@
+{
+  "topic": "workflow execution engine state management scalability microservices",
+  "searched_at": "2026-05-16T14:46:22.837240",
+  "year_range": null,
+  "sources": "all",
+  "total_found": 60,
+  "unique_papers": 54,
+  "papers": [
+    {
+      "source": "google_scholar",
+      "id": "sukAgbIGNvsJ",
+      "title": "Data management in microservices: State of the practice, challenges, and research directions",
+      "authors": [
+        "R Laigner",
+        "Y Zhou",
+        "MAV Salles",
+        "Y Liu"
+      ],
+      "year": 2021,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 decomposing an application to achieve higher scalability in exchange for a weak consistency model. \u2026 In the second, it is challenging to assert whether a multi-microservice workflow has \u2026",
+      "citation_count": 170,
+      "venue": "R Laigner, Y Zhou, MAV Salles, Y Liu\u2026 - arXiv preprint arXiv \u2026, 2021 - arxiv.org",
+      "url": "https://arxiv.org/abs/2103.00170",
+      "publication_date": null,
+      "relevance_score": 27.329961103921537
+    },
+    {
+      "source": "google_scholar",
+      "id": "oh0iWK5co4IJ",
+      "title": "Containerized microservices: A survey of resource management frameworks",
+      "authors": [
+        "LM Al Qassem",
+        "T Stouraitis",
+        "E Damiani"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 manage the scalability of containerized microservices. Given the crucial role of containers in our microservice scalability \u2026 tail latency of microservice workflows and provides confidence \u2026",
+      "citation_count": 43,
+      "venue": "LM Al Qassem, T Stouraitis, E Damiani\u2026 - \u2026 Service Management, 2024 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10499978/",
+      "publication_date": null,
+      "relevance_score": 24.434526764861875
+    },
+    {
+      "source": "google_scholar",
+      "id": "E2irZnO6R9oJ",
+      "title": "Optimizing resource management for shared microservices: A scalable system design",
+      "authors": [
+        "S Luo",
+        "C Lin",
+        "K Ye",
+        "G Xu",
+        "L Zhang",
+        "G Yang"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 efficient and scalable resource management in a shared microservice execution framework to provide SLA guarantees with high probability. Erms characterizes microservice tail latency \u2026",
+      "citation_count": 33,
+      "venue": "S Luo, C Lin, K Ye, G Xu, L Zhang, G Yang\u2026 - ACM Transactions on \u2026, 2024 - dl.acm.org",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3631607",
+      "publication_date": null,
+      "relevance_score": 23.31478917042255
+    },
+    {
+      "source": "google_scholar",
+      "id": "SgRiXT1Na-EJ",
+      "title": "An architecture for self-managing microservices",
+      "authors": [
+        "G Toffetti",
+        "S Brunner",
+        "M Bl\u00f6chlinger",
+        "F Dudouet"
+      ],
+      "year": 2015,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 for management functionalities results in vendor lock-in effectively preventing cloud applications to adapt and run \u2026 that enables scalable and resilient self-management of microservices \u2026",
+      "citation_count": 186,
+      "venue": "G Toffetti, S Brunner, M Bl\u00f6chlinger, F Dudouet\u2026 - \u2026 incident management \u2026, 2015 - dl.acm.org",
+      "url": "https://dl.acm.org/doi/abs/10.1145/2747470.2747474",
+      "publication_date": null,
+      "relevance_score": 22.71841606536499
+    },
+    {
+      "source": "google_scholar",
+      "id": "Sn9zsrprpr0J",
+      "title": "Scaling microservices for enterprise applications: comprehensive strategies for achieving high availability, performance optimization, resilience, and \u2026",
+      "authors": [
+        "N Suleiman",
+        "Y Murtaza"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 27,
+      "venue": "N Suleiman, Y Murtaza - Applied Research in Artificial Intelligence and Cloud \u2026, 2024",
+      "url": null,
+      "publication_date": null,
+      "relevance_score": 22.471580313422194
+    },
+    {
+      "source": "google_scholar",
+      "id": "zmcSN3U9EXoJ",
+      "title": "Microservices for the Enterprise",
+      "authors": [
+        "K Indrasiri",
+        "P Siriwardena"
+      ],
+      "year": 2018,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 , we can scale the microservices that get more traffic without scaling other services. \u2026 management techniques of the microservices architecture in detail in Chapter 5, \u201cData Management\u2026",
+      "citation_count": 107,
+      "venue": "K Indrasiri, P Siriwardena - Apress, Berkeley, 2018 - Springer",
+      "url": "https://link.springer.com/content/pdf/10.1007/978-1-4842-3858-5.pdf",
+      "publication_date": null,
+      "relevance_score": 22.3342375548695
+    },
+    {
+      "source": "google_scholar",
+      "id": "_fU9y4WSC9EJ",
+      "title": "A case for microservices orchestration using workflow engines",
+      "authors": [
+        "A Nadeem",
+        "MZ Malik"
+      ],
+      "year": 2022,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 envision that workflow engines will do for microservices what Relational Database Systems did for information systems. We argue that workflow engines can relieve developers from \u2026",
+      "citation_count": 23,
+      "venue": "A Nadeem, MZ Malik - Proceedings of the ACM/IEEE 44th International \u2026, 2022 - dl.acm.org",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3510455.3512777",
+      "publication_date": null,
+      "relevance_score": 19.80211241711606
+    },
+    {
+      "source": "google_scholar",
+      "id": "ZLzgvRfpeQsJ",
+      "title": "Microservices and Data Architecture: Aligning Scalability with Data Flow",
+      "authors": [
+        "G Nookala"
+      ],
+      "year": 2023,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 microservices is essential for achieving scalability in today\u2019s fast-paced, data-driven environments. As organizations increasingly adopt microservices, \u2026 and scalability of microservices, \u2026",
+      "citation_count": 17,
+      "venue": "G Nookala - International Journal of Digital Innovation, 2023 - researchworkx.com",
+      "url": "https://researchworkx.com/index.php/ijdi/article/view/19",
+      "publication_date": null,
+      "relevance_score": 19.55272505103306
+    },
+    {
+      "source": "google_scholar",
+      "id": "7URdLKbQVYkJ",
+      "title": "A Scalable Microservices Architecture for Real-Time Data Processing in Cloud-Based Applications.",
+      "authors": [
+        "DN Reddy",
+        "R Suryodai",
+        "VK SB"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 analytics with windowing and fault-tolerant state management features, but they add system \u2026 such as complexity of combining distributed ML workflows, complexity of inter-service \u2026",
+      "citation_count": 9,
+      "venue": "DN Reddy, R Suryodai, VK SB\u2026 - International \u2026, 2025 - search.ebscohost.com",
+      "url": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=2158107X&AN=188536269&h=EMUWRVaht6PbnNbVyhoVWs0dGS6l%2BM6HuWB0B%2Fbs23o8TxqT4q9Zzk4dKkQLEGFyGVtFOXImYYpCRHBOfYa%2FMw%3D%3D&crl=c",
+      "publication_date": null,
+      "relevance_score": 19.0
+    },
+    {
+      "source": "google_scholar",
+      "id": "ZvYA2-60LG4J",
+      "title": "Investigation of microservice-based workflow management solutions for industrial automation",
+      "authors": [
+        "JG Represa",
+        "F Larrinaga",
+        "P Varga",
+        "W Ochoa",
+        "A Perez"
+      ],
+      "year": 2023,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 The architecture must support scalability by aggregating functionality in sub-workflows (eg, \u2026 where scalability is essential and data become a key factor for achieving workflow objectives [\u2026",
+      "citation_count": 14,
+      "venue": "JG Represa, F Larrinaga, P Varga, W Ochoa, A Perez\u2026 - Applied Sciences, 2023 - mdpi.com",
+      "url": "https://www.mdpi.com/2076-3417/13/3/1835",
+      "publication_date": null,
+      "relevance_score": 18.760912590556813
+    },
+    {
+      "source": "google_scholar",
+      "id": "F4Tra4PAAOsJ",
+      "title": "Interoperable and scalable data analysis with microservices: applications in metabolomics",
+      "authors": [
+        "P Emami Khoonsari",
+        "P Moreno",
+        "S Bergmann"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 2 showcase scalability and interoperability of our microservice-\u2026 Demonstrator 1: Scalability of microservices in a cloud \u2026 the computational scalability of an existing workflow on a large \u2026",
+      "citation_count": 36,
+      "venue": "P Emami Khoonsari, P Moreno, S Bergmann\u2026 - \u2026, 2019 - academic.oup.com",
+      "url": "https://academic.oup.com/bioinformatics/article-abstract/35/19/3752/5372675",
+      "publication_date": null,
+      "relevance_score": 18.68201724066995
+    },
+    {
+      "source": "semantic_scholar",
+      "id": "39f9a66ca0f45d2ea685e121c1f6aaa3b9ae139d",
+      "title": "A Blockchain-based and resource-aware process execution engine",
+      "authors": [
+        "Christian Sturm",
+        "Jonas Scalanczi",
+        "Stefan Sch\u00f6nig",
+        "S. Jablonski"
+      ],
+      "year": 2019,
+      "doi": "10.1016/J.FUTURE.2019.05.006",
+      "arxiv_id": null,
+      "abstract": "Abstract Business Process Management provides concepts for enterprises to design, document and execute their business processes. Involved artefacts establish the basis for a profound enhancement of processes, like performance improvements or a substantiate assignment of employees (resources) to tasks. These artefacts comprise process models for documentation purposes or Workflow Management Systems for executing processes. Those concepts are adopted well within single companies but are barely implemented for inter-organizational processes reasoned in a lack of trust between participating business partners. For instance, questions like who the host of the workflow engine is and thus have sovereignty over the process execution remains open. Besides expensive third parties, we believe that Blockchain Technology bears potential to solve the lack of trust due to automated consensus finding. We present a Blockchain-based process engine guaranteeing a tamper-proof execution, which is both, highly scalable regarding the size of process models as well as capable of considering employees captured in the organizational perspective of the process model. Comparable approaches suffer from lack of trustworthiness either, are not applicable for large process models, or do not include organizational concerns.",
+      "citation_count": 34,
+      "venue": "Future generations computer systems",
+      "url": "https://www.semanticscholar.org/paper/39f9a66ca0f45d2ea685e121c1f6aaa3b9ae139d",
+      "publication_date": "2019-11-01",
+      "relevance_score": 18.440680443502757
+    },
+    {
+      "source": "google_scholar",
+      "id": "gyzdmYSp-gcJ",
+      "title": "Microservices Architecture and API Management: A Comprehensive Study of Integration, Scalability, and Best Practices",
+      "authors": [
+        "A Owen"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 intricate relationship between microservices architecture and API management, highlighting \u2026 Microservices architecture, characterized by its modularity, scalability, and independence, \u2026",
+      "citation_count": 6,
+      "venue": "A Owen - International University of Applied Sciences, 2025 - researchgate.net",
+      "url": "https://www.researchgate.net/profile/Antony-Owen/publication/388952031_Microservices_Architecture_and_API_Management_A_Comprehensive_Study_of_Integration_Scalability_and_Best_Practices/links/67adcbb496e7fb48b9c0c2cd/Microservices-Architecture-and-API-Management-A-Comprehensive-Study-of-Integration-Scalability-and-Best-Practices.pdf",
+      "publication_date": null,
+      "relevance_score": 17.45098040014257
+    },
+    {
+      "source": "google_scholar",
+      "id": "0-tNyHbY4swJ",
+      "title": "Equivalence-enhanced microservice workflow orchestration to efficiently increase reliability",
+      "authors": [
+        "Z Song",
+        "E Tilevich"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 to increase service reliability and scalability, is inapplicable in \u2026 execution of equivalent microservices\u2014 microservices that \u2026 At runtime, an execution engine runs workflows by following \u2026",
+      "citation_count": 23,
+      "venue": "Z Song, E Tilevich - 2019 IEEE international conference on \u2026, 2019 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/8818304/",
+      "publication_date": null,
+      "relevance_score": 16.80211241711606
+    },
+    {
+      "source": "crossref",
+      "id": "10.21941/kcss/2023/2",
+      "title": "Scalability Benchmarking of Cloud-Native Applications Applied to Event-Driven Microservices",
+      "authors": [
+        "S\u00f6ren Henning"
+      ],
+      "year": null,
+      "doi": "10.21941/kcss/2023/2",
+      "arxiv_id": null,
+      "abstract": "<p>\n                    Cloud-native applications constitute a recent trend for designing large-scale software systems. This thesis introduces the Theodolite benchmarking method, allowing researchers and practitioners to conduct empirical \n                    scalability evaluations of cloud-native applications, their frameworks, configurations, and deployments. The benchmarking method is applied to event-driven microservices, a specific type of cloud-native applications that \n                    employ distributed stream processing frameworks to scale with massive data volumes. Extensive experimental evaluations benchmark and compare the scalability of various stream processing frameworks under different \n                    configurations and deployments, including different public and private cloud environments. These experiments show that the presented benchmarking method provides statistically sound results in an adequate amount of time. \n                    In addition, three case studies demonstrate that the Theodolite benchmarking method can be applied to a wide range of applications beyond stream processing.\n               </p>",
+      "citation_count": 2,
+      "venue": "",
+      "url": "https://doi.org/10.21941/kcss/2023/2",
+      "publication_date": null,
+      "relevance_score": 14.771212547196624
+    },
+    {
+      "source": "semantic_scholar",
+      "id": "be3e230efd4ee67ae57cd5ea8a3368d08c0f52e0",
+      "title": "SAASFEE: Scalable Scientific Workflow Execution Engine",
+      "authors": [
+        "M. Bux",
+        "J\u00f6rgen Brandt",
+        "Carsten Lipka",
+        "Kamal Hakimzadeh",
+        "J. Dowling",
+        "U. Leser"
+      ],
+      "year": 2015,
+      "doi": "10.14778/2824032.2824094",
+      "arxiv_id": null,
+      "abstract": null,
+      "citation_count": 27,
+      "venue": "Proceedings of the VLDB Endowment",
+      "url": "https://www.semanticscholar.org/paper/be3e230efd4ee67ae57cd5ea8a3368d08c0f52e0",
+      "publication_date": "2015-08-01",
+      "relevance_score": 14.471580313422193
+    },
+    {
+      "source": "semantic_scholar",
+      "id": "88a40a73b8b2b5b2bdd2863b4f946d55440f5466",
+      "title": "A Light-Weight Grid Workflow Execution Engine Enabling Client and Middleware Independence",
+      "authors": [
+        "E. Elmroth",
+        "F. Hern\u00e1ndez-Rodriguez",
+        "Johan Tordsson"
+      ],
+      "year": 2007,
+      "doi": "10.1007/978-3-540-68111-3_79",
+      "arxiv_id": null,
+      "abstract": null,
+      "citation_count": 26,
+      "venue": "Parallel Processing and Applied Mathematics",
+      "url": "https://www.semanticscholar.org/paper/88a40a73b8b2b5b2bdd2863b4f946d55440f5466",
+      "publication_date": "2007-09-09",
+      "relevance_score": 14.313637641589875
+    },
+    {
+      "source": "semantic_scholar",
+      "id": "d93ccdea39ef8133bafc56ad3a81cb85310d0528",
+      "title": "SCAFE: A Service-Centered Cloud-Native Workflow Engine Architecture",
+      "authors": [
+        "Zhi-xiu Ding",
+        "Yuanyuan Zhou",
+        "Shuai Wang",
+        "Changjun Jiang"
+      ],
+      "year": 2023,
+      "doi": "10.1109/TSC.2023.3259989",
+      "arxiv_id": null,
+      "abstract": "With the rapid development of manufacturing and cloud computing, more and more emerged cloud services provide a promising way to perform complex requirements efficiently. Workflow offers an effective way to assemble disparate services and interacts with them to construct business logic for user requests. Meanwhile, workflow engines are responsible for the control of workflow execution. However, existing engines usually support interaction between workflows and services or computing resources by tight binding approaches, which lack flexibility and scalability. Therefore, a flexible and decoupled architecture is essential to support automatic workflow management. To fill this gap, this paper proposes a novel service-centered cloud-native workflow architecture - SCAFE. The introduction of the service layer in SCAFE decouples the upper business services and lower execution resources, facilitating the independent and joint management of three execution objects (request - service - execution instance) involved in the cloud workflow lifecycle. We present a 2-stage scheduling model for the new architecture to support customized service optimization and resource-aware task scheduling. In addition, a fault-tolerant mechanism is integrated into resolving task execution exceptions quickly. We have successfully implemented a prototype tool to verify its flexibility and crucial functions, thus advancing the field workflow engines in cloud-native environments.",
+      "citation_count": 4,
+      "venue": "IEEE Transactions on Services Computing",
+      "url": "https://www.semanticscholar.org/paper/d93ccdea39ef8133bafc56ad3a81cb85310d0528",
+      "publication_date": "2023-09-01",
+      "relevance_score": 13.989700043360187
+    },
+    {
+      "source": "semantic_scholar",
+      "id": "446d50aaf8dee2bec44b2799592a78b695f9414f",
+      "title": "Multi-Agentic Plan-and-Solve Engine for Managing System of Systems via Natural Language",
+      "authors": [
+        "Csaba Heged\u00fcs",
+        "\u00c1. T\u00f3th",
+        "M\u00e1t\u00e9 Bancsics",
+        "P\u00e1l Varga"
+      ],
+      "year": 2025,
+      "doi": "10.1109/NOMS57970.2025.11073647",
+      "arxiv_id": null,
+      "abstract": "The management of complex Systems of Systems (SoS) often requires interacting with a variety of heterogeneous user interfaces and APIs across different components. This task becomes especially challenging when trying to dynamically manage resources real-time. In this paper, we propose a novel multi-agent architecture for an intent based solver engine, which leverages Large Language Models (LLMs) to facilitate system management via natural language interactions. Our engine utilizes multiple LLM agents to autonomously plan and execute user-intended tasks across various RESTful microservices, such as querying data or modifying system resources. The architecture is designed to support multimodal user input, offering transparency and explainability by allowing users to review and modify plans and workflow steps during execution. This approach combines LLM reasoning capabilities, prompt engineering, and multi-agentic patterns to automate decision-making while ensuring a high level of control for the user. The paper details the architecture and reference implementation of the proposed engine and showcases its capabilities through a practical use case.",
+      "citation_count": 2,
+      "venue": "IEEE/IFIP Network Operations and Management Symposium",
+      "url": "https://www.semanticscholar.org/paper/446d50aaf8dee2bec44b2799592a78b695f9414f",
+      "publication_date": "2025-05-12",
+      "relevance_score": 13.771212547196624
+    },
+    {
+      "source": "google_scholar",
+      "id": "AvPFMqnjInYJ",
+      "title": "Redefining a process engine as a microservice platform",
+      "authors": [
+        "AM Guti\u00e9rrez\u2013Fern\u00e1ndez",
+        "M Resinas"
+      ],
+      "year": 2016,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 workflow, such as purchase orders in ERP. To this end, we analyse the main required properties of a microservice and how a process engine \u2026 stages and manage scalability. These \u2026",
+      "citation_count": 21,
+      "venue": "AM Guti\u00e9rrez\u2013Fern\u00e1ndez, M Resinas\u2026 - \u2026 Process Management, 2016 - Springer",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-58457-7_19",
+      "publication_date": null,
+      "relevance_score": 13.424226808222063
+    }
+  ]
+}

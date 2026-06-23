@@ -1,0 +1,81 @@
+{
+  "query": "LiteLLM gateway vs OpenRouter Portkey 2026 self-hosted",
+  "mode": "search",
+  "total_results": 99,
+  "results": [
+    {
+      "title": "Best LLM Router and AI Gateway (2026)",
+      "url": "https://inworld.ai/resources/best-llm-router-ai-gateway",
+      "snippet": "Compare the top LLM routers and AI gateways in 2026: Inworld Router, OpenRouter, LiteLLM, Portkey, and Helicone. Find the best fit for your ...",
+      "position": 1,
+      "source": "https://inworld.ai › resources › best-llm-router-ai-gateway"
+    },
+    {
+      "title": "LiteLLM vs OpenRouter: Which is Best For You?",
+      "url": "https://www.truefoundry.com/blog/litellm-vs-openrouter",
+      "snippet": "Comparing LiteLLM vs OpenRouter is a choice between a self-hosted gateway and a managed SaaS. LiteLLM provides an open-source proxy for deep ...",
+      "position": 2,
+      "source": "https://www.truefoundry.com › blogs"
+    },
+    {
+      "title": "Best LLM gateway? : r/LLMDevs",
+      "url": "https://www.reddit.com/r/LLMDevs/comments/1fdii62/best_llm_gateway/",
+      "snippet": "I'm currently exploring options how to best give access to a variety of models across various vendors (eg OpenAI, Anthropic etc.) to our employees…it's ...",
+      "position": 3,
+      "source": "60+ comments · 1 year ago"
+    },
+    {
+      "title": "3 OpenRouter alternatives to prioritize evaluating in 2026",
+      "url": "https://www.merge.dev/blog/openrouter-alternatives",
+      "snippet": "Pick LiteLLM over OpenRouter when you're ready to treat the “LLM gateway” as your infrastructure layer, not a hosted aggregator. Here are more specific reasons:.",
+      "position": 4,
+      "source": "https://www.merge.dev › blog › openrouter-alternatives"
+    },
+    {
+      "title": "6 best LLM gateways for developers in 2026 - Braintrust",
+      "url": "https://www.braintrust.dev/articles/best-llm-gateways-2026",
+      "snippet": "Compare top LLM gateways: Braintrust Gateway, OpenRouter, LiteLLM, Helicone, Inworld Router, and Portkey.",
+      "position": 5,
+      "source": "https://www.braintrust.dev › Articles"
+    },
+    {
+      "title": "Best AI Gateway Solutions",
+      "url": "https://portkey.ai/buyers-guide/ai-gateway-solutions",
+      "snippet": "LiteLLM. LiteLLM is an open-source, self-hosted AI gateway that provides an OpenAI-compatible interface for routing requests across multiple LLM ...",
+      "position": 6,
+      "source": "https://portkey.ai › buyers-guide › ai-gateway-solutions"
+    },
+    {
+      "title": "Best AI LLM Routers and OpenRouter Alternatives in 2026",
+      "url": "https://pinggy.io/blog/best_ai_llm_routers_openrouter_alternatives/",
+      "snippet": "Portkey is better when you want a richer production gateway. LiteLLM is better when you want the router inside your own infrastructure. ngrok AI ...",
+      "position": 7,
+      "source": "https://pinggy.io › blog › best_ai_llm_routers_openrout..."
+    },
+    {
+      "title": "Best AI Gateway Tools in 2026 for Scalable LLM Applications",
+      "url": "https://dev.to/lightningdev123/best-ai-gateway-tools-in-2026-for-scalable-llm-applications-4dg",
+      "snippet": "If you want a quick start, OpenRouter is hard to beat. If you need structure and control, Portkey or LiteLLM are worth exploring. And if your ...",
+      "position": 8,
+      "source": "https://dev.to › lightningdev123 › best-ai-gateway-tools..."
+    },
+    {
+      "title": "Stop Juggling LLM APIs: 8 Gateways Ranked 2026 | TECHSY",
+      "url": "https://techsy.io/en/blog/best-llm-gateway-tools",
+      "snippet": "LiteLLM -- Best Overall 2. OpenRouter -- Best Managed Gateway 3. Portkey -- Best for Production Guardrails 4. Helicone -- Best for Observability ...",
+      "position": 9,
+      "source": "https://techsy.io › Home › Blog"
+    },
+    {
+      "title": "Portkey vs LiteLLM vs OpenRouter: LLM Gateway 2026",
+      "url": "https://www.pkgpulse.com/guides/portkey-vs-litellm-vs-openrouter-llm-gateway-2026",
+      "snippet": "LiteLLM is the open-source Python proxy that gives you one OpenAI-compatible API for 100+ LLMs — self-host it and route anywhere. Portkey is the ...",
+      "position": 10,
+      "source": "https://www.pkgpulse.com › Guides"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:26:47.134952",
+  "cached_at": "2026-05-25T15:26:47.135189"
+}

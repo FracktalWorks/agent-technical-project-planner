@@ -1,0 +1,81 @@
+{
+  "query": "embedding model 2026 best small fast self-hosted nomic bge gte",
+  "mode": "search",
+  "total_results": 79,
+  "results": [
+    {
+      "title": "The Best Open-Source Embedding Models in 2026",
+      "url": "https://www.bentoml.com/blog/a-guide-to-open-source-embedding-models",
+      "snippet": "gte-multilingual-base is the latest model in Alibaba Group's GTE (General Text Embedding) family. It stands out for its strong performance in ...",
+      "position": 1,
+      "source": "https://www.bentoml.com › blog › a-guide-to-open-sou..."
+    },
+    {
+      "title": "Open-source embedding models: which one's the best?",
+      "url": "https://www.reddit.com/r/Rag/comments/1nro65j/opensource_embedding_models_which_ones_the_best/",
+      "snippet": "I’m building a memory engine to add memory to LLMs and agents. Embeddings are a pretty big part of the pipeline, so I was curious which open-source embedding ...",
+      "position": 2,
+      "source": "10+ comments · 8 months ago"
+    },
+    {
+      "title": "Best Embedding Model for RAG 2026: 10 Models Compared",
+      "url": "https://milvus.io/blog/choose-embedding-model-rag-2026.md",
+      "snippet": "Gemini Embedding 2 is the best all-rounder. Open-source Qwen3-VL-2B beats closed-source APIs on cross-modal tasks. If you need to compress ...",
+      "position": 3,
+      "source": "https://milvus.io › blog › choose-embedding-model-rag..."
+    },
+    {
+      "title": "Best Open-Source Embedding Models Benchmarked and ...",
+      "url": "https://supermemory.ai/blog/best-open-source-embedding-models-benchmarked-and-ranked/",
+      "snippet": "You'll get: A breakdown of BGE, E5, Nomic, and MiniLM models, and when to use which; Tradeoffs on accuracy, latency, and embedding speed; A ...",
+      "position": 4,
+      "source": "https://supermemory.ai › blog › best-open-source-embed..."
+    },
+    {
+      "title": "Best Embedding Models 2026: Our Picks After Testing 6 on ...",
+      "url": "https://pecollective.com/tools/best-embedding-models/",
+      "snippet": "BGE-M3 from BAAI is the strongest open-source embedding model available. ... For self-hosted production, BGE-M3 (best quality-cost) or Nomic ...",
+      "position": 5,
+      "source": "https://pecollective.com › Tools"
+    },
+    {
+      "title": "Top 5 Open-Source Embedding Models in 2026",
+      "url": "https://www.knowledgenile.com/blogs/top-ranked-open-source-embedding-models/",
+      "snippet": "We have listed open-source embedding models in 2026, including EmbeddingGemma-300M, bge-m3, Nomic Embed Text V2, GTE-multilingual, & more.",
+      "position": 6,
+      "source": "https://www.knowledgenile.com › Blogs"
+    },
+    {
+      "title": "The best open-source embedding models",
+      "url": "https://www.baseten.co/blog/the-best-open-source-embedding-models/",
+      "snippet": "Nomic's code embedding model delivers outstanding performance on code embedding and retrieval tasks, rivaling the best closed-source models (and ...",
+      "position": 7,
+      "source": "https://www.baseten.co › blog › the-best-open-source-e..."
+    },
+    {
+      "title": "Finding the Best Open-Source Embedding Model for RAG",
+      "url": "https://www.tigerdata.com/blog/finding-the-best-open-source-embedding-model-for-rag",
+      "snippet": "This blog post will walk you through an easy-to-replicate workflow for comparing open-source embedding models using Ollama, an open-source platform for running ...",
+      "position": 8,
+      "source": "https://www.tigerdata.com › blog › finding-the-best-ope..."
+    },
+    {
+      "title": "Best Embedding Models in 2026 - Tested & Ranked",
+      "url": "https://mixpeek.com/curated-lists/best-embedding-models",
+      "snippet": "Self-hosting with models like Jina v5, BGE-M3, or Nomic Embed makes sense when you need data sovereignty, have high enough volume for the GPU cost to be ...",
+      "position": 9,
+      "source": "https://mixpeek.com › Curated Lists"
+    },
+    {
+      "title": "Open Source Embedding Models Benchmark for RAG",
+      "url": "https://aimultiple.com/open-source-embedding-models",
+      "snippet": "We benchmarked 14 open-source embedding models, self-hosted on a single H100, across 500+ manually curated retrieval queries spanning legal ...",
+      "position": 10,
+      "source": "https://aimultiple.com › AI › RAG"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:26:05.417078",
+  "cached_at": "2026-05-25T15:26:05.417438"
+}

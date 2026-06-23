@@ -1,0 +1,387 @@
+{
+  "topic": "LoRa satellite IoT backhaul store-and-forward remote sensing",
+  "searched_at": "2026-06-22T20:43:20.670140",
+  "year_range": null,
+  "sources": "all",
+  "total_found": 40,
+  "unique_papers": 38,
+  "papers": [
+    {
+      "source": "google_scholar",
+      "id": "klMYjhjs358J",
+      "title": "Trends in LPWAN technologies for LEO satellite constellations in the NewSpace context",
+      "authors": [
+        "O Ledesma",
+        "P Lamo",
+        "JA Fraire"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 This study applies satellite constellations in Internet of Things (IoT) \u2026 It comprehensively categorizes and describes the \u2026 LoRa and NB-IoT technologies into their satellite systems to \u2026",
+      "citation_count": 39,
+      "venue": "O Ledesma, P Lamo, JA Fraire - Electronics, 2024 - mdpi.com",
+      "url": "https://www.mdpi.com/2079-9292/13/3/579",
+      "publication_date": null,
+      "relevance_score": 24.02059991327962
+    },
+    {
+      "source": "google_scholar",
+      "id": "Yd3hpkR7TOwJ",
+      "title": "Design and analysis of low-power IoT in remote areas with NTN opportunistic connectivity",
+      "authors": [
+        "G Giambene",
+        "EO Addo",
+        "Q Chen"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 backhaul satellite connectivity, can provide Internet access to \u2026 -power IoT ground nodes connect with LoRa GWs onboard \u2026 like LEO satellite system; (ii) A stand-alone Store-and-Forward (\u2026",
+      "citation_count": 14,
+      "venue": "G Giambene, EO Addo, Q Chen\u2026 - IEEE Transactions on \u2026, 2024 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10702435/",
+      "publication_date": null,
+      "relevance_score": 19.760912590556813
+    },
+    {
+      "source": "google_scholar",
+      "id": "iIxEHUnwVyYJ",
+      "title": "Adapting lora ground stations for low-latency imaging and inference from lora-enabled cubesats",
+      "authors": [
+        "A Gadre",
+        "Z Machester",
+        "S Kumar"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 backhauls also present an attractive low-latency backhaul \u2026 agriculture, atmospheric monitoring and remote sensing. On one end, \u2026 Store and forward CubeSat using LoRa technology and \u2026",
+      "citation_count": 12,
+      "venue": "A Gadre, Z Machester, S Kumar - ACM Transactions on Sensor Networks, 2024 - dl.acm.org",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3675170",
+      "publication_date": null,
+      "relevance_score": 19.13943352306837
+    },
+    {
+      "source": "crossref",
+      "id": "10.3390/rs14174232",
+      "title": "Performance Evaluation of Random Access Methods for IoT-over-Satellite",
+      "authors": [
+        "Chiu Chun Chan",
+        "Bassel Al Homssi",
+        "Akram Al-Hourani"
+      ],
+      "year": 2022,
+      "doi": "10.3390/rs14174232",
+      "arxiv_id": null,
+      "abstract": "Low Earth orbit (LEO) satellite constellations are currently being explored to provide global and seamless coverage for IoT-over-Satellite applications. Random access techniques require low transmission overhead providing a compatible route for IoT-over-Satellite applications, however, coming at the expense of the offered quality-of-service. In this paper, we develop a realistic uplink performance framework that incorporates many practical parameters such as the satellite availability, packet collision and interference, Doppler shift, and impairments experienced in a typical Satellite-to-Ground channel. The framework is capable of assessing multiple key performance indicators of the overall IoT-over-Satellite random access system. The performance is presented in terms of the bit error rate, packet error rate, and the energy wasted per IoT device. To emulate a realistic IoT-over-Satellite network, LoRa modulated traffic is first generated and injected into the Satellite-to-Ground channel. The results indicate high resistance to Doppler shifts even without any Doppler correction and provide some resistance to highly congested environments.",
+      "citation_count": 17,
+      "venue": "Remote Sensing",
+      "url": "https://doi.org/10.3390/rs14174232",
+      "publication_date": null,
+      "relevance_score": 18.55272505103306
+    },
+    {
+      "source": "crossref",
+      "id": "10.3390/rs15235603",
+      "title": "Satellite-Based Localization of IoT Devices Using Joint Doppler and Angle-of-Arrival Estimation",
+      "authors": [
+        "Iza Mohamad Hashim",
+        "Akram Al-Hourani"
+      ],
+      "year": 2023,
+      "doi": "10.3390/rs15235603",
+      "arxiv_id": null,
+      "abstract": "While global navigation satellite system (GNSS) technologies have always been the go-to solution for localization problems, they may not be the best choice for some Internet-of-Things (IoT) applications due to the incurred power consumption and cost. In this paper, we present an alternative satellite-based localization method exploiting the signature of Doppler shifts and angle-of-arrival measurements as seen by a low-Earth-orbit (LEO) satellite. We first derive the joint likelihood function of the measurements, which is represented as a combination of three Gaussian distributions. Then, we show that the maximum likelihood problem reduces to a more-efficient mean squared error minimization in the Gaussian case as inferred from real measurements we collected from low-Earth-orbit satellite using a tracking ground station. Thus, we propose utilizing a stochastic optimizer to search for the global minimum of the mean squared error, which represents the location of the ground IoT device as estimated by the satellite platform. The emulated results show that the IoT device localization, in such a realistic model, can be performed with sufficient accuracy for IoT applications.",
+      "citation_count": 11,
+      "venue": "Remote Sensing",
+      "url": "https://doi.org/10.3390/rs15235603",
+      "publication_date": null,
+      "relevance_score": 17.79181246047625
+    },
+    {
+      "source": "crossref",
+      "id": "10.3390/rs12101666",
+      "title": "Performance Modeling Framework for IoT-over-Satellite Using Shared Radio Spectrum",
+      "authors": [
+        "Chiu Chun Chan",
+        "Akram Al-Hourani",
+        "Jinho Choi",
+        "Karina Mabell Gomez",
+        "Sithamparanathan Kandeepan"
+      ],
+      "year": 2020,
+      "doi": "10.3390/rs12101666",
+      "arxiv_id": null,
+      "abstract": "Delivering Internet-of-Things (IoT) connectivity over satellite is a promising solution for applications in remote and sparsely populated areas. These applications range from smart agriculture, logistics, asset tracking to emergency services. Using a shared radio spectrum with terrestrial services will facilitate a cost-effective and rapid deployment of IoT-over-Satellite since it reduces the administrative and financial hurdles of leasing a dedicated segment of the spectrum. Although IoT-over-Satellite communication provides larger service coverage, the vast number of IoT devices also increase the interference in the satellite uplink channel, and it becomes a significant challenge for the reliable performance of the IoT-over-satellite. In this paper, we propose a framework for modeling the performance of IoT-over-Satellite access systems when sharing the radio spectrum with terrestrial networks. We take into consideration several important aspects, namely; satellite orbit, terrestrial IoT devices uplink interference, atmosphere and gas absorption, and the probability of line-of-sight. The performance of the overall system is presented in terms of the uplink signal-to-interference-plus-noise ratio (SINR), and thus the time-availability of the satellite link during a typical pass. We focus on low earth orbit satellites due to their potential use in IoT applications, where we evaluate the framework using actual parameters of satellites located in 300\u2013800 km orbits. Furthermore, the paper presents a numercial model to obtain the most suitable antenna beamwidth that maximizes the link-availability of the satellite link by the simultaneous reduction in the terrestrial interference and the boosting of the underlying IoT signal of interest.",
+      "citation_count": 16,
+      "venue": "Remote Sensing",
+      "url": "https://doi.org/10.3390/rs12101666",
+      "publication_date": null,
+      "relevance_score": 16.304489213782738
+    },
+    {
+      "source": "google_scholar",
+      "id": "dvX9YAwzQycJ",
+      "title": "Satellite IoT in Practice: A First Measurement Study on Network Availability, Performance, and Costs",
+      "authors": [
+        "W Chai",
+        "J Liu",
+        "Z Zhang",
+        "X Xia",
+        "Y Zheng",
+        "N Hou"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 satellites using existing terrestrial technologies like LoRa. \u2026 gateways using LTE for backhaul connections with the Internet\u2026 providers typically follow the same store-and-forward data \u2026",
+      "citation_count": 3,
+      "venue": "W Chai, J Liu, Z Zhang, X Xia, Y Zheng, N Hou\u2026 - Proceedings of the \u2026, 2025 - dl.acm.org",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3730567.3764496",
+      "publication_date": null,
+      "relevance_score": 15.020599913279625
+    },
+    {
+      "source": "google_scholar",
+      "id": "zmRZ9l56FvYJ",
+      "title": "Satellite systems in the era of 5g internet of things",
+      "authors": [
+        "M Conti"
+      ],
+      "year": 2021,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 backhauling of LEO satellite data by higher orbit satellites is \u2026 the LoRa adaptability in the IoT use case for LEO satellites. In \u2026 of store and forward satellite architectures and LEO satellites). \u2026",
+      "citation_count": 6,
+      "venue": "M Conti - 2021 - amsdottorato.unibo.it",
+      "url": "https://amsdottorato.unibo.it/id/eprint/9879/",
+      "publication_date": null,
+      "relevance_score": 13.450980400142567
+    },
+    {
+      "source": "google_scholar",
+      "id": "39JFiZhycwMJ",
+      "title": "Integration of terrestrial and nonterrestrial networks for extending connectivity in rural remote areas",
+      "authors": [
+        "S Stiri",
+        "MR Palattella",
+        "MF Awan",
+        "A Ram\u00edrez-Arroyo"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 Satellite backhauling is presented in several scenarios as an enabler to extend coverage \u2026 backhaul network, it is forwarded to the remote server, following a store-and-forward approach. \u2026",
+      "citation_count": 1,
+      "venue": "S Stiri, MR Palattella, MF Awan, A Ram\u00edrez-Arroyo\u2026 - Non-Terrestrial \u2026, 2026 - Elsevier",
+      "url": "https://www.sciencedirect.com/science/article/pii/B9780443265266000025",
+      "publication_date": null,
+      "relevance_score": 13.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "MqMSTmG_66MJ",
+      "title": "An assessment of IoT via satellite: Technologies, services and possibilities",
+      "authors": [
+        "R Birkeland",
+        "D Palma"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 , including LoRA, SigFox and 5G alternatives such as NB-IoT. The \u2026 IoT Satellite systems typically provide a store-andforward \u2026 5G backhaul, 5G/IoT direct access to UE and 5G/IoT relayed \u2026",
+      "citation_count": 8,
+      "venue": "R Birkeland, D Palma - Proc. Int. Astronaut. Congr. IAC, 2019 - researchgate.net",
+      "url": "https://www.researchgate.net/profile/Roger-Birkeland-2/publication/337464987_An_assessment_of_IoT_via_satellite_Technologies_Services_and_Possibilities/links/5dd8ef21458515dc2f45a365/An-assessment-of-IoT-via-satellite-Technologies-Services-and-Possibilities.pdf",
+      "publication_date": null,
+      "relevance_score": 12.542425094393248
+    },
+    {
+      "source": "google_scholar",
+      "id": "5QXRvvxHEaUJ",
+      "title": "Integrating Terrestrial and Non-Terrestrial Networks for Reliable Rural Coverage in Agriculture and Smart Grids",
+      "authors": [
+        "S Goyal",
+        "KK Gattupalli",
+        "B Rallabandi"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 It will involve the adoption of 5G standalone (SA) and NTN extensions, Low-Power Wide \u2026 detection, store-and-forward capabilities, and local decision-making during backhaul loss. 3. \u2026",
+      "citation_count": 1,
+      "venue": "S Goyal, KK Gattupalli, B Rallabandi\u2026 - 2025 1st IEEE Uttar \u2026, 2025 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11390331/",
+      "publication_date": null,
+      "relevance_score": 12.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "tMSuk1b4Ut0J",
+      "title": "Applications and Business Prospects of Integrated Machine\u2010Type Communications and Satellite Networks",
+      "authors": [
+        "M Guadalupi",
+        "R Ferr\u00fas",
+        "J Ferrer"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 Semtech\u2019s LoRa and 3GPP NB-IoT are currently positioned as \u2026 connectivity technologies but in need of satellite backhaul. \u2026 of store and forward capabilities, allowing the satellite to \u2026",
+      "citation_count": 1,
+      "venue": "M Guadalupi, R Ferr\u00fas, J Ferrer\u2026 - \u2026 and Satellites for IoT \u2026, 2024 - Wiley Online Library",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119982159.ch13",
+      "publication_date": null,
+      "relevance_score": 11.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "KEMTZquZwu0J",
+      "title": "Proposal and Review of a Ground Sensor Terminal (GST) Design for Environmental Data Collection and LoRa-Based CubeSat Missions",
+      "authors": [
+        "RFV de Mello",
+        "ABAR Lima",
+        "FAM Lima",
+        "ES da Silva"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 advancements in satellitebased remote sensing systems. \u2026 communication, it was proposed a data collection platform to \u2026 , using both satellite and terrestrial backhauls to send data to a \u2026",
+      "citation_count": 1,
+      "venue": "RFV de Mello, ABAR Lima, FAM Lima, ES da Silva\u2026 - 2024 - repositorio.ufsc.br",
+      "url": "https://repositorio.ufsc.br/handle/123456789/270036",
+      "publication_date": null,
+      "relevance_score": 11.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.1109/36.135819",
+      "title": "The forward problem and corrections for the SSM/T satellite microwave temperature sounder",
+      "authors": [
+        "H.E. Fleming",
+        "N.C. Grody",
+        "E.J. Kratz"
+      ],
+      "year": 1991,
+      "doi": "10.1109/36.135819",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 11,
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+      "url": "https://doi.org/10.1109/36.135819",
+      "publication_date": null,
+      "relevance_score": 10.79181246047625
+    },
+    {
+      "source": "google_scholar",
+      "id": "s6jUJwiJWMoJ",
+      "title": "Feasibility of Long Range Wide Area Network (LoRaWAN) Technology for LEO Applications",
+      "authors": [
+        "J Combs",
+        "J Garcia",
+        "B Malphrus"
+      ],
+      "year": 2023,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 LoRa is widely implemented in the Internet of Things (IoT) and \u2026 through Wi-Fi, Ethernet, or another backhaul connection.\u2026 to enhance LoRa and LoRaWAN technology for use in satellite-to\u2026",
+      "citation_count": 1,
+      "venue": "J Combs, J Garcia, B Malphrus - 2023 - digitalcommons.usu.edu",
+      "url": "https://digitalcommons.usu.edu/smallsat/2023/all2023/244/",
+      "publication_date": null,
+      "relevance_score": 10.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.22215/etd/2025-16373",
+      "title": "Enhanced FSO (Free Space Optical) Data Backhaul for Satellite IoT Networks in the Presence of Adverse Weather Conditions",
+      "authors": [
+        "Ethan Alexander Fettes"
+      ],
+      "year": null,
+      "doi": "10.22215/etd/2025-16373",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.22215/etd/2025-16373",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.15368/theses.2009.60",
+      "title": "STORE AND FORWARD ROUTING FOR SPARSE PICO-SATELLITE SENSOR NETWORKS WITH DATA-MULES",
+      "authors": [
+        "Trevor Joseph Koritza"
+      ],
+      "year": null,
+      "doi": "10.15368/theses.2009.60",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.15368/theses.2009.60",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "google_scholar",
+      "id": "cGonTYzRITwJ",
+      "title": "MULTIPASS: IoT scheduling over a multilayer NTN architecture",
+      "authors": [
+        "M Afhamisis",
+        "MR Palattella"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 remain disconnected from satellite backhaul infrastructures. \u2026 LoRa transmissions with aerial and orbital scheduling, it \u2026 for store-and-forward operation, while they are collecting IoT \u2026",
+      "citation_count": 0,
+      "venue": "M Afhamisis, MR Palattella - EURASIP Journal on Wireless \u2026, 2026 - Springer",
+      "url": "https://link.springer.com/article/10.1186/s13638-025-02548-8",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "google_scholar",
+      "id": "CzkX5yoIAkEJ",
+      "title": "Evaluating SCHC under Intermittent Connectivity: Insights from Satellite IoT",
+      "authors": [
+        "R Munoz-Lara",
+        "M D\u00edaz"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 delay, using a LoRabased DtS-IoT scenario as a representative use \u2026 operation has been examined in the context of satellite IoT. \u2026 , and storeand-forward components, and validate it with \u2026",
+      "citation_count": 0,
+      "venue": "R Munoz-Lara, M D\u00edaz\u2026 - IEEE Internet of Things \u2026, 2026 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11501685/",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "google_scholar",
+      "id": "7d2m2pXpvioJ",
+      "title": "Direct-to-satellite internet of things (DtS-IoT): a tutorial review on architectures, protocols, and future directions",
+      "authors": [
+        "S Akar",
+        "A Compagnoni",
+        "JA Fraire"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 traffic and forwards it to the satellite through a backhaul link ( \u2026 via a satellite backhaul rather than a terrestrial one. \u2026 for DtS-IoT, ie, LoRa, LR-FHSS, and NB-IoT, highlighting physical-\u2026",
+      "citation_count": 0,
+      "venue": "S Akar, A Compagnoni, JA Fraire\u2026 - \u2026 in Communications and \u2026, 2026 - frontiersin.org",
+      "url": "https://www.frontiersin.org/journals/communications-and-networks/articles/10.3389/frcmn.2026.1750955/full",
+      "publication_date": null,
+      "relevance_score": 10.0
+    }
+  ]
+}

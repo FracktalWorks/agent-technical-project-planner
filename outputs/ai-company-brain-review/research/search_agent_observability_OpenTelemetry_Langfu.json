@@ -1,0 +1,81 @@
+{
+  "query": "agent observability OpenTelemetry Langfuse Phoenix Arize 2026 open source",
+  "mode": "search",
+  "total_results": 94,
+  "results": [
+    {
+      "title": "Top 5 LLM and Agent Observability Tools in 2026",
+      "url": "https://mlflow.org/top-5-agent-observability-tools/",
+      "snippet": "Arize Phoenix: ML Monitoring Meets Observability. Arize Phoenix is the open source observability tool from Arize AI, a company that started in classical ML ...",
+      "position": 1,
+      "source": "https://mlflow.org › top-5-agent-observability-tools"
+    },
+    {
+      "title": "Agent Observability: LangSmith, Langfuse, Arize 2026",
+      "url": "https://www.digitalapplied.com/blog/agent-observability-platforms-langsmith-langfuse-arize-2026",
+      "snippet": "Open-source observability platform. Self-hostable on Postgres + ClickHouse; cloud tier from $59/seat. Framework-agnostic via OpenTelemetry.",
+      "position": 2,
+      "source": "https://www.digitalapplied.com › Blog"
+    },
+    {
+      "title": "Top Open Source LLM Observability Tools in 2026",
+      "url": "https://openobserve.ai/blog/llm-observability-tools/",
+      "snippet": "Arize Phoenix is a source-available observability platform built specifically for LLM applications, RAG pipelines, and agent workflows. Built on OpenTelemetry ...",
+      "position": 3,
+      "source": "https://openobserve.ai › Blog"
+    },
+    {
+      "title": "Langfuse vs. Arize AX / Arize Phoenix",
+      "url": "https://langfuse.com/faq/all/best-phoenix-arize-alternatives",
+      "snippet": "This article compares Langfuse and Arize AI and Arize Phoenix for LLM observability, analytics, evaluations, testing, and annotation.",
+      "position": 4,
+      "source": "https://langfuse.com › best-phoenix-arize-alternatives"
+    },
+    {
+      "title": "LLMOps Observability: LangSmith vs Arize vs Langfuse ...",
+      "url": "https://medium.com/@kanerika/llmops-observability-langsmith-vs-arize-vs-langfuse-vs-w-b-f1baeabd1bbf",
+      "snippet": "Phoenix is their open-source LLM observability library, available at phoenix.arize.com. The two serve different segments: Phoenix for ...",
+      "position": 5,
+      "source": "2 weeks ago"
+    },
+    {
+      "title": "Arize Phoenix Alternatives 2026: Top 7 for Agent ...",
+      "url": "https://laminar.sh/article/arize-phoenix-alternatives-2026",
+      "snippet": "The best Arize Phoenix alternatives for 2026, ranked for agent observability and debugging: Laminar, Langfuse, LangSmith, Braintrust, Weave, ...",
+      "position": 6,
+      "source": "https://laminar.sh › article › arize-phoenix-alternatives-2..."
+    },
+    {
+      "title": "Industry standard observability tool : r/Rag",
+      "url": "https://www.reddit.com/r/Rag/comments/1gghx59/industry_standard_observability_tool/",
+      "snippet": "I would say, just use any tool which supports Opentelemetry natively. Grafana and SigNoz are generally top 2 options in open source.",
+      "position": 7,
+      "source": "20+ comments · 1 year ago"
+    },
+    {
+      "title": "Latitude vs Langfuse, LangSmith, Arize, and Braintrust (2026)",
+      "url": "https://latitude.so/blog/best-llm-observability-tools-agents-latitude-vs-langfuse-langsmith",
+      "snippet": "Arize Phoenix. What it does: Open-source OpenTelemetry-native observability and evaluation project from Arize AI. Provides agent trace ...",
+      "position": 8,
+      "source": "https://latitude.so › blog › best-llm-observability-tools-a..."
+    },
+    {
+      "title": "Best AI agent observability tools in 2026 | Breyta Blog",
+      "url": "https://breyta.ai/blog/best-ai-agent-observability-tools",
+      "snippet": "Phoenix is open source with vendor-agnostic tracing. A managed platform sits on top. Both are discussed in Maxim's RAG observability guide and ...",
+      "position": 9,
+      "source": "https://breyta.ai › Blog"
+    },
+    {
+      "title": "15 AI Agent Observability Tools in 2026: AgentOps & ...",
+      "url": "https://aimultiple.com/agentic-monitoring",
+      "snippet": "AI agent observability tools, such as Langfuse and Arize, help gather detailed traces (a record of a program or transaction's execution) and ...",
+      "position": 10,
+      "source": "https://aimultiple.com › ... › Agentic AI Frameworks"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:54.160377",
+  "cached_at": "2026-05-25T15:25:54.160641"
+}

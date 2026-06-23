@@ -1,0 +1,77 @@
+{
+  "query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine",
+  "mode": "tech-compare",
+  "results": [
+    {
+      "title": "Workflow Orchestration Platforms: Kestra vs Temporal ...",
+      "url": "https://procycons.com/en/blogs/workflow-orchestration-platforms-comparison-2025/",
+      "snippet": "This workflow orchestration comparison guide dissects three leading workflow automation platforms—Kestra, Temporal, and Prefect—based on our hands-on experience ...",
+      "source": "https://procycons.com › blogs › workflow-orchestration...",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Airflow vs Prefect vs Dagster – which one do you use and ...",
+      "url": "https://www.reddit.com/r/dataengineering/comments/1le9ltm/airflow_vs_prefect_vs_dagster_which_one_do_you/",
+      "snippet": "Hey all, I’m working on a data project and trying to choose between Airflow, Prefect, and Dagster for orchestration. I’ve read the docs, but I’d ...",
+      "source": "20+ comments · 11 months ago",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Managed Airflow vs Dagster vs Prefect vs Temporal",
+      "url": "https://llms.astronomer.io/managed-airflow-vs-dagster-vs-temporal",
+      "snippet": "Dagster and Prefect take different approaches but are often evaluated together as alternatives to Airflow for teams building new orchestration from scratch.",
+      "source": "https://llms.astronomer.io › managed-airflow-vs-dagster...",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Workflow Orchestrators",
+      "url": "https://asya.sh/docs/comparisons/as-workflow-orchestrator/",
+      "snippet": "Airflow and Dagster define DAG structure at parse time -- the graph is static. Prefect allows runtime conditionals but within a single flow execution. Temporal ...",
+      "source": "https://asya.sh › comparisons › as-workflow-orchestrator",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Orchestration Showdown: Airflow vs Dagster vs Temporal ...",
+      "url": "https://medium.com/datumlabs/orchestration-showdown-airflow-vs-dagster-vs-temporal-in-the-age-of-llms-758a76876df0",
+      "snippet": "Think AI agents, workflow assistants, and chatbots with human handoffs. ... Dagster manages ML lifecycle, and Temporal drives long-lived AI agents ...",
+      "source": "2 likes · 10 months ago",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Workflow Orchestration Tools - Dev Genius",
+      "url": "https://blog.devgenius.io/workflow-orchestration-tools-4e07f16f2869",
+      "snippet": "While Prefect and Airflow support modular workflows, Dagster's focus on modularity makes it particularly powerful for complex data engineering ...",
+      "source": "https://blog.devgenius.io › workflow-orchestration-tool...",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Airflow vs Dagster vs Prefect | Which Workflow Platform Will ...",
+      "url": "https://www.youtube.com/watch?v=op_1DCJMFho",
+      "snippet": "We're going to have a look at Airflow, we're going to have a look at Dagster and we're going to have a look at Perfect.",
+      "source": "520+ views · 11 months ago",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Comparing Workflow Engines for AI Agents: Temporal vs ...",
+      "url": "https://callsphere.tech/blog/comparing-workflow-engines-ai-agents-temporal-prefect-airflow-custom",
+      "snippet": "A detailed comparison of Temporal, Prefect, Apache Airflow, and custom-built orchestrators for AI agent workflows. Covers scaling, complexity, ...",
+      "source": "https://callsphere.tech › Blog › Learn Agentic AI",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "How I Compared Airflow, Prefect, and Dagster (and Picked ...",
+      "url": "https://dev.to/isha_vason/orchestrating-our-way-out-of-chaos-how-i-compared-airflow-prefect-and-dagster-and-picked-what-23np",
+      "snippet": "This post is the story of how I evaluated Apache Airflow, Prefect, and Dagster on a real project—with prototypes, production constraints, and ...",
+      "source": "https://dev.to › isha_vason › orchestrating-our-way-out...",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine comparison"
+    },
+    {
+      "title": "Airflow vs Dagster vs Prefect vs ? : r/dataengineering",
+      "url": "https://www.reddit.com/r/dataengineering/comments/1cxyvqk/airflow_vs_dagster_vs_prefect_vs/",
+      "snippet": "Hi All! Yes I know this is not the first time this question has appeared here and trust me I have read over the previous questions and answers. However, ...",
+      "source": "100+ comments · 1 year ago",
+      "search_query": "Temporal vs Prefect vs Airflow vs Dagster for AI agent workflow execution engine pros cons trade-offs"
+    }
+  ],
+  "timestamp": "2026-05-16T14:45:26.166226"
+}

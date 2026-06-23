@@ -1,0 +1,81 @@
+{
+  "query": "small language model agent 2026 Qwen Phi Llama best tool use",
+  "mode": "search",
+  "total_results": 88,
+  "results": [
+    {
+      "title": "Best Small Language Models 2026: 12 SLMs for 8GB RAM",
+      "url": "https://localaimaster.com/blog/small-language-models-guide-2026",
+      "snippet": "Tool Use (BFCL V2), 25.7%, 67.0%. Speed (Q4), 60+ tok/s, 40-60 tok/s. Best for: Tool calling, structured outputs, mobile deployment. ollama pull ...",
+      "position": 1,
+      "source": "https://localaimaster.com › Blog"
+    },
+    {
+      "title": "The Best Open-Source Small Language Models (SLMs) in ...",
+      "url": "https://www.bentoml.com/blog/the-best-open-source-small-language-models",
+      "snippet": "For many teams, proprietary models like GPT-5 feel like an easy way out. ... tool-using and agentic workflows. Large context for its size. It ...",
+      "position": 2,
+      "source": "https://www.bentoml.com › blog › the-best-open-sourc..."
+    },
+    {
+      "title": "Top 10 Small Language Models [SLMs] in 2026",
+      "url": "https://www.intuz.com/blog/best-small-language-models",
+      "snippet": "Top 15 AI Software Development Companies in USA. Explore Now. Factor ... 6 Best AI Tools for Small & Medium Businesses. Artificial ...",
+      "position": 3,
+      "source": "https://www.intuz.com › Blog"
+    },
+    {
+      "title": "What's the smallest, most effective model for function ...",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1jd8lwp/whats_the_smallest_most_effective_model_for/",
+      "snippet": "I’m looking for a compact, highly efficient model that performs well on function calling. For now I’m thinking <= 4b parameters (do you consider ...",
+      "position": 4,
+      "source": "20+ comments · 1 year ago"
+    },
+    {
+      "title": "TOP local AI models (gguf) for complete web app ...",
+      "url": "https://discuss.huggingface.co/t/top-local-ai-models-gguf-for-complete-web-app-development-no-coding-for-2026/174336",
+      "snippet": "Why this stack wins: Ollama now directly launches coding tools like Claude Code, OpenCode, and Codex, and its docs explicitly say agents and ...",
+      "position": 5,
+      "source": "https://discuss.huggingface.co › top-local-ai-models-gg..."
+    },
+    {
+      "title": "Open-Source LLMs in 2026: Best AI Models",
+      "url": "https://medium.com/@servifyspheresolutions/the-free-models-running-the-world-af6a3d2e8758",
+      "snippet": "Pairs well with developer tools like Cline and Aider; works over any OpenAI-compatible API. Best for: Focused coding tasks. 4. BigCode / ...",
+      "position": 6,
+      "source": "50+ likes · 2 weeks ago"
+    },
+    {
+      "title": "Top 17 Small Language Models (SLMs)",
+      "url": "https://www.analyticsvidhya.com/blog/2024/12/top-small-language-models/",
+      "snippet": "Unlike many larger models, Phi-4 aims to strike a balance between capability and resource efficiency. Hence making it a practical tool for real- ...",
+      "position": 7,
+      "source": "https://www.analyticsvidhya.com › blog › 2024/12 › to..."
+    },
+    {
+      "title": "5 Small Language Models for Agentic Tool Calling",
+      "url": "https://www.kdnuggets.com/5-small-language-models-for-agentic-tool-calling",
+      "snippet": "Here are 5 small language models that hare one important trait: they all support structured tool calling in a compact, open-weight package.",
+      "position": 8,
+      "source": "https://www.kdnuggets.com › 5-small-language-models-f..."
+    },
+    {
+      "title": "Top 15 Small Language Models for 2026",
+      "url": "https://www.datacamp.com/blog/top-small-language-models",
+      "snippet": "If you're into software development, Pythia is great for handling structured, logic-based tasks where accuracy and logic are key. It's perfect ...",
+      "position": 9,
+      "source": "https://www.datacamp.com › Blog › Artificial Intelligence"
+    },
+    {
+      "title": "The Ultimate Local AI Tier List For 2026",
+      "url": "https://www.youtube.com/watch?v=pr9fsrK8nmQ",
+      "snippet": "Set up ALL Local AI Tools here: https://zenvanriel.com/open-source ⚡ Become a high-earning AI engineer: https://aiengineer.community/join ...",
+      "position": 10,
+      "source": "56.2K+ views · 2 months ago"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:48.202439",
+  "cached_at": "2026-05-25T15:25:48.202979"
+}

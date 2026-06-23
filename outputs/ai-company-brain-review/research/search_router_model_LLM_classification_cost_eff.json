@@ -1,0 +1,81 @@
+{
+  "query": "router model LLM classification cost efficient RouteLLM 2026",
+  "mode": "search",
+  "total_results": 144,
+  "results": [
+    {
+      "title": "RouteLLM: Learning to Route LLMs from Preference Data",
+      "url": "https://openreview.net/forum?id=8sSqNntaMr",
+      "snippet": "We introduce a training framework for learning efficient router models that dynamically select between a stronger and weaker LLM during inference.",
+      "position": 1,
+      "source": "https://openreview.net › forum"
+    },
+    {
+      "title": "Building an LLM Router for High-Quality and Cost-Effective ...",
+      "url": "https://www.anyscale.com/blog/building-an-llm-router-for-high-quality-and-cost-effective-responses",
+      "snippet": "This tutorial provides an in-depth guide on building an LLM router based on a causal-LLM classifier, starting with generating labeled data, ...",
+      "position": 2,
+      "source": "https://www.anyscale.com › blog › building-an-llm-route..."
+    },
+    {
+      "title": "Best LLM Router and AI Gateway (2026)",
+      "url": "https://inworld.ai/resources/best-llm-router-ai-gateway",
+      "snippet": "This guide compares the five LLM routers and AI gateways worth evaluating in 2026, based on routing intelligence, model coverage, pricing ...",
+      "position": 3,
+      "source": "https://inworld.ai › resources › best-llm-router-ai-gateway"
+    },
+    {
+      "title": "What Is an LLM Router? Automatic Model Routing for Cost ...",
+      "url": "https://www.morphllm.com/llm-router",
+      "snippet": "An LLM router is a classification layer between your application and the model providers. ... Add the router cost ($0.001 per classification ...",
+      "position": 4,
+      "source": "https://www.morphllm.com › llm-router"
+    },
+    {
+      "title": "Not-Diamond/awesome-ai-model-routing",
+      "url": "https://github.com/Not-Diamond/awesome-ai-model-routing",
+      "snippet": "RouteLLM*: RouteLLM is a framework for serving and evaluating LLM routers. Semantic Router*: Route inputs to different models using semantic embeddings. Unify: ...",
+      "position": 5,
+      "source": "https://github.com › Not-Diamond › awesome-ai-model-..."
+    },
+    {
+      "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+      "url": "https://arxiv.org/html/2406.18665v4",
+      "snippet": "We introduce a training framework for learning efficient router models that dynamically select between a stronger and weaker LLM during inference.",
+      "position": 6,
+      "source": "https://arxiv.org › html"
+    },
+    {
+      "title": "RouteLLM achieves 90% GPT4o Quality AND 80% CHEAPER",
+      "url": "https://www.youtube.com/watch?v=GhXQKz5WKSA",
+      "snippet": "RouteLLM, a new project, and paper from lmsys.org, allows for the intelligent routing of prompts to the \"right\" model. It achieves 90% of ...",
+      "position": 7,
+      "source": "56.5K+ views · 1 year ago"
+    },
+    {
+      "title": "How Robust Are Router-LLMs? Analysis of the Fragility of ...",
+      "url": "https://aclanthology.org/2026.eacl-long.351.pdf",
+      "snippet": "Large language model (LLM) routing has emerged as a crucial strategy for balancing com- putational costs with performance by dynam-.",
+      "position": 8,
+      "source": "https://aclanthology.org › 2026.eacl-long.351.pdf"
+    },
+    {
+      "title": "RouteLLM: An Innovative Routing Solution for LLMs Using ...",
+      "url": "https://medium.com/@doubletaken/routellm-an-innovative-routing-solution-for-llms-using-preference-data-3e766af69026",
+      "snippet": "RouteLLM combines two types of LLMs — a high-capability model and a low-cost model — allowing it to choose the optimal model based on the ...",
+      "position": 9,
+      "source": "1 year ago"
+    },
+    {
+      "title": "RouteLLM: An Open-Source Framework for Cost-Effective ...",
+      "url": "https://lmsys.org/blog/2024-07-01-routellm/",
+      "snippet": "A principled framework for LLM routing based on preference data. We formalize the problem of LLM routing and explore augmentation techniques to improve router ...",
+      "position": 10,
+      "source": "https://lmsys.org › blog › 2024-07-01-routellm"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:57.617340",
+  "cached_at": "2026-05-25T15:25:57.617822"
+}

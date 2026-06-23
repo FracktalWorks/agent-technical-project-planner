@@ -1,0 +1,12 @@
+[
+  {"query":"prompt caching Anthropic OpenAI 2026 cost reduction agent","mode":"search","output":".tmp/ai-company-brain-review/prompt_caching.json","num_results":10},
+  {"query":"LightRAG GraphRAG 2026 self-hosted knowledge graph agent memory","mode":"search","output":".tmp/ai-company-brain-review/graphrag_2026.json","num_results":10},
+  {"query":"vLLM SGLang local inference 2026 throughput agents","mode":"search","output":".tmp/ai-company-brain-review/inference_2026.json","num_results":10},
+  {"query":"semantic cache GPTCache redis vector LLM 2026","mode":"search","output":".tmp/ai-company-brain-review/semantic_cache.json","num_results":10},
+  {"query":"MCP Model Context Protocol servers ClickUp Zoho Odoo 2026","mode":"search","output":".tmp/ai-company-brain-review/mcp_servers.json","num_results":10},
+  {"query":"small language model agent 2026 Qwen Phi Llama best tool use","mode":"search","output":".tmp/ai-company-brain-review/small_models.json","num_results":10},
+  {"query":"agent observability OpenTelemetry Langfuse Phoenix Arize 2026 open source","mode":"search","output":".tmp/ai-company-brain-review/observability_2026.json","num_results":10},
+  {"query":"router model LLM classification cost efficient RouteLLM 2026","mode":"search","output":".tmp/ai-company-brain-review/router_llm.json","num_results":10},
+  {"query":"context compression LLMLingua agent token reduction 2026","mode":"search","output":".tmp/ai-company-brain-review/context_compression.json","num_results":10},
+  {"query":"embedding model 2026 best small fast self-hosted nomic bge gte","mode":"search","output":".tmp/ai-company-brain-review/embeddings_2026.json","num_results":10}
+]

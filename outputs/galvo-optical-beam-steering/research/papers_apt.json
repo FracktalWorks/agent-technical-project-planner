@@ -1,0 +1,301 @@
+{
+  "topic": "acquisition pointing tracking APT optical link beam stabilization feedback control",
+  "searched_at": "2026-06-06T09:02:48.666176",
+  "year_range": null,
+  "sources": "all",
+  "total_found": 30,
+  "unique_papers": 29,
+  "papers": [
+    {
+      "source": "google_scholar",
+      "id": "Yi23RVKOSRAJ",
+      "title": "Development of multitarget acquisition, pointing, and tracking system for airborne laser communication",
+      "authors": [
+        "Q Li",
+        "L Liu",
+        "X Ma",
+        "SL Chen",
+        "H Yun"
+      ],
+      "year": 2018,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 APT system is proposed aiming at the communication with cluster UAVs. The designed APT system share one main optical system \u2026 of the system performance and robust stability. \u03c9bc \u2026",
+      "citation_count": 97,
+      "venue": "Q Li, L Liu, X Ma, SL Chen, H Yun\u2026 - IEEE Transactions on \u2026, 2018 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/8452986/",
+      "publication_date": null,
+      "relevance_score": 21.912260756924947
+    },
+    {
+      "source": "google_scholar",
+      "id": "S0D9bAcBMTIJ",
+      "title": "Pointing Acquisition and Tracking System for Free Space Optical Communication Based on Integrated Optical Phased Array",
+      "authors": [
+        "L Chen",
+        "L Zhu",
+        "H Du",
+        "X Wang",
+        "S Shen"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 system based on integrated optical phased array (OPA) and four quadrant detector (QD) is demonstrated. Rapid azimuth beam \u2026 , QD is used as the feedback unit to continuously detect \u2026",
+      "citation_count": 12,
+      "venue": "L Chen, L Zhu, H Du, X Wang, S Shen\u2026 - IEEE Photonics \u2026, 2025 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11048403/",
+      "publication_date": null,
+      "relevance_score": 20.13943352306837
+    },
+    {
+      "source": "google_scholar",
+      "id": "HZPRAg7t0EYJ",
+      "title": "High-precision dynamic pointing method for improving the acquisition performance of laser communication between high-altitude platform stations",
+      "authors": [
+        "J Wang",
+        "Y Song",
+        "H Jiang",
+        "T Wang",
+        "K Dong",
+        "Y Liu"
+      ],
+      "year": 2023,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "Fast and stable acquisition is the prerequisite for establishing a space laser communication links. In this paper, the acquisition technology of establishing a space laser communication \u2026",
+      "citation_count": 10,
+      "venue": "J Wang, Y Song, H Jiang, T Wang, K Dong, Y Liu - Optik, 2023 - Elsevier",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0030402623001171",
+      "publication_date": null,
+      "relevance_score": 17.413926851582254
+    },
+    {
+      "source": "google_scholar",
+      "id": "FHRtLCVUIrMJ",
+      "title": "High accuracy and multi-target acquisition, pointing and tracking under satellite micro-vibrations",
+      "authors": [
+        "Q Li",
+        "L Liu",
+        "H Yang"
+      ],
+      "year": 2020,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 multi-target APT system by employing the shared optical structure \u2026 The coarse APT process aims to stabilize the multiple targets in \u2026 for feedback control of the FSMs (FSM 3 and FSM 4). \u2026",
+      "citation_count": 17,
+      "venue": "Q Li, L Liu, H Yang - Microgravity Science and Technology, 2020 - Springer",
+      "url": "https://link.springer.com/article/10.1007/s12217-020-09804-0",
+      "publication_date": null,
+      "relevance_score": 16.55272505103306
+    },
+    {
+      "source": "google_scholar",
+      "id": "y1UGWo3KMg0J",
+      "title": "Analysis and correction of geometrical error-induced pointing errors of a space laser communication APT system",
+      "authors": [
+        "F Zhang",
+        "P Ruan",
+        "J Han",
+        "Y Li"
+      ],
+      "year": 2021,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 affect the pointing accuracy of the APT (acquisition pointing and tracking) system greatly, in \u2026 [ Citation 7 ] However, in these APT systems, the pointing error of the optical axis induced by \u2026",
+      "citation_count": 13,
+      "venue": "F Zhang, P Ruan, J Han, Y Li - International Journal of \u2026, 2021 - Taylor & Francis",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/15599612.2021.1895923",
+      "publication_date": null,
+      "relevance_score": 16.46128035678238
+    },
+    {
+      "source": "google_scholar",
+      "id": "w9xEEvLthlwJ",
+      "title": "Research progress of acquisition, pointing and tracking in optical wireless communication system",
+      "authors": [
+        "L Jingyuan",
+        "C Ruidong",
+        "Y Haifeng",
+        "B Bo"
+      ],
+      "year": 2022,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 The acquisition, pointing, and tracking (APT) system is the \u2026 and design of airborne laser communication stabilized pod[J]. \u2026 system, compound axis control system and beam detection \u2026",
+      "citation_count": 10,
+      "venue": "L Jingyuan, C Ruidong, Y Haifeng, B Bo\u2026 - Opto-Electronic \u2026, 2022 - oejournal.org",
+      "url": "https://www.oejournal.org/oee/en/article/id/62ce317a99d88171c95f55bb",
+      "publication_date": null,
+      "relevance_score": 16.413926851582254
+    },
+    {
+      "source": "google_scholar",
+      "id": "vkEUcG_QumUJ",
+      "title": "Pointing, acquisition, and tracking (PAT) technology for inter-satellite laser links",
+      "authors": [
+        "C Liu",
+        "F Wen",
+        "F Fan"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 research on the link establishment time, link stability, and \u2026 PAT system\u2019s beam tracking error was generally less than 2\u03bcrad [19]. \u2026 , the acquisition and tracking functions between optical \u2026",
+      "citation_count": 4,
+      "venue": "C Liu, F Wen, F Fan - AOPC 2024: Laser Technology and \u2026, 2024 - spiedigitallibrary.org",
+      "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13492/134920C/Pointing-acquisition-and-tracking-PAT-technology-for-inter-satellite-laser/10.1117/12.3046162.short",
+      "publication_date": null,
+      "relevance_score": 14.989700043360187
+    },
+    {
+      "source": "google_scholar",
+      "id": "zkmGZ3sVGsAJ",
+      "title": "Analysis of coaxiality error induced by the cube corner retro-reflector geometrical and assembly errors of an acquisition, pointing, and tracking system",
+      "authors": [
+        "D Li",
+        "Z Mao",
+        "L Sun",
+        "H Zhang",
+        "F Zhang"
+      ],
+      "year": 2023,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 of the APT system, such as acquisition probability and link stability. \u2026 optical path (beam outgoing path) and the communication \u2026 This kind of error can be corrected based on the feedback \u2026",
+      "citation_count": 4,
+      "venue": "D Li, Z Mao, L Sun, H Zhang, F Zhang - Photonics, 2023 - mdpi.com",
+      "url": "https://www.mdpi.com/2304-6732/10/10/1176",
+      "publication_date": null,
+      "relevance_score": 13.989700043360187
+    },
+    {
+      "source": "google_scholar",
+      "id": "uRWRWLP3GfsJ",
+      "title": "Pointing, acquisition, and tracking",
+      "authors": [
+        "RG Marshalek"
+      ],
+      "year": 2018,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 beam as a stable reference, and efficiently measuring and attenuating the disturbances via an optical feedback control loop. \u2026 use inputs from an IMU to stabilize the terminal LOS. This is \u2026",
+      "citation_count": 12,
+      "venue": "RG Marshalek - Near-Earth Laser Communications, 2018 - api.taylorfrancis.com",
+      "url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781420015447-3&type=chapterpdf",
+      "publication_date": null,
+      "relevance_score": 13.139433523068368
+    },
+    {
+      "source": "google_scholar",
+      "id": "5Uq2jQmRKMsJ",
+      "title": "Research and Dynamic Demonstration Test of One-Point to Multi-Point Space Laser Communication System",
+      "authors": [
+        "J Wang",
+        "Y Song",
+        "H Jiang",
+        "T Wang"
+      ],
+      "year": 2021,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 A multi-target acquisition, pointing and tracking system (APT) \u2026 -down feedforward stabilization method. The structure of the \u2026 the laser link, we propose an optical antenna linkage control \u2026",
+      "citation_count": 5,
+      "venue": "J Wang, Y Song, H Jiang, T Wang\u2026 - 2021 13th International \u2026, 2021 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/9702032/",
+      "publication_date": null,
+      "relevance_score": 12.781512503836437
+    },
+    {
+      "source": "google_scholar",
+      "id": "nwvBy_Yj91oJ",
+      "title": "Dynamic adaptive underwater laser communication acquisition pointing and tracking system",
+      "authors": [
+        "K Zhang",
+        "Z Li",
+        "Z Wang",
+        "K Wang"
+      ],
+      "year": 2023,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 optical attenuator and photoelectric tracking system, a dynamic adaptive underwater laser communication APT control system is \u2026 stability of underwater laser communication links. The \u2026",
+      "citation_count": 2,
+      "venue": "K Zhang, Z Li, Z Wang, K Wang\u2026 - \u2026 Lasers and Applications \u2026, 2023 - spiedigitallibrary.org",
+      "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12761/1276116/Dynamic-adaptive-underwater-laser-communication-acquisition-pointing-and-tracking-system/10.1117/12.2689230.short",
+      "publication_date": null,
+      "relevance_score": 11.771212547196624
+    },
+    {
+      "source": "google_scholar",
+      "id": "Or96isYnTJ0J",
+      "title": "Pointing, acquisition, and tracking for directional wireless communications networks",
+      "authors": [
+        "J Rzasa"
+      ],
+      "year": 2012,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 optical communications (FSO) where beam widths can approach 10\u00b5rad at 1550nm for long distance links. \u2026 lasers for alignment, fast beam steering, platform stabilization, and gigabit+ \u2026",
+      "citation_count": 14,
+      "venue": "J Rzasa - 2012 - drum.lib.umd.edu",
+      "url": "https://drum.lib.umd.edu/bitstreams/c0fb87dd-1c16-4317-922c-01da3885cf45/download",
+      "publication_date": null,
+      "relevance_score": 11.760912590556813
+    },
+    {
+      "source": "crossref",
+      "id": "10.1117/12.977974",
+      "title": "Optimal Motion Stabilization Control Of An Electro-Optical Sight System",
+      "authors": [
+        "William J. Bigley",
+        "Steven P. Tsao"
+      ],
+      "year": 1989,
+      "doi": "10.1117/12.977974",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 12,
+      "venue": "SPIE Proceedings",
+      "url": "https://doi.org/10.1117/12.977974",
+      "publication_date": null,
+      "relevance_score": 11.139433523068368
+    },
+    {
+      "source": "google_scholar",
+      "id": "3GKmXHY99v4J",
+      "title": "Acquisition, Pointing, and Tracking",
+      "authors": [
+        "X Ke"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 APT systems to design an acquisition, pointing, and tracking \u2026 as the beam stabilizer to eliminate the optical axis deviation at \u2026 feedback information to realize stable beam alignment and \u2026",
+      "citation_count": 1,
+      "venue": "X Ke - Handbook of Optical Wireless Communication, 2024 - Springer",
+      "url": "https://link.springer.com/content/pdf/10.1007/978-981-97-1522-0_12.pdf",
+      "publication_date": null,
+      "relevance_score": 11.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.1109/acc.2009.5160679",
+      "title": "Laser beam pointing and stabilization by intensity feedback control",
+      "authors": [
+        "Nestor O. Perez-Arancibia",
+        "James S. Gibson",
+        "Tsu-Chin Tsao"
+      ],
+      "year": 2009,
+      "doi": "10.1109/acc.2009.5160679",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 9,
+      "venue": "2009 American Control Conference",
+      "url": "https://doi.org/10.1109/acc.2009.5160679",
+      "publication_date": null,
+      "relevance_score": 10.0
+    }
+  ]
+}

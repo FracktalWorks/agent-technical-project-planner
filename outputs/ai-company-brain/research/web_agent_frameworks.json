@@ -1,0 +1,74 @@
+{
+  "query": "multi-agent AI framework company operations LangGraph CrewAI AutoGen 2025",
+  "mode": "search",
+  "total_results": 117,
+  "results": [
+    {
+      "title": "Agentic AI #3 — Top AI Agent Frameworks in 2025: ...",
+      "url": "https://medium.com/@iamanraghuvanshi/agentic-ai-3-top-ai-agent-frameworks-in-2025-langchain-autogen-crewai-beyond-2fc3388e7dec",
+      "snippet": "In 2025, AI agents will move from prototypes to production. They will build apps, analyse data, coordinate tasks, and even collaborate with other agents.",
+      "position": 1,
+      "source": "60+ likes · 12 months ago"
+    },
+    {
+      "title": "LangGraph vs CrewAI vs AutoGen: Which AI Agent ...",
+      "url": "https://www.linkedin.com/pulse/langgraph-vs-crewai-autogen-which-ai-agent-framework-suits-shiv-kumar-f6vrc",
+      "snippet": "In this comprehensive blog, we'll explore the core strengths, architectural differences, and enterprise use cases for each framework, helping ...",
+      "position": 2,
+      "source": "8 reactions · 9 months ago"
+    },
+    {
+      "title": "CrewAI vs LangGraph vs AutoGen: Choosing the Right ...",
+      "url": "https://www.datacamp.com/tutorial/crewai-vs-langgraph-vs-autogen",
+      "snippet": "In this tutorial, I will walk you through a detailed comparison of three leading multi-agent AI frameworks: CrewAI, LangGraph, and AutoGen.",
+      "position": 3,
+      "source": "https://www.datacamp.com › Tutorials › AI Agents"
+    },
+    {
+      "title": "Comprehensive comparison of every AI agent framework in ...",
+      "url": "https://www.reddit.com/r/LangChain/comments/1rnc2u9/comprehensive_comparison_of_every_ai_agent/",
+      "snippet": "Comprehensive comparison of every AI agent framework in 2026 — LangChain, LangGraph, CrewAI, AutoGen, Mastra, DeerFlow, and 20+ more. I've ...",
+      "position": 4,
+      "source": "10+ comments · 2 months ago"
+    },
+    {
+      "title": "LangGraph vs CrewAI vs AutoGen: AI Agent Framework ...",
+      "url": "https://www.meta-intelligence.tech/en/insight-ai-agent-frameworks",
+      "snippet": "Which AI agent framework should you use for production? Compare LangGraph (state graphs), CrewAI (role-based agents), and AutoGen ...",
+      "position": 5,
+      "source": "https://www.meta-intelligence.tech › Home › Insights"
+    },
+    {
+      "title": "AutoGen vs LangGraph vs CrewAI vs OpenDevin",
+      "url": "https://blog.stackademic.com/autogen-vs-langgraph-vs-crewai-vs-opendevin-open-source-agent-framework-battle-2025-9232864f1e10",
+      "snippet": "AutoGen vs LangGraph vs CrewAI vs OpenDevin: Open Source Agent Framework Battle 2025 Everyone's calling it an “agent framework battle,” but ...",
+      "position": 6,
+      "source": "https://blog.stackademic.com › autogen-vs-langgraph-v..."
+    },
+    {
+      "title": "AI Agent Frameworks: A Detailed Comparison",
+      "url": "https://www.turing.com/resources/ai-agent-frameworks",
+      "snippet": "This guide compares six leading AI agent frameworks—LangGraph, LlamaIndex, CrewAI, Microsoft Semantic Kernel, Microsoft AutoGen, and OpenAI ...",
+      "position": 7,
+      "source": "https://www.turing.com › resources › ai-agent-framewo..."
+    },
+    {
+      "title": "The Top 5 AI Agent Frameworks in 2025: A Comparative ...",
+      "url": "https://automatos.app/blog/top-5-ai-agent-frameworks-2025",
+      "snippet": "This post compares the top five AI agent frameworks of 2025—LangGraph, Microsoft AutoGen, CrewAI, Semantic Kernel Agent Framework, and OpenAI ...",
+      "position": 8,
+      "source": "https://automatos.app › Blog"
+    },
+    {
+      "title": "Best AI Agent Frameworks 2025: LangGraph, CrewAI ...",
+      "url": "https://www.getmaxim.ai/articles/top-5-ai-agent-frameworks-in-2025-a-practical-guide-for-ai-builders/",
+      "snippet": "If you need branching control and explicit state, consider LangGraph. For multi-agent collaboration, look at CrewAI or AutoGen. For rapid ...",
+      "position": 9,
+      "source": "https://www.getmaxim.ai › articles › top-5-ai-agent-fra..."
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:57:18.691037",
+  "cached_at": "2026-05-25T14:57:18.691327"
+}

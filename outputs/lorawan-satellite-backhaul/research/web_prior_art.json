@@ -1,0 +1,112 @@
+{
+  "query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing",
+  "mode": "prior-art",
+  "results": [
+    {
+      "title": "NTN LoRaWAN Expanding Connectivity Beyond Terrestrial ...",
+      "url": "https://resources.lora-alliance.org/private-vs-public-networks/ntn-lorawan-expanding-connectivity-beyond-terrestrial-limits",
+      "snippet": "LoRaWAN technology enables seamless communication with LEO, MEO, and GEO satellites through Long Range Frequency Hopping Spread Spectrum (LR-FHSS).",
+      "source": "https://resources.lora-alliance.org › ntn-lorawan-expand...",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "Internet of Things Node with Real-Time LoRa GEO Satellite ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12568013/",
+      "snippet": "The novelty of this study lies in the development and characterization of an IoT node prototype that leverages direct-to-satellite connectivity ...",
+      "source": "https://pmc.ncbi.nlm.nih.gov › articles › PMC12568013",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "Feasibility of Long Range Wide Area Network (LoRaWAN) ...",
+      "url": "https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=5770&context=smallsat",
+      "snippet": "This paper will describe the feasibility of LoRaWAN technology for LEO applications through the evaluation of a LoRaWAN space-based end device, its development ...",
+      "source": "https://digitalcommons.usu.edu › cgi › viewcontent",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "Lorawan technology for satellite communication",
+      "url": "https://www.facebook.com/groups/1643387719051153/posts/7760218310701366/",
+      "snippet": "Discover how LoRaWAN® enables seamless communication with Low Earth Orbit (LEO), Medium Earth Orbit (MEO), and Geostationary Orbit (GEO) ...",
+      "source": "1 comment · 2 years ago",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "LoRaWAN Data Backhaul Using Satellite Connectivity",
+      "url": "https://www.groundcontrol.com/blog/lorawan-data-backhaul-using-satellite-connectivity/",
+      "snippet": "We'll see how LoRaWAN and satellite connectivity can work together to maximize coverage, connectivity, and cost control.",
+      "source": "https://www.groundcontrol.com › blog › lorawan-data-b...",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "IoT4EO Service Definition & Preliminary Specification v1.0.pdf",
+      "url": "https://indico.esa.int/event/513/attachments/6225/10697/IoT4EO%20Service%20Definition%20&%20Preliminary%20Specification%20v1.0.pdf",
+      "snippet": "operations, as telemetry is 'downlinked' from LEO satellites to a Ground Station (G/S). • Download: Ground Gateway to LEO EO User Equipment (UE ...",
+      "source": "https://indico.esa.int › event › attachments › IoT...",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "LORA-to-LEO Satellite—A Review with Performance Analysis",
+      "url": "https://www.mdpi.com/2079-9292/15/1/46",
+      "snippet": "Section 3 focuses on the design and technical aspects of LoRa transceivers that enable Direct-to-Satellite (D2S) communication. It covers the challenges of ...",
+      "source": "https://www.mdpi.com › ...",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "LoRaWAN Live: Munich - The Fusion of LoRaWAN and ...",
+      "url": "https://resources.lora-alliance.org/youtube-all-videos-2/lorawan-live-munich-the-fusion-of-lorawan-and-satellite-for-iot-solutions",
+      "snippet": "By integrating the low-power, wide-area networking technology of LoRaWAN with satellite communication, this fusion offers global IoT coverage, ...",
+      "source": "https://resources.lora-alliance.org · Jul 10, 2024",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "LoRaWAN architecture for satellite communications in an ...",
+      "url": "https://www.researchgate.net/figure/LoRaWAN-architecture-for-satellite-communications-in-an-LEO_fig5_377862844",
+      "snippet": "This study applies satellite constellations in Internet of Things (IoT) communications, specifically within low-power wide-area network (LPWAN) technologies ...",
+      "source": "https://www.researchgate.net › figure › LoRaWAN-arch...",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "UAV-Assisted IoT-to-NTN: A Two-Hop Emergency Gateway ...",
+      "url": "https://thesis.unipd.it/retrieve/1474d472-cf39-4669-a0e0-cb825c21a7ac/Cakmakci_UmutBerk.pdf",
+      "snippet": "A UAV acts as a gateway between ground LoRa devices and a 5G NR–NTN S-band backhaul to a LEO satellite. We implement the system in ns-3 by ...",
+      "source": "https://thesis.unipd.it › Cakmakci_UmutBerk",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing reference architecture design"
+    },
+    {
+      "title": "Live Webinar: LoRaWAN Relay and satellite",
+      "url": "https://www.youtube.com/watch?v=P6o38UOGRvk",
+      "snippet": "Explore cost-effective strategies to enhance (indoor) coverage using Satellite Relay LoRaWAN, minimising deployment efforts · Dive into satellite ...",
+      "source": "1.4K+ views · 2 years ago",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing system implementation case study"
+    },
+    {
+      "title": "Multi-Gateway LoRaWAN Throughput Modeling in Direct-to ...",
+      "url": "https://laas.hal.science/hal-04749023v1/file/_Juan___Santi__Multi_Gateway_LoRa_Throughput_Model_for_DtS_IoT.pdf",
+      "snippet": "Lo-. RaWAN distinctively allows multiple gateways to receive uplink packets simultaneously, an appealing feature for proliferated. DtS-IoT ...",
+      "source": "https://laas.hal.science › file ›",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing system implementation case study"
+    },
+    {
+      "title": "LORA-to-LEO Satellite: A Review with Performance Analysis",
+      "url": "https://www.preprints.org/manuscript/202511.2021",
+      "snippet": "Simulation results demonstrate that optimized LoRa parameters can enhance communication reliability and energy efficiency, making it a viable ...",
+      "source": "https://www.preprints.org › manuscript",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing system implementation case study"
+    },
+    {
+      "title": "jwwthu/Satellite-Open-Source: This is the repository for ...",
+      "url": "https://github.com/jwwthu/Satellite-Open-Source",
+      "snippet": "This is a module for the ndnSIM simulator for deploying massive LEO satellite constellations using NDN as the communication backend. OpenSAND: Link. OpenSAND is ...",
+      "source": "https://github.com › jwwthu › Satellite-Open-Source",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing open source project github"
+    },
+    {
+      "title": "Low cost Lora satellite ground station options",
+      "url": "https://www.facebook.com/groups/snocomakers/posts/5635040913212866/",
+      "snippet": "A low cost ground station, capable of receiving LoRa satellite transmissions, for $40! https://galopago. github.io/english/lora-satelite-ground- ...",
+      "source": "2 comments · 3 years ago",
+      "search_query": "LoRaWAN satellite gateway ground station hub to LEO satellite relay IoT remote sensing open source project github"
+    }
+  ],
+  "timestamp": "2026-06-22T20:42:43.614139"
+}

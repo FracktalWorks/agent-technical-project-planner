@@ -1,0 +1,81 @@
+{
+  "query": "CubeSat IoT communication payload SDR software defined radio LEO satellite store forward",
+  "mode": "search",
+  "total_results": 2780,
+  "results": [
+    {
+      "title": "Software Defined Radios (SDRs) for space and satellite ... - Blog",
+      "url": "https://blog.satsearch.co/2022-06-27-software-defined-radios-sdrs-for-space-and-satellite-applications",
+      "snippet": "Software Defined Radios (SDRs) can improve satellite communications and related processes. View an overview of models on the market here.",
+      "position": 1,
+      "source": "https://blog.satsearch.co › 2022-06-27-software-defined..."
+    },
+    {
+      "title": "Software-Defined Radio Payload Design for CubeSat ... - DTIC",
+      "url": "https://apps.dtic.mil/sti/trecms/pdf/AD1069657.pdf",
+      "snippet": "SDRs are a compact, off-the-shelf, low-cost, low-risk options for small satellite communication and can provide the flexibility of on-orbit configurability.",
+      "position": 2,
+      "source": "https://apps.dtic.mil › sti › trecms › pdf"
+    },
+    {
+      "title": "SDRspace - LEO Satellite Communication Payload",
+      "url": "https://yttek.com/solutions/sdrspace/",
+      "snippet": "SDRspace: Compact SDR payload designed for LEO CubeSats. Features 5W TX output power and 720Mbps data rate. Targeting a 2027 launch for flight heritage.",
+      "position": 3,
+      "source": "https://yttek.com › Solutions"
+    },
+    {
+      "title": "How Software Defined Radio (SDR) is Driving the Small ...",
+      "url": "https://www.macltd.com/2025/12/03/how-software-defined-radio-sdr-is-driving-the-small-satellite-revolution/",
+      "snippet": "For CubeSats and microsats, SDR offers the performance needed to meet these expectations without compromising size, mass or power constraints.",
+      "position": 4,
+      "source": "https://www.macltd.com › Blog"
+    },
+    {
+      "title": "A New Frontier for Software Defined Radios: Space",
+      "url": "https://blog.epiqsolutions.com/a-new-frontier-for-software-defined-radios-space",
+      "snippet": "There is an emerging opportunity for SDRs to migrate to the space domain and provide configurable radio capability in a new frontier.",
+      "position": 5,
+      "source": "https://blog.epiqsolutions.com › a-new-frontier-for-soft..."
+    },
+    {
+      "title": "Software defined radio for cubesat and small satellites",
+      "url": "https://picosats.eu/products/radiosat/software-defined-radio/",
+      "snippet": "A miniaturized modem/SDR designed for CubeSat and Small Satellites for LEO and GEO applications. With a volume < 0.5 U and a mass < 500 g, it can reach up to 4 ...",
+      "position": 6,
+      "source": "https://picosats.eu › Radiosat › Products"
+    },
+    {
+      "title": "(PDF) An Overview of Software-Defined Radio Technology ...",
+      "url": "https://www.researchgate.net/publication/377068162_An_Overview_of_Software-Defined_Radio_Technology_in_CubeSat_Communications",
+      "snippet": "This paper proposes a ground station that uses SDR technology to communicate with one or more small satellites in Low Earth Orbit (LEO).",
+      "position": 7,
+      "source": "https://www.researchgate.net › ... › Small Satellites"
+    },
+    {
+      "title": "Software Defined Radio System for CubeSat Communication",
+      "url": "https://digitalcommons.usu.edu/honors/464/",
+      "snippet": "The purpose of this project is to design and demonstrate a proof-of-concept for a Software Defined Radio (SDR) for communication between CubeSats.",
+      "position": 8,
+      "source": "https://digitalcommons.usu.edu › honors"
+    },
+    {
+      "title": "Software Defined Radio (SDR) for Prototyping Satellite ...",
+      "url": "https://www.rfglobalnet.com/doc/sdr-for-prototyping-satellite-ground-stations-0001",
+      "snippet": "SDR is a powerful platform for testing and prototyping modulation and demodulation schemes for satellites and ground stations.",
+      "position": 9,
+      "source": "https://www.rfglobalnet.com › doc › sdr-for-prototyping..."
+    },
+    {
+      "title": "Q&A on SDR for small satellites: preconfigured vs. ...",
+      "url": "https://alen.space/sdr-for-small-satellites-preconfigured-vs-customised-solutions/",
+      "snippet": "More and more missions require a Software Defined Radio solution. We answer some frequently asked questions about SDR for small satellites.",
+      "position": 10,
+      "source": "https://alen.space › sdr-for-small-satellites-preconfigure..."
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T20:43:03.726176",
+  "cached_at": "2026-06-22T20:43:03.726463"
+}

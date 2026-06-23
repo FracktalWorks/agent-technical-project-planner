@@ -1,0 +1,67 @@
+{
+  "query": "Anthropic Claude Agent Skills SKILL.md format anthropics/skills GitHub 2026",
+  "mode": "search",
+  "total_results": 142,
+  "results": [
+    {
+      "title": "anthropics/skills: Public repository for Agent Skills",
+      "url": "https://github.com/anthropics/skills",
+      "snippet": "Each skill is self-contained in its own folder with a SKILL.md file containing the instructions and metadata that Claude uses. Browse through these skills ...",
+      "position": 1,
+      "source": "https://github.com › anthropics › skills"
+    },
+    {
+      "title": "Agent Skills - Claude API Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+      "snippet": "Agent Skills are modular capabilities that extend Claude's functionality. Each Skill packages instructions, metadata, and optional resources (scripts, templates) ...",
+      "position": 2,
+      "source": "https://platform.claude.com › agent-skills › overview"
+    },
+    {
+      "title": "VoltAgent/awesome-agent-skills: A curated collection ...",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "snippet": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "position": 3,
+      "source": "https://github.com › VoltAgent › awesome-agent-skills"
+    },
+    {
+      "title": "Equipping agents for the real world with Agent Skills",
+      "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+      "snippet": "Discover how Anthropic builds AI agents with practical capabilities through modular skills, enabling them to handle complex real-world tasks ...",
+      "position": 4,
+      "source": "https://www.anthropic.com › engineering › equipping-a..."
+    },
+    {
+      "title": "Bringing Anthropic Skills to GitHub Copilot",
+      "url": "https://tiberriver256.github.io/ai%20and%20technology/skills-catalog-part-1-indexing-ai-context/",
+      "snippet": "Anthropic just announced Skills—modular, discoverable knowledge for Claude. Each skill is a SKILL.md file with metadata.",
+      "position": 5,
+      "source": "https://tiberriver256.github.io › skills-catalog-part-1-ind..."
+    },
+    {
+      "title": "skills/skills/pptx/SKILL.md at main · anthropics/skills",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
+      "snippet": "Public repository for Agent Skills. Contribute to anthropics/skills development by creating an account on GitHub.",
+      "position": 6,
+      "source": "https://github.com › anthropics › skills › blob › SKILL"
+    },
+    {
+      "title": "You Can Copy Claude Skills to Any Agent: Anthropic SKILL ...",
+      "url": "https://agentnativedev.medium.com/you-can-copy-claude-skills-to-any-agent-anthropic-skill-system-f5d0368b2868",
+      "snippet": "Standardize skills as files (SKILL.md) and make them portable across agents, using the same format popularized by Anthropic's skills system.",
+      "position": 7,
+      "source": "20+ likes · 3 months ago"
+    },
+    {
+      "title": "Agent Skills Overview - Agent Skills",
+      "url": "https://agentskills.io/home",
+      "snippet": "What are Agent Skills? Agent Skills are a lightweight, open format for extending AI agent capabilities with specialized knowledge and workflows.",
+      "position": 8,
+      "source": "https://agentskills.io › ..."
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:02.908370",
+  "cached_at": "2026-05-25T15:43:02.908702"
+}

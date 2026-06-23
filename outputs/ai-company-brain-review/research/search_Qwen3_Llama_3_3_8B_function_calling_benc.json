@@ -1,0 +1,98 @@
+{
+  "query": "Qwen3 Llama 3.3 8B function calling benchmark BFCL 2026",
+  "mode": "search",
+  "total_results": 99,
+  "results": [
+    {
+      "title": "Berkeley Function Calling Leaderboard (BFCL) V4",
+      "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+      "snippet": "The Berkeley Function Calling Leaderboard (BFCL) V4 evaluates the LLM's ability to call functions (aka tools) accurately. This leaderboard ...",
+      "position": 1,
+      "source": "https://gorilla.cs.berkeley.edu › leaderboard"
+    },
+    {
+      "title": "BFCL v3 Leaderboard 2026 - Compare AI Model Scores",
+      "url": "https://pricepertoken.com/leaderboards/benchmark/bfcl-v3",
+      "snippet": "Berkeley Function Calling Leaderboard v3 — testing function/tool calling accuracy. ... As of May 21, 2026, the top-scoring model on BFCL v3 is GLM 4.5 at 76.7%, ...",
+      "position": 2,
+      "source": "https://pricepertoken.com › leaderboards › benchmark"
+    },
+    {
+      "title": "BFCL Benchmark Leaderboard",
+      "url": "https://llm-stats.com/benchmarks/bfcl",
+      "snippet": "The benchmark consists of over 2,000 question-function-answer pairs covering diverse application domains and complex use cases including multiple function calls ...",
+      "position": 3,
+      "source": "https://llm-stats.com › Benchmarks"
+    },
+    {
+      "title": "BFCL-v3 - EvalScope - Read the Docs",
+      "url": "https://evalscope.readthedocs.io/en/v1.0.0/third_party/bfcl_v3.html",
+      "snippet": "This benchmark consists of 17 tasks, covering a wide range of function-calling scenarios, as illustrated in the diagram below: # BFCL-v3 task types and ...",
+      "position": 4,
+      "source": "https://evalscope.readthedocs.io › third_party › bfcl_v3"
+    },
+    {
+      "title": "Qwen3: Think Deeper, Act Faster",
+      "url": "https://qwenlm.github.io/blog/qwen3/",
+      "snippet": "Our flagship model, Qwen3-235B-A22B, achieves competitive results in benchmark evaluations of coding, math, general capabilities, etc., when ...",
+      "position": 5,
+      "source": "https://qwenlm.github.io › blog › qwen3"
+    },
+    {
+      "title": "Berkeley Function Calling Leaderboard",
+      "url": "https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html",
+      "snippet": "We present Berkeley Function-Calling Leaderboard (BFCL), the first comprehensive evaluation on the LLM's ability to call functions and tools.",
+      "position": 6,
+      "source": "https://gorilla.cs.berkeley.edu › blogs › 8_berkeley_func..."
+    },
+    {
+      "title": "Function calling Finetuners? : r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1pfpw7v/function_calling_finetuners/",
+      "snippet": "Huggingface is full of finetunes, merges, etc; typically if you open a list of these for a given model - Qwen3, GPT-OSS, etc; you'll get a bunch of ...",
+      "position": 7,
+      "source": "10+ comments · 5 months ago"
+    },
+    {
+      "title": "The Berkeley Function Calling Leaderboard (BFCL): From ...",
+      "url": "https://openreview.net/forum?id=2GmDdhBdDk",
+      "snippet": "This paper is about Berkeley Function Calling Leaderboard, a well known and popular benchmark for evaluating the function-calling capabilities of Large ...",
+      "position": 8,
+      "source": "https://openreview.net › forum"
+    },
+    {
+      "title": "Can a Single Model Master Both Multi-turn Conversations ...",
+      "url": "https://arxiv.org/html/2502.08820v3",
+      "snippet": "Table 4: BFCL V3 Benchmark Results. Performance comparison on the BFCL V3 function-calling benchmark. The best results are highlighted in ...",
+      "position": 9,
+      "source": "https://arxiv.org › html"
+    },
+    {
+      "title": "The Berkeley Function Calling Leaderboard (BFCL)",
+      "url": "https://proceedings.mlr.press/v267/patil25a.html",
+      "snippet": "The BFCL benchmark evaluates serial and parallel function calls, across various programming languages using a novel Abstract Syntax Tree (AST) evaluation method ...",
+      "position": 10,
+      "source": "https://proceedings.mlr.press › ..."
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the BFCl benchmark?",
+      "snippet": "The BFCL benchmark evaluates serial and parallel function calls, across various programming languages using a novel Abstract Syntax Tree (AST) evaluation method that can easily scale to thousands of functions."
+    },
+    {
+      "question": "What is BFCl?",
+      "snippet": "The Berkeley Function Calling Leaderboard (BFCL) V4 evaluates the LLM's ability to call functions (aka tools) accurately. This leaderboard consists of real-world data and will be updated periodically."
+    },
+    {
+      "question": "What is Berkeley function calling leaderboard v3?",
+      "snippet": "Berkeley Function Calling Leaderboard v3 (BFCL-v3) is an advanced benchmark that evaluates large language models' function calling capabilities through multi-turn and multi-step interactions."
+    },
+    {
+      "question": "What is the Berkeley function calling V4 benchmark?",
+      "snippet": "What is the BFCL-V4 benchmark? Berkeley Function Calling Leaderboard V4 (BFCL-V4) evaluates LLMs on their ability to accurately call functions and APIs, including simple, multiple, parallel, and nested function calls across diverse programming scenarios."
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:27:13.623146",
+  "cached_at": "2026-05-25T15:27:13.623586"
+}

@@ -1,0 +1,98 @@
+{
+  "query": "Vexa meeting bot alternatives 2026 self-hosted whisper transcription diarization",
+  "mode": "search",
+  "total_results": 265,
+  "results": [
+    {
+      "title": "I built an open-source meeting transcription API that you ...",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1nzqfp3/i_built_an_opensource_meeting_transcription_api/",
+      "snippet": "Meeting notetakers like Otter, Fireflies, and Recall.ai send your company's conversations to their cloud. No self-host option.",
+      "position": 1,
+      "source": "20+ comments · 7 months ago"
+    },
+    {
+      "title": "Self-Hosted Meeting Transcription: 10 Open Source Tools ...",
+      "url": "https://meetily.ai/blog/best-self-hosted-meeting-transcription-tools-2026",
+      "snippet": "In this guide, we compare the 10 best self-hosted meeting transcription tools shipping in 2026, with a focus on what each one is actually good ...",
+      "position": 2,
+      "source": "https://meetily.ai › blog › best-self-hosted-meeting-trans..."
+    },
+    {
+      "title": "Vexa-ai/vexa: Open-source meeting transcription API ...",
+      "url": "https://github.com/Vexa-ai/vexa",
+      "snippet": "Vexa is an open-source, self-hostable meeting bot API and meeting transcription API for Google Meet, Microsoft Teams, and Zoom. Alternative to Recall.ai, Otter.",
+      "position": 3,
+      "source": "https://github.com › Vexa-ai › vexa"
+    },
+    {
+      "title": "How to Set Up Self-Hosted Meeting Transcription in One Hour",
+      "url": "https://vexa.ai/blog/how-to-set-up-self-hosted-meeting-transcription-5-minutes",
+      "snippet": "Step-by-step guide to deploy self-hosted meeting transcription with Vexa. Deploy in one hour with Docker. Free tier available. Open source.",
+      "position": 4,
+      "source": "https://vexa.ai › blog › how-to-set-up-self-hosted-meeti..."
+    },
+    {
+      "title": "WhisperX Alternative 2026: Managed AI Transcription",
+      "url": "https://brasstranscripts.com/blog/whisperx-alternative-2026-managed-ai-transcription",
+      "snippet": "WhisperX is an open-source speech recognition system that combines OpenAI's Whisper large-v3 model with Pyannote 3.1 for speaker diarization.",
+      "position": 5,
+      "source": "https://brasstranscripts.com › Blog"
+    },
+    {
+      "title": "Best Whisper alternatives for 2026: Comparison of top ...",
+      "url": "https://www.gladia.io/blog/best-whisper-alternatives-2026",
+      "snippet": "Compare top Whisper alternatives for 2026: Gladia, Deepgram, AssemblyAI on accuracy, latency, cost and multilingual support.",
+      "position": 6,
+      "source": "https://www.gladia.io › Blog"
+    },
+    {
+      "title": "Best speech-to-text AI guide: APIs, platforms and services ...",
+      "url": "https://www.speechmatics.com/company/articles-and-news/best-speech-to-text-ai-guide-apis-platforms-and-services-compared",
+      "snippet": "Compare the best speech-to-text AI platforms of 2026, including Speechmatics, Deepgram, AssemblyAI and more — find the right API for your ...",
+      "position": 7,
+      "source": "https://www.speechmatics.com › Blog"
+    },
+    {
+      "title": "Whisper alternatives",
+      "url": "https://www.assemblyai.com/blog/whisper-alternatives",
+      "snippet": "The best Whisper alternatives are AssemblyAI, Deepgram, Google Cloud Speech-to-Text, Microsoft Azure Speech Services, and AWS Transcribe. These services offer ...",
+      "position": 8,
+      "source": "https://www.assemblyai.com › blog › whisper-alternatives"
+    },
+    {
+      "title": "Best open source speech-to-text (STT) model in 2026 (with ...",
+      "url": "https://northflank.com/blog/best-open-source-speech-to-text-stt-model-in-2026-benchmarks",
+      "snippet": "OpenAI's Whisper Large V3 remains the gold standard for multilingual speech recognition. With 1.55 billion parameters and support for 99+ ...",
+      "position": 9,
+      "source": "https://northflank.com › blog › best-open-source-speec..."
+    },
+    {
+      "title": "Best Self-Hosted AI Meeting Note-Taker App (Free & Open- ...",
+      "url": "https://dev.to/zackriya/best-self-hosted-ai-meeting-note-taker-app-open-source-2p9k",
+      "snippet": "Looking for a self-hosted, open-source AI meeting assistant that prioritizes privacy, transcription, and summarization? Meetily is the answer.",
+      "position": 10,
+      "source": "https://dev.to › zackriya › best-self-hosted-ai-meeting-n..."
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the best local transcription model?",
+      "snippet": "For local speech-to-text, Whisper remains the gold standard - you can run it locally with good accuracy across languages. For speech-to-speech, you'd typically chain Whisper with a local TTS model like Coqui TTS or use something like Tortoise TTS for higher quality but slower processing."
+    },
+    {
+      "question": "Is Otter AI better than Zoom transcription?",
+      "snippet": null
+    },
+    {
+      "question": "Which speech-to-text API is best?",
+      "snippet": null
+    },
+    {
+      "question": "What are the open source speech-to-text models?",
+      "snippet": null
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:26:55.132959",
+  "cached_at": "2026-05-25T15:26:55.133296"
+}

@@ -1,0 +1,81 @@
+{
+  "query": "KV cache reuse vLLM prefix caching agent multi-turn 2026",
+  "mode": "search",
+  "total_results": 108,
+  "results": [
+    {
+      "title": "Automatic Prefix Caching - vLLM",
+      "url": "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/",
+      "snippet": "Introduction¶. Automatic Prefix Caching (APC in short) caches the KV cache of existing queries, so that a new query can directly reuse the KV cache if ...",
+      "position": 1,
+      "source": "https://docs.vllm.ai › latest › features › automatic_prefix..."
+    },
+    {
+      "title": "KV-Cache Wins You Can See: From Prefix ...",
+      "url": "https://llm-d.ai/blog/kvcache-wins-you-can-see",
+      "snippet": "The power of vLLM's caching isn't theoretical; it directly maps to the structure of the most common and valuable LLM workloads. By understanding ...",
+      "position": 2,
+      "source": "https://llm-d.ai › blog › kvcache-wins-you-can-see"
+    },
+    {
+      "title": "How should I set kv cache in vllm? - General",
+      "url": "https://discuss.vllm.ai/t/how-should-i-set-kv-cache-in-vllm/1947",
+      "snippet": "For multi-turn chat, the client must concatenate the full history into the prompt for each turn, and vLLM will cache/reuse any shared prefix ...",
+      "position": 3,
+      "source": "https://discuss.vllm.ai › how-should-i-set-kv-cache-in-vl..."
+    },
+    {
+      "title": "KV Cache Optimization for LLMs 2026: Engineering Guide",
+      "url": "https://www.digitalapplied.com/blog/kv-cache-optimization-techniques-2026-engineering-guide",
+      "snippet": "Prefix caching gives 85-95% cost savings on cache hits — it's the highest-leverage application optimization.vLLM's prefix cache and SGLang's ...",
+      "position": 4,
+      "source": "https://www.digitalapplied.com › Blog"
+    },
+    {
+      "title": "KVFlow: Efficient Prefix Caching for Accelerating LLM- ...",
+      "url": "https://arxiv.org/html/2507.07400v1",
+      "snippet": "To improve serving efficiency, existing LLM systems employ prefix caching to reuse key-value (KV) tensors corresponding to agents' fixed prompts ...",
+      "position": 5,
+      "source": "https://arxiv.org › html"
+    },
+    {
+      "title": "Automatic Prefix Caching - vLLM",
+      "url": "https://docs.vllm.ai/en/stable/design/prefix_caching/",
+      "snippet": "The core idea is simple – we cache the kv-cache blocks of processed requests, and reuse these blocks when a new request comes in with the same prefix as ...",
+      "position": 6,
+      "source": "https://docs.vllm.ai › stable › design › prefix_caching"
+    },
+    {
+      "title": "Why caching sharing only works for shared prefix prompt?",
+      "url": "https://github.com/vllm-project/vllm/discussions/10841",
+      "snippet": "Based on this documentation, each KV block can be uniquely identified by the tokens within the block and the tokens in the prefix before the block.",
+      "position": 7,
+      "source": "https://github.com › vllm-project › vllm › discussions"
+    },
+    {
+      "title": "When to Choose SGLang Over vLLM: Multi-Turn ...",
+      "url": "https://runpod.ghost.io/when-to-choose-sglang-over-vllm-multi-turn-conversations-and-kv-cache-reuse/",
+      "snippet": "vLLM's Automatic Prefix Caching (APC): Caches exact prefix matches using block-level storage; Requires identical token sequences to trigger ...",
+      "position": 8,
+      "source": "https://runpod.ghost.io › when-to-choose-sglang-over-v..."
+    },
+    {
+      "title": "Prefix KV Caching] vLLM's Automatic Prefix Caching vs ...",
+      "url": "https://medium.com/byte-sized-ai/vllm-prefix-caching-vllms-automatic-prefix-caching-vs-chunkattention-749108317621",
+      "snippet": "The prefix KV caching mechanism in vLLM enhances large language model inference by reusing previously computed key-value pairs from ...",
+      "position": 9,
+      "source": "10+ likes · 1 year ago"
+    },
+    {
+      "title": "[vLLM vs TensorRT-LLM] #12. Automatic Prefix Caching - Blog",
+      "url": "https://blog.squeezebits.com/vllm-vs-tensorrtllm-12-automatic-prefix-caching-38189",
+      "snippet": "Automatic Prefix Caching is an inference optimization technique designed to minimize computational overhead during LLM text generation.",
+      "position": 10,
+      "source": "https://blog.squeezebits.com › vllm-vs-tensorrtllm-12-aut..."
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:27:06.728143",
+  "cached_at": "2026-05-25T15:27:06.728472"
+}

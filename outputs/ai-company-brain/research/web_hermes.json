@@ -1,0 +1,67 @@
+{
+  "query": "Hermes agent framework self-improving annealing autonomous",
+  "mode": "search",
+  "total_results": 5770,
+  "results": [
+    {
+      "title": "NousResearch/hermes-agent: The agent that grows with you",
+      "url": "https://github.com/nousresearch/hermes-agent",
+      "snippet": "The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, ...",
+      "position": 1,
+      "source": "https://github.com › nousresearch › hermes-agent"
+    },
+    {
+      "title": "Hermes, The Self-Improving Agent You Can Actually Run ...",
+      "url": "https://dev.to/emmanuelthecoder/hermes-the-self-improving-agent-you-can-actually-run-yourself-555l",
+      "snippet": "It is a framework for building agents, not an agent itself. Hermes is an agent. You install it, configure it, and talk to it. The internal ...",
+      "position": 2,
+      "source": "https://dev.to › emmanuelthecoder › hermes-the-self-im..."
+    },
+    {
+      "title": "How to Use Hermes Agent: Complete Guide to the Self ...",
+      "url": "https://tosea.ai/blog/hermes-agent-self-improving-ai-guide",
+      "snippet": "Hermes Agent is an open-source, self-improving autonomous AI agent built by Nous Research — the lab behind the Hermes series of open-source ...",
+      "position": 3,
+      "source": "https://tosea.ai › hermes-agent-self-improving-ai-guide"
+    },
+    {
+      "title": "Hermes Agent: The Open-Source Self-Improving AI ...",
+      "url": "https://www.reddit.com/r/WebAfterAI/comments/1sx4748/hermes_agent_the_opensource_selfimproving_ai/",
+      "snippet": "Hermes Agent: a fully open-source, autonomous, self-improving AI agent that lives on your hardware (or cheap VPS), builds its own skills ...",
+      "position": 4,
+      "source": "40+ comments · 4 weeks ago"
+    },
+    {
+      "title": "Hermes Agent Documentation",
+      "url": "https://hermes-agent.nousresearch.com/docs/",
+      "snippet": "The self-improving AI agent built by Nous Research. The only agent with a built-in learning loop — it creates skills from experience, improves them during use, ...",
+      "position": 5,
+      "source": "https://hermes-agent.nousresearch.com › docs"
+    },
+    {
+      "title": "Hermes Agent by Nous Research: The Self-Improving ...",
+      "url": "https://www.linkedin.com/pulse/hermes-agent-nous-research-self-improving-open-source-developers-gly1c",
+      "snippet": "Released on February 25, 2026 by Nous Research, the MIT-licensed framework reached v0.8.0 on April 8, 2026 with over 1,000 merged pull requests.",
+      "position": 6,
+      "source": "3 reactions · 1 month ago"
+    },
+    {
+      "title": "Hermes Agent: Self-Improving AI with Persistent Memory",
+      "url": "https://yuv.ai/blog/hermes-agent",
+      "snippet": "Hermes Agent is a self-improving AI agent with cross-session memory and autonomous skill creation capabilities. Created by Nous Research, it ...",
+      "position": 7,
+      "source": "https://yuv.ai › Blog"
+    },
+    {
+      "title": "The Self-Improving AI Agent — Hermes Agent",
+      "url": "https://ajay-arunachalam08.medium.com/the-self-improving-ai-agent-hermes-agent-0e75d7e97a13",
+      "snippet": "Hermes is learning-first — its entire architecture revolves around the agent improving itself through use. The self-improvement loop isn't a ...",
+      "position": 8,
+      "source": "30+ likes · 1 month ago"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:57:30.761470",
+  "cached_at": "2026-05-25T14:57:30.761720"
+}

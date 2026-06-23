@@ -1,0 +1,98 @@
+{
+  "query": "Pydantic AI Mastra AutoGen v0.4 agent framework vs LangGraph 2026",
+  "mode": "search",
+  "total_results": 4440,
+  "results": [
+    {
+      "title": "Comprehensive comparison of every AI agent framework in ...",
+      "url": "https://www.reddit.com/r/LangChain/comments/1rnc2u9/comprehensive_comparison_of_every_ai_agent/",
+      "snippet": "Comprehensive comparison of every AI agent framework in 2026 — LangChain, LangGraph, CrewAI, AutoGen, Mastra, DeerFlow, and 20+ more. I've been ...",
+      "position": 1,
+      "source": "10+ comments · 2 months ago"
+    },
+    {
+      "title": "AI Agent Frameworks 2026 - LangChain, CrewAI & AutoGen ...",
+      "url": "https://pecollective.com/blog/ai-agent-frameworks-compared/",
+      "snippet": "Side-by-side comparison of the top 5 AI agent frameworks. Benchmark results, pricing, and which one works best for single-agent vs ...",
+      "position": 2,
+      "source": "https://pecollective.com › Blog"
+    },
+    {
+      "title": "AI Agent Frameworks 2026: Production-Tested Ranking",
+      "url": "https://alicelabs.ai/en/insights/best-ai-agent-frameworks-2026",
+      "snippet": "An engineer's ranking of the 7 leading AI agent frameworks for 2026, based on 18+ Alice Labs production deployments. Covers LangGraph, Claude ...",
+      "position": 3,
+      "source": "https://alicelabs.ai › Home › Insights › AI Agents"
+    },
+    {
+      "title": "Comparing Open-Source AI Agent Frameworks",
+      "url": "https://langfuse.com/blog/2025-03-19-ai-agent-comparison",
+      "snippet": "This post offers an in-depth look at some of the leading open-source AI agent frameworks out there: LangGraph, the OpenAI Agents SDK, Google ADK ...",
+      "position": 4,
+      "source": "https://langfuse.com › 2025-03-19-ai-agent-comparison"
+    },
+    {
+      "title": "Top 10 MCP Servers and Agent Frameworks for Enterprise 2026",
+      "url": "https://guptadeepak.com/tools/top-10-mcp-frameworks-2026/",
+      "snippet": "Compare the top MCP servers and agent frameworks for enterprise in 2026. Honest analysis of LangChain, AutoGen, CrewAI, OpenAI Assistants, ...",
+      "position": 5,
+      "source": "https://guptadeepak.com › tools › top-10-mcp-framewo..."
+    },
+    {
+      "title": "Pydantic AI vs LangGraph: Which Agent Framework Wins in ...",
+      "url": "https://www.youtube.com/watch?v=aNrd24DL6fs",
+      "snippet": "I'm comparing two powerful AI agent frameworks Pyantic AI and Langraph. If you're building LLM powered apps and need to choose between structured simplicity.",
+      "position": 6,
+      "source": "3.8K+ views · 11 months ago"
+    },
+    {
+      "title": "Pydantic AI vs LangGraph: Features, Integrations, and ...",
+      "url": "https://www.zenml.io/blog/pydantic-ai-vs-langgraph",
+      "snippet": "In this Pydantic AI vs LangGraph, we explain the difference between the two and conclude which one is the best to build AI agents.",
+      "position": 7,
+      "source": "https://www.zenml.io › blog › pydantic-ai-vs-langgraph"
+    },
+    {
+      "title": "10 AI Agent Frameworks You Should Know in 2026",
+      "url": "https://medium.com/@atnoforgenai/10-ai-agent-frameworks-you-should-know-in-2026-langgraph-crewai-autogen-more-2e0be4055556",
+      "snippet": "AutoGen treats workflows as conversations between agents, while LangGraph represents them as a graph with nodes and edges. What makes it ...",
+      "position": 8,
+      "source": "40+ likes · 3 weeks ago"
+    },
+    {
+      "title": "Autogen vs CrewAI vs LangGraph 2026 Comparison Guide",
+      "url": "https://python.plainenglish.io/autogen-vs-crewai-vs-langgraph-2026-comparison-guide-fd8490397977",
+      "snippet": "Autogen is Microsoft's open-source framework designed for creating conversational agents that can talk to each other to solve tasks. Built on ...",
+      "position": 9,
+      "source": "https://python.plainenglish.io › autogen-vs-crewai-vs-la..."
+    },
+    {
+      "title": "Choosing the Right AI Agent Framework",
+      "url": "https://www.getmaxim.ai/blog/choosing-the-right-ai-agent-framework-a-comprehensive-guide/",
+      "snippet": "This comprehensive guide examines LangGraph, OpenAI Agents SDK, Smolagents, CrewAI, AutoGen, LlamaIndex Agents, and Pydantic AI - detailing ...",
+      "position": 10,
+      "source": "https://www.getmaxim.ai › blog › choosing-the-right-ai..."
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the difference between Pydantic AI agents and LangGraph?",
+      "snippet": "Bottom line: Pydantic AI utilizes multiple agents, but it does so by letting you compose agents through code patterns or by dropping down into an explicit graph if needed. LangGraph makes multi-agent orchestration a core concept: from the start, you think in terms of how agents (nodes) connect and cooperate."
+    },
+    {
+      "question": "What are the best agent frameworks for 2026?",
+      "snippet": "The top AI agent frameworks in 2026 are Lindy, Mastra, LangChain, CrewAI, OpenAI Responses API, AutoGen, LlamaIndex, LangGraph, Haystack Agents, FastAgency, and Rasa. Each has a unique purpose."
+    },
+    {
+      "question": "Is pydantic AI a good framework?",
+      "snippet": "“Pydantic AI is a Python agent framework designed to help you quickly, confidently, and painlessly build production grade applications and workflows with Generative AI.” Writing about Pydantic AI feels like explaining why a well made tool feels good in your hand. The Pydantic team built it because they needed it."
+    },
+    {
+      "question": "What is the difference between AutoGen and LangGraph?",
+      "snippet": null
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:26:43.619981",
+  "cached_at": "2026-05-25T15:26:43.620677"
+}

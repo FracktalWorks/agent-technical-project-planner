@@ -1,0 +1,304 @@
+{
+  "topic": "multi-agent LLM enterprise knowledge management self-improving",
+  "searched_at": "2026-05-25T14:59:04.759128",
+  "year_range": null,
+  "sources": "all",
+  "total_found": 30,
+  "unique_papers": 30,
+  "papers": [
+    {
+      "source": "google_scholar",
+      "id": "lkO01eMtHY8J",
+      "title": "Agentnet: Decentralized evolutionary coordination for llm-based multi-agent systems",
+      "authors": [
+        "Y Yang",
+        "H Chai",
+        "S Shao",
+        "Y Song",
+        "S Qi"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 Our experimental evaluation shows that AgentNet significantly outperforms traditional LLM-based multi-agent frameworks in dynamic environments, demonstrating improved task \u2026",
+      "citation_count": 195,
+      "venue": "Y Yang, H Chai, S Shao, Y Song, S Qi\u2026 - \u2026 Neural Information \u2026, 2026 - proceedings.neurips.cc",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9a379c1b05793d1c42dc832269834515-Abstract-Conference.html",
+      "publication_date": null,
+      "relevance_score": 32.92256071356476
+    },
+    {
+      "source": "google_scholar",
+      "id": "OZOAWd9EAqMJ",
+      "title": "Agentic LLMs in the supply chain: towards autonomous multi-agent consensus-seeking",
+      "authors": [
+        "V Jannelli",
+        "S Schoepf",
+        "M Bickel",
+        "T Netland"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 -based multi-agent supply chain environments, we design a set of consensus-seeking LLM \u2026 This is a significant result, because it means that our information sharing between agents (\u2026",
+      "citation_count": 45,
+      "venue": "V Jannelli, S Schoepf, M Bickel, T Netland\u2026 - International Journal of \u2026, 2026 - Taylor & Francis",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00207543.2025.2604311",
+      "publication_date": null,
+      "relevance_score": 26.62757831681574
+    },
+    {
+      "source": "google_scholar",
+      "id": "4R1wX9iB5ZcJ",
+      "title": "Meta-thinking in llms via multi-agent reinforcement learning: A survey",
+      "authors": [
+        "A Bilal",
+        "MA Mohsin",
+        "M Umer",
+        "MAK Bangash"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 Researchers evaluate LLM-based agents in a multi-agent cooperative text game with ToM \u2026 LLM-based agents with MARL against planningbased baselines. The results showed that LLM\u2026",
+      "citation_count": 19,
+      "venue": "A Bilal, MA Mohsin, M Umer, MAK Bangash\u2026 - arXiv preprint arXiv \u2026, 2025 - arxiv.org",
+      "url": "https://arxiv.org/abs/2504.14520",
+      "publication_date": null,
+      "relevance_score": 22.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.5220/0012239100003598",
+      "title": "A Taxonomy for Autonomous LLM-Powered Multi-Agent Architectures",
+      "authors": [
+        "Thorsten H\u00e4ndler"
+      ],
+      "year": 2023,
+      "doi": "10.5220/0012239100003598",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 16,
+      "venue": "Proceedings of the 15th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management",
+      "url": "https://doi.org/10.5220/0012239100003598",
+      "publication_date": null,
+      "relevance_score": 19.304489213782738
+    },
+    {
+      "source": "google_scholar",
+      "id": "WHCZXnCtiJ8J",
+      "title": "Agentbreeder: Mitigating the ai safety risks of multi-agent scaffolds via self-improvement",
+      "authors": [
+        "J Rosser",
+        "J Foerster"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 for multi-objective self-improving evolutionary search over \u2026 Our work demonstrates the risks of multi-agent scaffolding \u2026 by Constitutional AI, where an LLM judges responses based on a \u2026",
+      "citation_count": 6,
+      "venue": "J Rosser, J Foerster - Advances in Neural Information \u2026, 2026 - proceedings.neurips.cc",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/dc2ccde7ee43e5719e08c68e848bd65a-Abstract-Conference.html",
+      "publication_date": null,
+      "relevance_score": 18.45098040014257
+    },
+    {
+      "source": "google_scholar",
+      "id": "b-c_D4dBo5gJ",
+      "title": "Autoagent: Evolving cognition and elastic memory orchestration for adaptive agents",
+      "authors": [
+        "X Wang",
+        "N Liao",
+        "S Wei",
+        "C Tang",
+        "F Xiong"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 , a selfevolving multi-agent framework built on three tightly \u2026 reasoning and efficient information management. For the tool-\u2026 a robust LLM-as-a-judge (LLM) evaluation for each method. \u2026",
+      "citation_count": 4,
+      "venue": "X Wang, N Liao, S Wei, C Tang, F Xiong - arXiv preprint arXiv:2603.09716, 2026 - arxiv.org",
+      "url": "https://arxiv.org/abs/2603.09716",
+      "publication_date": null,
+      "relevance_score": 16.989700043360187
+    },
+    {
+      "source": "crossref",
+      "id": "10.1016/j.knosys.2025.114627",
+      "title": "Coordinated LLM multi-agent systems for collaborative question-answer generation",
+      "authors": [
+        "Sami Saadaoui",
+        "Eduardo Alonso"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.knosys.2025.114627",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 5,
+      "venue": "Knowledge-Based Systems",
+      "url": "https://doi.org/10.1016/j.knosys.2025.114627",
+      "publication_date": null,
+      "relevance_score": 16.78151250383644
+    },
+    {
+      "source": "google_scholar",
+      "id": "2cKAPKJsei4J",
+      "title": "From Fragmentation to Systematic Design: Architecting LLM-Based Multi-Agent Systems",
+      "authors": [
+        "C Zhou",
+        "Y Tang",
+        "K Chen",
+        "X Bai",
+        "S Qi",
+        "L Shen"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 tuning in multi-agent settings, we refer to emerging surveys that explicitly connect MARL with LLM-\u2026 reinforcement learning frames cross-firm information sharing as a governed resource, \u2026",
+      "citation_count": 3,
+      "venue": "C Zhou, Y Tang, K Chen, X Bai, S Qi, L Shen\u2026 - Authorea \u2026, 2026 - techrxiv.org",
+      "url": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.176827304.41872996",
+      "publication_date": null,
+      "relevance_score": 16.020599913279625
+    },
+    {
+      "source": "crossref",
+      "id": "10.36227/techrxiv.173886317.71891930/v1",
+      "title": "A Collaborative Multi-Agent LLM Approach for Knowledge Graph Curation and Query from Multi-Modal Data Sources",
+      "authors": [
+        "Ankur Krishna",
+        "Anagha Shinde",
+        "Surya Ardham",
+        "Chetan Malhotra"
+      ],
+      "year": null,
+      "doi": "10.36227/techrxiv.173886317.71891930/v1",
+      "arxiv_id": null,
+      "abstract": "Retrieval-Augmented Generation (RAG) systems have demonstrated considerable effectiveness in querying private, short, unstructured data; however, they often encounter challenges in delivering accurate factual answers when working with larger corpora, frequently lacking context and failing to establish domain relationships. In this paper, we introduce a novel collaborative multi agent Retrieval-Augmented Generation (CoMaKG-RAG) framework designed to enhance the capabilities of large language models (LLMs) in complex information retrieval scenarios involving multimodal data sources.Our framework comprises a pool of customized collaborative agents, including a query generator agent, a domain model generator agent, a domain model populator agent, a knowledge graph curator agent, and a knowledge graph query agent, each tailored through a developed customization model and historical domain questions. The query generator formulates relevant queries related to text and image chunks within documents, while the domain model generator constructs a structured domain model based on these queries. The domain model populator agent enriches the model by integrating additional text and image fragments, and the knowledge graph generator assembles a comprehensive unified knowledge graph using Neo4j.Each agent interacts with one another, evaluates outputs, and provides feedback to enhance the overall process. Ultimately, user queries are transformed into cypher queries using the knowledge graph query agent, processed by a unified knowledge graph engine, and converted back into natural language responses. This approach enhances information retrieval from multimodal sources by mitigating hallucinations, generic responses, incomplete responses, and factual inaccuracies. We evaluated our method against the publicly available technical report \"Operations Maintenance Best Practices\" and state-of-the-art knowledge graph generation and query software, Neo4j Graph Builder. Our results demonstrate that our method identifies a substantially higher number of entities and uncovers unique, contextually significant relationships, surpassing the performance of the graph builder in both the quantity and quality of extracted information. The proposed agentic graph RAG system was evaluated on both factual and descriptive queries and was able to provide accurate responses for both text and image-based questions, whereas the Neo4j graph performed sub optimally.",
+      "citation_count": 1,
+      "venue": "",
+      "url": "https://doi.org/10.36227/techrxiv.173886317.71891930/v1",
+      "publication_date": null,
+      "relevance_score": 13.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "b-fLKySA5f0J",
+      "title": "Emergent Intelligence in Multi-Agent and LLM Systems: A Survey and Perspective Toward Autonomous, Collaborative, and Generalizable AI",
+      "authors": [
+        "A Khan",
+        "A Zainab",
+        "SH Khan",
+        "A Ishaq",
+        "H Asif"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 , adaptability, or knowledge sharing that are key properties of emergent intelligence. \u2026 One of the promising directions is the construction and study of self-improving MASs - MASs, that \u2026",
+      "citation_count": 1,
+      "venue": "A Khan, A Zainab, SH Khan, A Ishaq, H Asif - 2026 - techrxiv.org",
+      "url": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.177092236.62657640",
+      "publication_date": null,
+      "relevance_score": 13.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.1145/3746252.3760894",
+      "title": "Improving Rare and Common ICD Coding via a Multi-Agent LLM-Based Approach",
+      "authors": [
+        "Rumeng Li",
+        "Xun Wang",
+        "Hong Yu"
+      ],
+      "year": 2025,
+      "doi": "10.1145/3746252.3760894",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 1,
+      "venue": "Proceedings of the 34th ACM International Conference on Information and Knowledge Management",
+      "url": "https://doi.org/10.1145/3746252.3760894",
+      "publication_date": null,
+      "relevance_score": 12.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "KibRW8dVY58J",
+      "title": "Development of a Simplified Multi-Agent System for Fault Diagnosis",
+      "authors": [
+        "C Wu",
+        "H Zhong",
+        "Z Jiao",
+        "G Yuan",
+        "S Hu"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 enables seamless information sharing among components while \u2026 This self-improving mechanism allows the model to adapt \u2026 the benefits of LLM-driven multi-agent task planning in real-\u2026",
+      "citation_count": 1,
+      "venue": "C Wu, H Zhong, Z Jiao, G Yuan, S Hu\u2026 - \u2026 Health Management \u2026, 2025 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11427576/",
+      "publication_date": null,
+      "relevance_score": 12.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.5860/llm.v37i1.7540",
+      "title": "Improving Library Organizational Communication through Intentional Knowledge Management",
+      "authors": [
+        "Ian Chan",
+        "Jennifer Fabbi"
+      ],
+      "year": 2023,
+      "doi": "10.5860/llm.v37i1.7540",
+      "arxiv_id": null,
+      "abstract": "Communication is one of the most important elements affecting productivity and work climate in any organization. Effective organizational communication can contribute to organizational success in many ways including building employee morale, satisfaction, and engagement; giving employees a voice; reducing the chances for misunderstandings; and improving processes and procedures that ultimately create greater efficiencies. Toward that goal, creating a single internal communications hub can drastically reduce the volume of \u201cnoise\u201d employees must wade through to access important information. CSU San Marcos Library has documented its seven-year transformation from decentralized and ineffective communication outlets to a single hub of organizational communication using a knowledge management initiative. Knowledge management is defined broadly as \u201cthe conscious process of defining, structuring, retaining, and sharing the knowledge and experience of employees within an organization\u201d (What is knowledge management?, n.d.).",
+      "citation_count": 2,
+      "venue": "Library Leadership &amp; Management",
+      "url": "https://doi.org/10.5860/llm.v37i1.7540",
+      "publication_date": null,
+      "relevance_score": 11.771212547196624
+    },
+    {
+      "source": "crossref",
+      "id": "10.2139/ssrn.5896270",
+      "title": "Z-SPACE: A MULTI-AGENT TOOL ORCHESTRATION FRAMEWORK FOR ENTERPRISE-GRADE LLM AUTOMATION",
+      "authors": [
+        "Jing Nan"
+      ],
+      "year": null,
+      "doi": "10.2139/ssrn.5896270",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.2139/ssrn.5896270",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.5220/0014473600004052",
+      "title": "Agent-as-a-Graph: Knowledge Graph-Based Tool and Agent Retrieval for LLM Multi-Agent Systems",
+      "authors": [
+        "Faheem Nizar",
+        "Elias Lumer",
+        "Anmol Gulati",
+        "Pradeep Basavaraju",
+        "Vamse Subbiah"
+      ],
+      "year": 2026,
+      "doi": "10.5220/0014473600004052",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "Proceedings of the 18th International Conference on Agents and Artificial Intelligence",
+      "url": "https://doi.org/10.5220/0014473600004052",
+      "publication_date": null,
+      "relevance_score": 10.0
+    }
+  ]
+}

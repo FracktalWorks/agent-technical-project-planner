@@ -1,0 +1,81 @@
+{
+  "query": "LoRaWAN satellite IoT backhaul communication technology store-and-forward",
+  "mode": "search",
+  "total_results": 10700,
+  "results": [
+    {
+      "title": "LoRaWAN Data Backhaul Using Satellite Connectivity",
+      "url": "https://www.groundcontrol.com/blog/lorawan-data-backhaul-using-satellite-connectivity/",
+      "snippet": "We'll see how LoRaWAN and satellite connectivity can work together to maximize coverage, connectivity, and cost control.",
+      "position": 1,
+      "source": "https://www.groundcontrol.com › blog › lorawan-data-b..."
+    },
+    {
+      "title": "Truly Remote Monitoring Using LoRaWAN and Satellite",
+      "url": "http://multitech.com/truly-remote-monitoring-using-lorawan-and-satellite/",
+      "snippet": "They have created innovative solutions to adapt LoRaWAN, combined with Satellite communications over the Inmarsat global satellite service, to solve truly ...",
+      "position": 2,
+      "source": "http://multitech.com › Blog Archives"
+    },
+    {
+      "title": "LoRa with Satellite Backhaul Communication - Gateways",
+      "url": "https://www.thethingsnetwork.org/forum/t/lora-with-satellite-backhaul-communication/9822",
+      "snippet": "I was wondering if there is any LoRa product/gateway that can be used in a remote area without internet/cellular coverage, eg with using satellite ...",
+      "position": 3,
+      "source": "https://www.thethingsnetwork.org › forum › lora-with-s..."
+    },
+    {
+      "title": "LEOs: The Long and Low of It",
+      "url": "https://www.iotevolutionworld.com/iot/articles/462501-leos-long-low-it.htm",
+      "snippet": "LEO satellites can collect data from LoRaWAN devices as they pass over, store it, and then forward it to ground stations when in range.",
+      "position": 4,
+      "source": "https://www.iotevolutionworld.com › iot › articles › 462..."
+    },
+    {
+      "title": "The Future of NTN LoRaWAN IoT",
+      "url": "https://www.iotforall.com/ntn-lorawan-iot-satellites",
+      "snippet": "NTN satellite tech is revolutionizing IoT with LoRaWAN, enabling low-cost global connectivity via LEO, MEO, and GEO satellites.",
+      "position": 5,
+      "source": "https://www.iotforall.com › ntn-lorawan-iot-satellites"
+    },
+    {
+      "title": "(PDF) IoT-NTN Communications via Store-and-Forward ...",
+      "url": "https://www.researchgate.net/publication/383562842_IoT-NTN_Communications_via_Store-and-Forward_Core_Network_in_Multi-LEO-Satellite_Deployments",
+      "snippet": "Additionally, a store and forward architecture specifically designed for multi-LEO satellite IoT deployments has been developed [7], [21] . Although these ...",
+      "position": 6,
+      "source": "https://www.researchgate.net › Home › Deployment"
+    },
+    {
+      "title": "Harald Naumann - satellite #lora #leo #iot #m2m",
+      "url": "https://www.linkedin.com/posts/naumann_satellite-lora-leo-activity-7389069985383415808-QWrW",
+      "snippet": "The result is seamless store-and-forward NB-IoT communication suited for semantics-aware, delay-tolerant IoT applications — without requiring ...",
+      "position": 7,
+      "source": "10+ reactions · 7 months ago"
+    },
+    {
+      "title": "IoT-NTN Communications via Store-and-Forward Core ...",
+      "url": "https://upcommons.upc.edu/server/api/core/bitstreams/c42ceed8-9791-4346-8b9e-4968d9a25c42/content",
+      "snippet": "The proposed mechanism introduces S&F satellite operations to support delay-tolerant services within multi-satellite IoT NTN deployments.",
+      "position": 8,
+      "source": "https://upcommons.upc.edu › bitstreams › content"
+    },
+    {
+      "title": "Has anyone tried a LoRaWAN gateway with satellite ...",
+      "url": "https://www.reddit.com/r/IOT/comments/1rrhevn/has_anyone_tried_a_lorawan_gateway_with_satellite/",
+      "snippet": "Just watched this teardown of the APAL Hestia A2 — it's a LoRaWAN gateway that uses satellite (3GPP NTN via Skylo) instead of WiFi or cellular for backhaul. ...",
+      "position": 9,
+      "source": "7 comments · 3 months ago"
+    },
+    {
+      "title": "What Are the Key Features of LoRaWaN?",
+      "url": "https://www.1nce.com/en-us/resources/iot-knowledge-base/lorawan-key-features",
+      "snippet": "LoRaWAN provides efficient and long-range connectivity for Internet of Things (IoT) devices, enabling them to communicate over large distances while consuming ...",
+      "position": 10,
+      "source": "https://www.1nce.com › resources › iot-knowledge-base"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T20:41:50.842630",
+  "cached_at": "2026-06-22T20:41:50.843300"
+}

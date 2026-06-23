@@ -1,0 +1,84 @@
+{
+  "query": "WhatsApp Business API community integration self-hosted webhook",
+  "mode": "search",
+  "total_results": 104,
+  "results": [
+    {
+      "title": "Webhook and WhatsApp Business Cloud integration",
+      "url": "https://n8n.io/integrations/webhook/and/whatsapp-business-cloud/",
+      "snippet": "Integrate Webhook with WhatsApp Business Cloud using n8n. Design automation that extracts, transforms and loads data between your apps and services.",
+      "position": 1,
+      "source": "https://n8n.io › integrations › whatsapp-business-cloud"
+    },
+    {
+      "title": "WhatsApp Webhook - Developer Platform - Facebook",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview/",
+      "snippet": "The WhatsApp Business Platform uses webhooks to inform you of incoming messages, the status of outgoing messages, and other important information, such as ...",
+      "position": 2,
+      "source": "https://developers.facebook.com › webhooks › overview"
+    },
+    {
+      "title": "Developer Hub",
+      "url": "https://whatsappbusiness.com/developers/developer-hub/",
+      "snippet": "Get started guide. Documentation to help you set up your environment, test, build and integrate the WhatsApp Business Platform into your stack. Learn more.",
+      "position": 3,
+      "source": "https://whatsappbusiness.com › Home › Developers"
+    },
+    {
+      "title": "WhatsApp Business API + Webhook Integration With ...",
+      "url": "https://dev.to/mongodb/whatsapp-business-api-webhook-integration-with-mongodb-3mjc",
+      "snippet": "This tutorial walks through integrating the WhatsApp Business API—specifically, Cloud API—and webhook setup using the MongoDB Node Driver ...",
+      "position": 4,
+      "source": "https://dev.to › mongodb › whatsapp-business-api-web..."
+    },
+    {
+      "title": "Open-source WhatsApp Business Platform : r ...",
+      "url": "https://www.reddit.com/r/WhatsappBusinessAPI/comments/1snaxlu/opensource_whatsapp_business_platform/",
+      "snippet": "OpenBSP is an open-source, self-hostable WhatsApp Business Platform. It connects directly to Meta's Cloud API. You can run it for yourself ...",
+      "position": 5,
+      "source": "40+ comments · 1 month ago"
+    },
+    {
+      "title": "WhatsApp Embedded Signup",
+      "url": "https://developers.chatwoot.com/self-hosted/configuration/features/integrations/whatsapp-embedded-signup",
+      "snippet": "WhatsApp Embedded Signup enables users to connect their WhatsApp Business accounts through Meta's streamlined OAuth flow without manual webhook configuration.",
+      "position": 6,
+      "source": "https://developers.chatwoot.com › features › integrations"
+    },
+    {
+      "title": "Whatsapp Webhook",
+      "url": "https://github.com/whatsapp-webhook/whatsapp-webhook",
+      "snippet": "This project is meant to be used as whatsapp cloud api webhook receiver. This project is currently in progress.",
+      "position": 7,
+      "source": "https://github.com › whatsapp-webhook › whatsapp-web..."
+    },
+    {
+      "title": "Whapi - WhatsApp API for developers",
+      "url": "https://whapi.cloud/",
+      "snippet": "Whapi.Cloud is a simple and intuitive API gateway for WhatsApp. Our RestFul service allows you to send and receive messages. Create any kind of integrations ...",
+      "position": 8,
+      "source": "https://whapi.cloud"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How to use webhooks from WhatsApp Business API?",
+      "snippet": null
+    },
+    {
+      "question": "Does WhatsApp support webhooks?",
+      "snippet": "WhatsApp can send webhook requests to your app when messages and other events occur. To set it up: Sign in to Meta for Developers, open My Apps and your app. Under WhatsApp, click Set up, then Configuration > Edit."
+    },
+    {
+      "question": "Can I use WhatsApp Business API for personal use?",
+      "snippet": "## For individuals: Are you allowed to use WhatsApp Business privately? If you run a business and want to communicate with customers outside of your business hours, you can still use your WhatsApp Business API . Contrary to what some users fear, you are allowed to use WhatsApp Business privately."
+    },
+    {
+      "question": "How to integrate with WhatsApp Business API?",
+      "snippet": null
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:57:55.709524",
+  "cached_at": "2026-05-25T14:57:55.710125"
+}

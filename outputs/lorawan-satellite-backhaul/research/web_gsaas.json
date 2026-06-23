@@ -1,0 +1,98 @@
+{
+  "query": "satellite ground station as a service AWS Azure KSAT Leaf Space RBC Signals backhaul IoT data pricing",
+  "mode": "search",
+  "total_results": 378,
+  "results": [
+    {
+      "title": "RBC Signals Expands Global Ground Station Network with ...",
+      "url": "https://rbcsignals.com/rbc-signals-expands-global-ground-station-network-with-acquisition-of-10-antennas-from-microsoft/",
+      "snippet": "A significant expansion of its global ground station network with the acquisition of 10 six-meter S- and X-band tracking antennas from Microsoft.",
+      "position": 1,
+      "source": "https://rbcsignals.com › rbc-signals-expands-global-grou..."
+    },
+    {
+      "title": "ground station services",
+      "url": "https://satsearch.co/ground-station-services",
+      "snippet": "AWS Ground Station - enables satellite owners to access to fully managed ground segment services for applications including weather forecasting, surface imaging ...",
+      "position": 2,
+      "source": "https://satsearch.co › ground-station-services"
+    },
+    {
+      "title": "Satellite Ground Station Market Size & Share Report, 2035",
+      "url": "https://www.gminsights.com/industry-analysis/satellite-ground-station-sgs-market",
+      "snippet": "The satellite ground station market was valued at USD 58.7 billion in 2025. The market is expected to grow from USD 63.5 billion in 2026 to USD 95 billion ...",
+      "position": 3,
+      "source": "https://www.gminsights.com › ... › Aviation Technology"
+    },
+    {
+      "title": "Ground Station as a Service (GSaaS): The Key to ...",
+      "url": "https://astralintu.com/gsaas-the-key-to-affordable-scalable-satellite-operations/",
+      "snippet": "KSAT, RBC Signals, Leaf Space, and AWS Ground Station are developing new infrastructure ingly diverse range of satellite missions.",
+      "position": 4,
+      "source": "https://astralintu.com › gsaas-the-key-to-affordable-scal..."
+    },
+    {
+      "title": "AWS Ground Station – Ready to Ingest & Process Satellite ...",
+      "url": "https://www.reddit.com/r/aws/comments/bs3ooo/aws_ground_station_ready_to_ingest_process/",
+      "snippet": "Amazon launches AWS Ground Station, a cloud service to collect data from satellites",
+      "position": 5,
+      "source": "40+ comments · 7 years ago"
+    },
+    {
+      "title": "Introduction to AWS Ground Station",
+      "url": "https://www.youtube.com/watch?v=pWzDdmASlA8",
+      "snippet": "AWS Ground Station can help you save up to 80% on the cost of your ground station operations by allowing you to pay only for the actual antenna ...",
+      "position": 6,
+      "source": "14.7K+ views · 6 years ago"
+    },
+    {
+      "title": "11.0 Ground Data Systems and Mission Operations",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/ground-data-systems-and-mission-operations/",
+      "snippet": "RBC Signals offers ground station antenna-as-a-service with the flexibility to secure unlimited satellite passes (“core”) or 'pay-by-the- pass/ ...",
+      "position": 7,
+      "source": "https://www.nasa.gov › smallsat-institute › sst-soa › gro..."
+    },
+    {
+      "title": "AWS Ground Station as a Service",
+      "url": "https://aws.amazon.com/ground-station/",
+      "snippet": "You can save up to 80% on the cost of your ground station operations. With AWS Ground Station, you only pay for the actual antenna time you use. There are no ...",
+      "position": 8,
+      "source": "https://aws.amazon.com › ground-station"
+    },
+    {
+      "title": "Optimal Ground Station Selection for Low-Earth Orbiting ...",
+      "url": "https://arxiv.org/html/2410.16282v2",
+      "snippet": ", KSAT, Leaf Space, and Viasat. We consider three different optimization objectives of maximizing total data downlink, minimizing total cost, ...",
+      "position": 9,
+      "source": "https://arxiv.org › html"
+    },
+    {
+      "title": "Amazon Web Services Ground Station Works With RBC ...",
+      "url": "https://www.satellitetoday.com/technology/2019/07/10/amazon-web-services-ground-station-works-with-rbc-signals/",
+      "snippet": "RBC Signal is collaborating with Amazon Web Services (AWS) Ground Station to provide satellite operators access to AWS Ground Station.",
+      "position": 10,
+      "source": "https://www.satellitetoday.com › Technology"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How much does AWS Ground Station cost?",
+      "snippet": null
+    },
+    {
+      "question": "What is the AWS Ground Station used for?",
+      "snippet": "AWS Ground Station is a fully managed service that lets you control satellite communications, process data, and scale your operations without having to worry about building or managing your own ground station infrastructure."
+    },
+    {
+      "question": "Is satellite communication expensive?",
+      "snippet": "Typically, satellite internet is more expensive than other forms of internet such as DSL, cable, or fiber, due to the infrastructure and technology required. However, the price is competitive considering it is often the only available option for users in rural and remote areas."
+    },
+    {
+      "question": "Which station provides ground services to more orbiting satellites than any other facility in the world?",
+      "snippet": "The main station on the island of Svalbard is the largest in the world for reception of satellite data from polar orbiting satellites."
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T21:06:01.989629",
+  "cached_at": "2026-06-22T21:06:01.989998"
+}

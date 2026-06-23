@@ -1,0 +1,84 @@
+{
+  "query": "Deep Agents skills directory format example github langchain-ai",
+  "mode": "search",
+  "total_results": 109,
+  "results": [
+    {
+      "title": "Skills - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/python/deepagents/skills",
+      "snippet": "When you create a deep agent, you can pass in a list of directories containing skills. As the agent starts, it reads through the frontmatter of each SKILL.md ...",
+      "position": 1,
+      "source": "https://docs.langchain.com › oss › python › deepagents"
+    },
+    {
+      "title": "Building Deep Agents + SKILL.md with Langchain",
+      "url": "https://abvijaykumar.medium.com/building-deep-agents-skill-md-with-langchain-074176c66dec",
+      "snippet": "This blog is the next logical step: I built a working Deep Agent with LangChain that uses SKILL.md to dynamically load skills and answer queries ...",
+      "position": 2,
+      "source": "90+ likes · 2 months ago"
+    },
+    {
+      "title": "langchain-ai/deepagents: The batteries-included agent ...",
+      "url": "https://github.com/langchain-ai/deepagents",
+      "snippet": "Use Deep Agents when you want the full harness — planning, context management, delegation — out of the box. Use LangChain's create_agent when you want a lighter ...",
+      "position": 3,
+      "source": "https://github.com › langchain-ai › deepagents"
+    },
+    {
+      "title": "Need Help with deep agents and Agents skills ...",
+      "url": "https://www.reddit.com/r/LangChain/comments/1qwdtq3/need_help_with_deep_agents_and_agents_skills/",
+      "snippet": "Integrating agent skills with LangChain just got easier · Resource: 500+ formatted \"Skills\" for Moltbot/Clawdbot local agents · What I learned ...",
+      "position": 4,
+      "source": "2 comments · 3 months ago"
+    },
+    {
+      "title": "LangChain Skills",
+      "url": "https://github.com/langchain-ai/langchain-skills",
+      "snippet": "Agent skills for building agents with LangChain, LangGraph, and Deep Agents. ... Agent architecture, harness setup, and SKILL.md format ...",
+      "position": 5,
+      "source": "https://github.com › langchain-ai › langchain-skills"
+    },
+    {
+      "title": "Deep Agents Code - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/python/deepagents/code/overview",
+      "snippet": "Deep Agents Code ( dcode ) is an open source coding agent built on the Deep Agents SDK. It works with any LLM that supports tool calling and allows you to ...",
+      "position": 6,
+      "source": "https://docs.langchain.com › python › code › overview"
+    },
+    {
+      "title": "Someone compiled every AI agent skill ever built into a ...",
+      "url": "https://www.facebook.com/groups/881330171044518/posts/939518785225656/",
+      "snippet": "BREAKING: Someone compiled every AI agent skill ever built into a single GitHub repo. It's called VoltAgent/awesome-agent-skills. One repo.",
+      "position": 7,
+      "source": "10+ comments · 2 months ago"
+    },
+    {
+      "title": "Building Production-Ready Deep Agents with LangChain 1.0",
+      "url": "https://medium.com/data-science-collective/building-deep-agents-with-langchain-1-0s-middleware-architecture-7fdbb3e47123",
+      "snippet": "Building Production-Ready Deep Agents with LangChain 1.0 AI agents that simply call tools in a loop work great for simple tasks — but they ...",
+      "position": 8,
+      "source": "100+ likes · 7 months ago"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What are agent skills in LangChain?",
+      "snippet": null
+    },
+    {
+      "question": "What is a skills MD file for agents?",
+      "snippet": null
+    },
+    {
+      "question": "What are .skill files?",
+      "snippet": null
+    },
+    {
+      "question": "How do I add skills to an agent?",
+      "snippet": null
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:33.805189",
+  "cached_at": "2026-05-25T15:43:33.805729"
+}

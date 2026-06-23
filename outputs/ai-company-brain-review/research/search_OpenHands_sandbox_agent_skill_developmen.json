@@ -1,0 +1,84 @@
+{
+  "query": "OpenHands sandbox agent skill development workbench 2026 web UI",
+  "mode": "search",
+  "total_results": 117,
+  "results": [
+    {
+      "title": "OpenHands | The Open Platform for Cloud Coding Agents",
+      "url": "https://openhands.dev/",
+      "snippet": "OpenHands is the foundation for secure, transparent, model-agnostic coding agents - empowering every software team to build faster with full control. Build with ...",
+      "position": 1,
+      "source": "https://openhands.dev"
+    },
+    {
+      "title": "OpenHands: AI-Driven Development",
+      "url": "https://github.com/OpenHands/openhands",
+      "snippet": "The SDK is a composable Python library that contains all of our agentic tech. It's the engine that powers everything else below. Define agents in code, ...",
+      "position": 2,
+      "source": "https://github.com › OpenHands › openhands"
+    },
+    {
+      "title": "OpenHands",
+      "url": "https://app.all-hands.dev/",
+      "snippet": "Deploy OpenHands on your own infrastructure. Full control over data, compliance, and security. On-premises or private cloud; Full data control; Custom ...",
+      "position": 3,
+      "source": "https://app.all-hands.dev"
+    },
+    {
+      "title": "OpenHands: An Open Platform for AI Software Developers ...",
+      "url": "https://arxiv.org/abs/2407.16741",
+      "snippet": "In this paper, we introduce OpenHands (fka OpenDevin), a platform for the development of powerful and flexible AI agents that interact with the world.",
+      "position": 4,
+      "source": "https://arxiv.org › cs"
+    },
+    {
+      "title": "Local AI for Developers OpenHands AMD Bring Coding ...",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2025/OpenHands.html",
+      "snippet": "OpenHands is the leading open-source AI coding agent, consistently ranked as a top performing agent on benchmarks like SWE-bench. Unlike other ...",
+      "position": 5,
+      "source": "https://www.amd.com › resources › technical-articles › O..."
+    },
+    {
+      "title": "OpenHands + Daytona",
+      "url": "https://openhands.daytona.io/",
+      "snippet": "OpenHands is a AI Coding Agent that can do anything a human developer can. Built on the agent-agnostic middleware Daytona.",
+      "position": 6,
+      "source": "https://openhands.daytona.io"
+    },
+    {
+      "title": "Why has no one been talking about Open Hands so far?",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ksfos8/why_has_no_one_been_talking_about_open_hands_so/",
+      "snippet": "So I just stumbled across Open Hands while checking out Mistral’s new Devstral model—and honestly, I was really impressed. The agent itself seems ...",
+      "position": 7,
+      "source": "120+ comments · 1 year ago"
+    },
+    {
+      "title": "OpenHands",
+      "url": "https://www.linkedin.com/company/openhands-ai",
+      "snippet": "OpenHands is the agent control plane for platform teams. Most AI tools help you write code, but the work still happens manually. OpenHands closes that gap ...",
+      "position": 8,
+      "source": "7.4K+ followers"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How much does OpenHands cost?",
+      "snippet": null
+    },
+    {
+      "question": "What is OpenHands used for?",
+      "snippet": "Developers can use OpenHands with local coding models or models through inference providers. It offers multiple interface options, such as a web UI, command line interface (CLI), and software development kit (SDK). For commercial customers, OpenHands offers both software as a service (SaaS) and self-hosted options."
+    },
+    {
+      "question": "Is open hands free?",
+      "snippet": "OpenHands (formerly known as Open Devin) by All-Hands-AI is an excellent free and open-source alternative to Devin (which costs $500 per month). The UI is similar to Devin, and it can be easily set up locally using Docker. Here's an example of using OpenHands with GPT4o to create an entire."
+    },
+    {
+      "question": "What is the meaning of open hands?",
+      "snippet": null
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:06.602139",
+  "cached_at": "2026-05-25T15:43:06.602561"
+}

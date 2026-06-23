@@ -1,0 +1,81 @@
+{
+  "query": "Promptfoo Inspect AI agent eval suite 2026 golden cases regression",
+  "mode": "search",
+  "total_results": 3850,
+  "results": [
+    {
+      "title": "Looking for simple ways to evaluate an AI agent - Beginners",
+      "url": "https://discuss.huggingface.co/t/looking-for-simple-ways-to-evaluate-an-ai-agent/175062",
+      "snippet": "1. Promptfoo. This is the easiest beginner-friendly choice when you mainly want to compare outputs, spot regressions, and share results without ...",
+      "position": 1,
+      "source": "https://discuss.huggingface.co › looking-for-simple-wa..."
+    },
+    {
+      "title": "Best Promptfoo alternatives in 2026: Open-source tools and ...",
+      "url": "https://www.braintrust.dev/articles/best-promptfoo-alternatives-2026",
+      "snippet": "Braintrust is the best Promptfoo alternative for teams that have moved past local testing and need to measure AI agents in production.",
+      "position": 2,
+      "source": "https://www.braintrust.dev › Articles"
+    },
+    {
+      "title": "AI Agent Evaluation in 2026: How to Ship Production AI Agents That ...",
+      "url": "https://empire325marketing.com/blog/ai-agent-evaluation-frameworks-2026",
+      "snippet": "Every prompt or model change triggers the full eval suite. Regressions block deploys. Tools: Promptfoo, Inspect (UK AISI), TruLens, Braintrust, custom harnesses ...",
+      "position": 3,
+      "source": "https://empire325marketing.com › Blog"
+    },
+    {
+      "title": "Promptfoo: Build Secure AI Applications",
+      "url": "https://www.promptfoo.dev/",
+      "snippet": "The AI Security Platform that catches vulnerabilities in development. Trusted by 156 of the Fortune 500 and 300000+ developers worldwide.",
+      "position": 4,
+      "source": "https://www.promptfoo.dev"
+    },
+    {
+      "title": "Best AI Agent Evaluation Tools for Production Teams (2026)",
+      "url": "https://www.augmentcode.com/tools/best-ai-agent-evaluation-tools",
+      "snippet": "The best AI agent evaluation tools for production teams are Braintrust, Arize Phoenix, Promptfoo, Galileo, and Cosmos.",
+      "position": 5,
+      "source": "https://www.augmentcode.com › Tools"
+    },
+    {
+      "title": "LLM Evaluation Frameworks: DeepEval, Promptfoo, and ...",
+      "url": "https://medium.com/@srinib100/llm-evaluation-frameworks-deepeval-promptfoo-and-giskard-ad4e1547ec1c",
+      "snippet": "This article examines three open-source frameworks — DeepEval, Promptfoo, and Giskard — that represent the current leading approaches to ...",
+      "position": 6,
+      "source": "1 month ago"
+    },
+    {
+      "title": "Top 5 AI Evaluation Platforms in 2026",
+      "url": "https://www.getmaxim.ai/articles/top-5-ai-evaluation-platforms-in-2026-2/",
+      "snippet": "Pre-deployment simulation: The ability to test AI agents across hundreds of realistic scenarios and user personas before they reach production.",
+      "position": 7,
+      "source": "https://www.getmaxim.ai › articles › top-5-ai-evaluation..."
+    },
+    {
+      "title": "Best AI Evaluation Tools for Prompt Experimentation in 2026",
+      "url": "https://www.confident-ai.com/knowledge-base/compare/best-ai-evaluation-tools-for-prompt-experimentation-2026",
+      "snippet": "Regression on change: Automated evaluation when a prompt changes — commit, merge, or promotion — so regressions surface before users do.",
+      "position": 8,
+      "source": "https://www.confident-ai.com › Knowledge Base"
+    },
+    {
+      "title": "Evaluate Coding Agents",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-coding-agents/",
+      "snippet": "This guide covers coding agent evals with promptfoo: OpenAI Codex SDK, OpenAI Codex app-server, Claude Agent SDK, OpenCode SDK, and plain LLM ...",
+      "position": 9,
+      "source": "https://www.promptfoo.dev › docs › guides › evaluate-..."
+    },
+    {
+      "title": "Best AI Agent Evaluation Tools in 2026",
+      "url": "https://www.lyzr.ai/blog/ai-agent-evaluation-tools/",
+      "snippet": "The Best AI Agent Evaluation Platforms Right Now · 1. Lyzr AI · 2. Braintrust · 3. Arize Phoenix · 4. Promptfoo · 5. Galileo · 6. LangSmith · 7.",
+      "position": 10,
+      "source": "https://www.lyzr.ai › AI Agents"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:37.311046",
+  "cached_at": "2026-05-25T15:43:37.311342"
+}

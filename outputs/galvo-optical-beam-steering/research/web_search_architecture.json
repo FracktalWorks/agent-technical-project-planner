@@ -1,0 +1,74 @@
+{
+  "query": "galvo scanner OOK optical communication free space beam steering system architecture",
+  "mode": "search",
+  "total_results": 324000,
+  "results": [
+    {
+      "title": "Dynamic indoor free-space optical communication enabled ...",
+      "url": "https://opg.optica.org/ao/upcoming_pdf.cfm?id=451422",
+      "snippet": "In this paper, we present an agile indoor FSO communication system by combining beam steering and beam forming devices with passive optical beacons.",
+      "position": 1,
+      "source": "https://opg.optica.org › upcoming_pdf"
+    },
+    {
+      "title": "Optical multi-beam steering and communication using ...",
+      "url": "https://www.nature.com/articles/s41467-025-59831-x",
+      "snippet": "We report a scalable multi-beam steering system comprising an array of integrated acousto-optic beam steering channels on a thin-film lithium niobate platform.",
+      "position": 2,
+      "source": "https://www.nature.com › ... › articles"
+    },
+    {
+      "title": "Laser Beam Steering/shaping for Free Space Optical ...",
+      "url": "https://ntrs.nasa.gov/citations/20050051758",
+      "snippet": "The 2-D Optical Phased Array (OPA) antenna based on a Liquid Crystal On Silicon (LCoS) device can be considered for use in free space optical ...",
+      "position": 3,
+      "source": "https://ntrs.nasa.gov › citations"
+    },
+    {
+      "title": "Beam Steering with Galvos: Common Configurations and ...",
+      "url": "https://www.youtube.com/watch?v=O-NP4Qj6QQw",
+      "snippet": "Carol Borsa from Thorlabs compares commonly available configurations of galvanometers and discusses the merits of each.",
+      "position": 4,
+      "source": "1.5K+ views · 1 year ago"
+    },
+    {
+      "title": "Optical Communication in Space | FSOC, Lasercomm & ...",
+      "url": "https://avantierinc.com/resources/knowledge-center/free-space-optical-communications/",
+      "snippet": "Free-Space Optical Communication (FSOC), this technology uses modulated laser or LED beams to transmit digital information wirelessly through open space. FSOC ...",
+      "position": 5,
+      "source": "https://avantierinc.com › ... › Knowledge Center"
+    },
+    {
+      "title": "Dynamic indoor free-space optical communication enabled ...",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37132876/",
+      "snippet": "In this paper, we report a dynamic indoor FSO system enabled by a line-of-sight optical link featuring advanced beam control capabilities.",
+      "position": 6,
+      "source": "https://pubmed.ncbi.nlm.nih.gov › ..."
+    },
+    {
+      "title": "the next breakthrough in broadband wireless communication",
+      "url": "https://kivi.nl/_Resources/Persistent/e/1/6/a/e16a28c6eacaa1528296292cdebf810fdfb80874/high-cap-owc-by-directed-narrow-beams-kivi-telecom-webinar-ton-koonen-241016-v2.pdf",
+      "snippet": "free-space beam-steered optical communication 17 BROWSE's system concept: ● narrow 'pencil' beams → no sharing, high capacity, long reach, high level of ...",
+      "position": 7,
+      "source": "https://kivi.nl › _Resources › Persistent › high-ca..."
+    },
+    {
+      "title": "Review of free-space optical communications with diverging ...",
+      "url": "https://digitalcommons.mtu.edu/cgi/viewcontent.cgi?article=1570&context=etds",
+      "snippet": "The report reviews the technology of Free-space Optical Communication (FSO) and simulation methods for testing the performance of diverged beam in the ...",
+      "position": 8,
+      "source": "https://digitalcommons.mtu.edu › cgi › viewcontent"
+    },
+    {
+      "title": "MOEMS-based Lens-Assisted Beam Steering for Free- ...",
+      "url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.20063438",
+      "snippet": "In this paper, we demonstrate a novel free-space optical communication link using a micro-opto-electro-mechanical-system (MOEMS) based photonic ...",
+      "position": 9,
+      "source": "https://www.techrxiv.org › pdf › techrxiv.20063438"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-06T09:00:32.925373",
+  "cached_at": "2026-06-06T09:00:32.925683"
+}

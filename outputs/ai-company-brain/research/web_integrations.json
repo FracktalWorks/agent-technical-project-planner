@@ -1,0 +1,98 @@
+{
+  "query": "ClickUp API Zoho CRM Odoo ERP integration unified data sync n8n",
+  "mode": "search",
+  "total_results": 3400,
+  "results": [
+    {
+      "title": "ClickUp integrations | Workflow automation with n8n",
+      "url": "https://n8n.io/integrations/clickup/",
+      "snippet": "Integrate ClickUp with hundreds of other apps. Create sophisticated automations between ClickUp and your stack using n8n. Free and source-available.",
+      "position": 1,
+      "source": "https://n8n.io › integrations › clickup"
+    },
+    {
+      "title": "How to Use ClickUp in n8n with 2 Workflows + API",
+      "url": "https://www.youtube.com/watch?v=ibinBLvdJDg",
+      "snippet": "This video is going to cover how to set up ClickUp within Nan. We're going to go over two very basic workflows.",
+      "position": 2,
+      "source": "1.5K+ views · 4 months ago"
+    },
+    {
+      "title": "Onboarding Automation with n8n and ClickUp",
+      "url": "https://www.reddit.com/r/n8n/comments/1i29aim/onboarding_automation_with_n8n_and_clickup/",
+      "snippet": "Here's the deal: When we sign a contract with a client, our CRM sends the client's data to n8n, which then automates the whole process. It ...",
+      "position": 3,
+      "source": "10+ comments · 1 year ago"
+    },
+    {
+      "title": "Odoo n8n Integration: Features & Expert Support",
+      "url": "https://www.odoo-bs.com/n8n-odoo-integration",
+      "snippet": "n8n enables Odoo to connect with a wide range of external tools — including CRM systems, e-commerce platforms, databases, communication tools, and AI services.",
+      "position": 4,
+      "source": "https://www.odoo-bs.com › n8n-odoo-integration"
+    },
+    {
+      "title": "How to Connect Zoho CRM to n8n: Step-by-Step Guide",
+      "url": "https://www.youtube.com/watch?v=_ZxSQCcz9NY",
+      "snippet": "-step guide will walk you through connecting Zoho CRM to n8n, enabling seamless data synchronization, task automation, and enhanced ...",
+      "position": 5,
+      "source": "3.4K+ views · 11 months ago"
+    },
+    {
+      "title": "Getting data from Clickup - Only entries made by me are ...",
+      "url": "https://community.n8n.io/t/getting-data-from-clickup-only-entries-made-by-me-are-extracted/40896",
+      "snippet": "Hi, I'm completely new to n8n and I've been trying to create a workflow to extract time log data from Clickup into a Google Sheet perform a ...",
+      "position": 6,
+      "source": "https://community.n8n.io › getting-data-from-clickup-o..."
+    },
+    {
+      "title": "N8N Enterprise Workflow Automation: Connect ERP, CRM ...",
+      "url": "https://silentinfotech.com/blog/ai-9/integrate-n8n-for-enterprise-workflow-automation-286",
+      "snippet": "Modern businesses automate and unify workflows by integrating ERP, CRM, and AI with n8n for secure, scalable, and cost-effective enterprise automation.",
+      "position": 7,
+      "source": "https://silentinfotech.com › blog › integrate-n8n-for-ent..."
+    },
+    {
+      "title": "Automate Odoo with n8n Workflow | John H Bonds III ...",
+      "url": "https://www.linkedin.com/posts/john-h-bonds-iii-61b28171_n8n-odoo-workflowautomation-activity-7401590332074819586-1OJO",
+      "snippet": "Stop copying data between apps manually! Connect your Odoo ERP to 1000+ apps with n8n workflow automation - NO CODING REQUIRED!",
+      "position": 8,
+      "source": "5 months ago"
+    },
+    {
+      "title": "Odoo n8n: Advanced Workflow Automation - Solvve",
+      "url": "https://solvve.odoo.com/blog/articles-4/odoo-n8n-advanced-workflow-automation-67",
+      "snippet": "Two-way synchronization: You can not only push data into Odoo, but also configure n8n to react to changes happening inside the ERP - for example ...",
+      "position": 9,
+      "source": "https://solvve.odoo.com › blog › articles-4 › odoo-n8n-..."
+    },
+    {
+      "title": "Unified API for ClickUp",
+      "url": "https://unified.to/integrations/clickup",
+      "snippet": "Build ClickUp integrations faster with our Unified API. Authentication experience, instant logging, webhook syncing, and choice of API tech including REST, ...",
+      "position": 10,
+      "source": "https://unified.to › integrations › clickup"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Does n8n work with ClickUp?",
+      "snippet": "Unlock ClickUp's full potential with n8n, connecting it to similar Productivity apps and over 1000 other services. Automate productivity workflows by scheduling tasks, managing project timelines, and tracking progress across platforms. Create adaptable and scalable workflows between ClickUp and your stack."
+    },
+    {
+      "question": "Does Zoho integrate with n8n?",
+      "snippet": "1000+ apps and services. Unlock Zoho CRM's full potential with n8n, connecting it to similar Communication apps and over 1000 other services. Automate communication workflows by sending, scheduling, and tracking messages across platforms."
+    },
+    {
+      "question": "Does n8n integrate with Odoo?",
+      "snippet": "n8n connects Odoo with tools like CRM systems, e-commerce platforms, databases, communication tools, and APIs — creating a unified system landscape."
+    },
+    {
+      "question": "What CRM systems integrate with n8n?",
+      "snippet": "n8n integrates with over 400 apps, including popular CRMs like Salesforce, HubSpot, and Zoho CRM, ensuring seamless data flow between your CRM and tools like marketing platforms and project management apps."
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:58:07.984932",
+  "cached_at": "2026-05-25T14:58:07.985215"
+}

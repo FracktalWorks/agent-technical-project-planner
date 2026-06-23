@@ -1,0 +1,74 @@
+{
+  "query": "E2B Daytona Modal sandbox code execution agent 2026 self-hosted",
+  "mode": "search",
+  "total_results": 86,
+  "results": [
+    {
+      "title": "E2B vs Modal: comparing AI code execution sandboxes in ...",
+      "url": "https://northflank.com/blog/e2b-vs-modal",
+      "snippet": "E2B is built for AI agent code execution. Sandboxes are session-scoped, defined via custom templates, and managed via a Python or JS/TS SDK.",
+      "position": 1,
+      "source": "https://northflank.com › blog › e2b-vs-modal"
+    },
+    {
+      "title": "AI Agent Code Execution Sandboxes on GPU Cloud: E2B ...",
+      "url": "https://www.spheron.network/blog/ai-agent-code-execution-sandbox-e2b-daytona-firecracker/",
+      "snippet": "This post covers the full isolation stack: Firecracker microVM self-hosting, E2B OSS deployment, Daytona's gVisor approach, GPU passthrough ...",
+      "position": 2,
+      "source": "https://www.spheron.network › Blog"
+    },
+    {
+      "title": "5 Best Cloud Sandboxes for AI Agents in 2026",
+      "url": "https://blaxel.ai/blog/best-cloud-sandboxes-ai-agents-2026",
+      "snippet": "E2B is an open-source AI sandbox platform providing secure code execution environments with microVM isolation. The platform targets developer- ...",
+      "position": 3,
+      "source": "https://blaxel.ai › Blog"
+    },
+    {
+      "title": "AI Code Sandbox Benchmark 2026 - Modal vs E2B vs Daytona",
+      "url": "https://www.superagent.sh/blog/ai-code-sandbox-benchmark-2026",
+      "snippet": "Compare 7 AI code sandbox providers: Modal, E2B, Daytona, Cloudflare, Vercel, Beam, Blaxel. Pricing, cold starts, SDK support, ...",
+      "position": 4,
+      "source": "https://www.superagent.sh › Blog"
+    },
+    {
+      "title": "E2B | The Enterprise AI Agent Cloud",
+      "url": "https://e2b.dev/",
+      "snippet": "E2B Gives AI Agents Secure Computers with Real-World Tools. E2B is Used by 94% of Fortune 100 Companies for Frontier Agentic Workflows.",
+      "position": 5,
+      "source": "https://e2b.dev"
+    },
+    {
+      "title": "restyler/awesome-sandbox: Awesome Code Sandboxing ...",
+      "url": "https://github.com/restyler/awesome-sandbox",
+      "snippet": "e2b: The AI Agent Sandbox Runtime. Overview: e2b is an open-source, secure cloud runtime explicitly engineered for the needs of AI applications and autonomous ...",
+      "position": 6,
+      "source": "https://github.com › restyler › awesome-sandbox"
+    },
+    {
+      "title": "A general sandbox for AI Agents - E2B alternative",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ro5vjw/a_general_sandbox_for_ai_agents_e2b_alternative/",
+      "snippet": "Sandbox0 is a general-purpose sandbox for building AI Agents. You can set any Docker image as a custom template image.",
+      "position": 7,
+      "source": "8 comments · 2 months ago"
+    },
+    {
+      "title": "10 Best Code Execution Sandboxes for AI Agents (2026)",
+      "url": "https://fast.io/resources/best-code-execution-sandboxes-ai-agents/",
+      "snippet": "Best Code Execution Sandboxes for AI Agents in 2026 · 1. Northflank · 2. E2B · 3. Modal · 4. Daytona · 5. Vercel Sandbox · 6. Cloudflare Sandboxes · 7. Blaxel · 8.",
+      "position": 8,
+      "source": "https://fast.io › Resources"
+    },
+    {
+      "title": "What are the 10 Best E2B Alternatives to Deploy AI ...",
+      "url": "https://www.zenml.io/blog/e2b-alternatives",
+      "snippet": "Daytona is an open-source development environment for running AI-generated code, with fast sandbox creation. It is a good E2B alternative when ...",
+      "position": 9,
+      "source": "https://www.zenml.io › blog › e2b-alternatives"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:29.386877",
+  "cached_at": "2026-05-25T15:43:29.387340"
+}

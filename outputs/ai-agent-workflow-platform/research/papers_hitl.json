@@ -1,0 +1,292 @@
+{
+  "topic": "human-in-the-loop AI workflow approval decision making",
+  "searched_at": "2026-05-16T14:46:39.012740",
+  "year_range": null,
+  "sources": "all",
+  "total_found": 30,
+  "unique_papers": 28,
+  "papers": [
+    {
+      "source": "google_scholar",
+      "id": "xjrUTo8VkYEJ",
+      "title": "Applications, challenges, and future directions of human-in-the-loop learning",
+      "authors": [
+        "S Kumar",
+        "S Datta",
+        "V Singh",
+        "D Datta",
+        "SK Singh"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 , ethical decisionmaking, and resilience. In contrast, Industry 4.0 relies on \u2018\u2018Black Box AI\u2019\u2019 that offers \u2026 the current eye-screening workflows, user expectations for an AI-assisted screening \u2026",
+      "citation_count": 191,
+      "venue": "S Kumar, S Datta, V Singh, D Datta, SK Singh\u2026 - IEEE \u2026, 2024 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10530996/",
+      "publication_date": null,
+      "relevance_score": 30.833012287035498
+    },
+    {
+      "source": "google_scholar",
+      "id": "FVWYx9aUV70J",
+      "title": "Human-in-the-loop or AI-in-the-loop? Automate or Collaborate?",
+      "authors": [
+        "S Natarajan",
+        "S Mathur",
+        "S Sidheekh"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 The common denominator in all of these systems is that the AI module is in control of the decision process and the human inputs are essentially used to \u201cguide\u201d the model to a better (\u2026",
+      "citation_count": 126,
+      "venue": "S Natarajan, S Mathur, S Sidheekh\u2026 - \u2026 on Artificial Intelligence, 2025 - ojs.aaai.org",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35083",
+      "publication_date": null,
+      "relevance_score": 30.03803720955957
+    },
+    {
+      "source": "google_scholar",
+      "id": "1GELBr4QaRkJ",
+      "title": "Who goes first? Influences of human-AI workflow on decision making in clinical imaging",
+      "authors": [
+        "R Fogliato",
+        "S Chappidi",
+        "M Lungren",
+        "P Fisher"
+      ],
+      "year": 2022,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 clinical AI tools in human-in-the-loop systems and introduces a methodology for studying alternative designs for human-AI \u2026 on the influence of alternate designs on human-AI workflows. \u2026",
+      "citation_count": 144,
+      "venue": "R Fogliato, S Chappidi, M Lungren, P Fisher\u2026 - Proceedings of the \u2026, 2022 - dl.acm.org",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3531146.3533193",
+      "publication_date": null,
+      "relevance_score": 27.613680022349747
+    },
+    {
+      "source": "google_scholar",
+      "id": "FFVLaGlcK6IJ",
+      "title": "AI in health: keeping the human in the loop",
+      "authors": [
+        "S Bakken"
+      ],
+      "year": 2023,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 focused on AI that provide key lessons about the importance of keeping the human in the loop. \u2026 to pursue a top-down or bottom-up approach, a foundational first step in the use of AI. \u2026",
+      "citation_count": 61,
+      "venue": "S Bakken - Journal of the American Medical Informatics \u2026, 2023 - academic.oup.com",
+      "url": "https://academic.oup.com/jamia/article-abstract/30/7/1225/7200020",
+      "publication_date": null,
+      "relevance_score": 24.92391689498254
+    },
+    {
+      "source": "google_scholar",
+      "id": "FZ_3g3aPnVEJ",
+      "title": "Human-in-the-loop artificial intelligence: A systematic review of concepts, methods, and applications",
+      "authors": [
+        "K Lazaros",
+        "AG Vrahatis",
+        "S Kotsiantis"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 are excluded from the decision process [3]. Regulatory frameworks, including the European Union \u2026 for human-in-the-loop workflows. Nuotio investigated the impact of generative \u2026",
+      "citation_count": 7,
+      "venue": "K Lazaros, AG Vrahatis, S Kotsiantis - Entropy, 2026 - mdpi.com",
+      "url": "https://www.mdpi.com/1099-4300/28/4/377",
+      "publication_date": null,
+      "relevance_score": 19.030899869919438
+    },
+    {
+      "source": "google_scholar",
+      "id": "Ht6KefoMC64J",
+      "title": "Human-in-the-loop AI in financial services: Data engineering that enables judgment at scale",
+      "authors": [
+        "R Joshi"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 decision context, analytical thought processes, and the timing relationships between data accessibility and decisionmaking \u2026 Workflow management platforms facilitate the development \u2026",
+      "citation_count": 9,
+      "venue": "R Joshi - Journal of Computer Science and Technology \u2026, 2025 - al-kindipublishers.org",
+      "url": "https://al-kindipublishers.org/index.php/jcsts/article/view/10224",
+      "publication_date": null,
+      "relevance_score": 19.0
+    },
+    {
+      "source": "google_scholar",
+      "id": "ngUnagQuFUcJ",
+      "title": "Trustworthy AI in Practice: A Comprehensive Review of Human Oversight and Human-in-the-Loop Approaches",
+      "authors": [
+        "ARO Ottun",
+        "H Flores"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 are engaged with an AI-driven system, its purpose, decision process and limitations to prevent \u2026 HITL is also integrated into decision-support workflows through platforms like RadiAnt in \u2026",
+      "citation_count": 5,
+      "venue": "ARO Ottun, H Flores - Authorea Preprints, 2025 - techrxiv.org",
+      "url": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.176118749.93102582",
+      "publication_date": null,
+      "relevance_score": 16.78151250383644
+    },
+    {
+      "source": "google_scholar",
+      "id": "cnjj54ggtuAJ",
+      "title": "Architecting Human\u2010AI Systems for Effective Collaboration and Oversight: Making Sense of Human/AI\u2010in/on/Over/Under/Along\u2010the\u2010Loop",
+      "authors": [
+        "A Singh",
+        "Z Szajnfarber"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 between humans and AI, but viewing workflows as bundles of \u2026 on AI advice being presented to a human decision maker in \u2026 is human-in-the-loop control, in which the AI acts only if the \u2026",
+      "citation_count": 3,
+      "venue": "A Singh, Z Szajnfarber - Systems Engineering, 2026 - Wiley Online Library",
+      "url": "https://incose.onlinelibrary.wiley.com/doi/abs/10.1002/sys.70024",
+      "publication_date": null,
+      "relevance_score": 16.020599913279625
+    },
+    {
+      "source": "google_scholar",
+      "id": "G6jeVNT9v20J",
+      "title": "Human-in/on-the-Loop AI: Enabling Human Controllability and Decision-Making in Spaceflight",
+      "authors": [
+        "L Bensch",
+        "O Bensch",
+        "T Nilsson",
+        "JA Paradiso"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 of AI systems. Two key HCAI paradigms that support this goal are examined: human-in-the-loop (\u2026 , informed, and in control throughout complex mission workflows when using AI support. \u2026",
+      "citation_count": 4,
+      "venue": "L Bensch, O Bensch, T Nilsson, JA Paradiso\u2026 - \u2026 Artificial Intelligence, 2025 - Springer",
+      "url": "https://link.springer.com/content/pdf/10.1007/978-981-97-8440-0_40-1.pdf",
+      "publication_date": null,
+      "relevance_score": 15.989700043360187
+    },
+    {
+      "source": "google_scholar",
+      "id": "Tr9Z8ek2F-cJ",
+      "title": "Human-in-the-Loop AI Use in Ongoing Process Verification in the Pharmaceutical Industry",
+      "authors": [
+        "M Romero-Obon",
+        "K Rouaz-El-Hajoui",
+        "V Sancho-Ochoa"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 of Artificial Intelligence (AI) into Ongoing Process Verification (OPV) frameworks. This comprehensive review examines the synergistic application of Human-in-the-Loop (HITL) AI \u2026 AI for \u2026",
+      "citation_count": 3,
+      "venue": "M Romero-Obon, K Rouaz-El-Hajoui, V Sancho-Ochoa\u2026 - Information, 2025 - mdpi.com",
+      "url": "https://www.mdpi.com/2078-2489/16/12/1082",
+      "publication_date": null,
+      "relevance_score": 15.020599913279625
+    },
+    {
+      "source": "crossref",
+      "id": "10.1002/9781394275311.ch8",
+      "title": "Importance of Human Loop in AI\u2010Based Decision\u2010Making",
+      "authors": [
+        "A. Reethika",
+        "P. Kanaga Priya",
+        "Malathy Sathyamoorthy",
+        "Rajesh Kumar Dhanaraj"
+      ],
+      "year": 2025,
+      "doi": "10.1002/9781394275311.ch8",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 1,
+      "venue": "Ethical Decision\u2010Making Using Artificial Intelligence",
+      "url": "https://doi.org/10.1002/9781394275311.ch8",
+      "publication_date": null,
+      "relevance_score": 12.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "KeLlB7LNE2IJ",
+      "title": "Human-in-the-Loop Decision-Making in AI-Driven Cyber Defense",
+      "authors": [
+        "MA Turner",
+        "DR Whitfield",
+        "JL Morales",
+        "SK Bennett"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 human-in-the-loop workflows in AI-driven cyber defense. The approach is organized as a systems engineering process with \u2026 and interface construction, human decision integration, and \u2026",
+      "citation_count": 1,
+      "venue": "MA Turner, DR Whitfield, JL Morales, SK Bennett\u2026 - 2025 - researchgate.net",
+      "url": "https://www.researchgate.net/profile/Andrew-James-42/publication/394535061_Human-in-the-Loop_Decision-Making_in_AI-Driven_Cyber_Defense/links/68a397e61bee4d42a240a4f2/Human-in-the-Loop-Decision-Making-in-AI-Driven-Cyber-Defense.pdf",
+      "publication_date": null,
+      "relevance_score": 12.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.22471/ai.2023.8.12",
+      "title": "Suggestions for Ethical Decision-Making Model through Collaboration between Human and AI",
+      "authors": [
+        "Hyunsoo Kim"
+      ],
+      "year": 2023,
+      "doi": "10.22471/ai.2023.8.12",
+      "arxiv_id": null,
+      "abstract": "Purpose: The purpose of this study is to explore and propose a model that allows humans and AI to collaborate in the process of making decisions about ethical issues. Due to AI's autonomy and mission performance capabilities, AI is sometimes viewed as an agent competing with humans. However, since the autonomy and mission performance capabilities of AI are applied at very diverse levels and areas, it is necessary to set certain categories and review their application. This study sought to reveal that more valid decisions can be made by collaborating between humans and AI in the category of ethical decision-making.\r\nMethod: This study uses methods of literature research and development research. First, using literature research to review various previous studies to understand the autonomy of AI in the relationship between humans and AI. Next, analyzing the meaning and characteristics of ethical judgment. Next, looking at a series of models that explain decision making. Second, using development research methods, for design and propose a model in which humans and AI appropriately collaborate in the process of making ethical decisions.\r\nResults: The results of this study reveal the following points. First, the results of ethical decision-making by humans and AI involve greater responsibility and related issues than the results of general decision-making. Second, in order to solve these problems, it is necessary to utilize collective intelligence through collective decision-making and at the same time distribute responsibility. Third, as a public and collective entity functioning as a committee, humans become the subjects of final judgment and responsibility, and AI must play a role in actively and functionally assisting such judgment. Fourth, this decision-making process needs to be presented in the form of a model as a principle that can be applied to various specific cases.\r\nConclusion: The conclusion of this study suggests that effective and valid ethical decisions can be made through collaboration between humans and AI in the ethical communication process. And based on this, we present a collaboration model between humans and AI. This model consists of the following steps: First, AI should be actively involved in the process of exploring data sources, collecting data, storing data, and refining and analyzing data for ethical decisions. Second, ethical decisions based on this are made by a human community in the form of a committee as a group thinking process. Third, allow humans and AI to evaluate and exchange opinions on the results of these ethical judgments through mutual feedback and collaboration.",
+      "citation_count": 2,
+      "venue": "J-INSTITUTE",
+      "url": "https://doi.org/10.22471/ai.2023.8.12",
+      "publication_date": null,
+      "relevance_score": 11.771212547196624
+    },
+    {
+      "source": "google_scholar",
+      "id": "WTKCwipJ0DIJ",
+      "title": "A Human-in-the-loop Approach: Designing an AI-Assisted Workflow",
+      "authors": [
+        "A Anders",
+        "E Dux Speltz"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 AI-Infused Strategy \u25cf Learning objectives o Understand the role of \u201cHuman in the Loop\u201d in AI interactions: Educate students on the significance of maintaining human oversight in AI \u2026",
+      "citation_count": 1,
+      "venue": "A Anders, E Dux Speltz - 2024 - stars.library.ucf.edu",
+      "url": "https://stars.library.ucf.edu/traiil/8/",
+      "publication_date": null,
+      "relevance_score": 11.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "8b2YFRYNj_QJ",
+      "title": "Modeling human-in-the-loop security analysis and decision-making processes",
+      "authors": [
+        "MA Schumann",
+        "D Drusinsky",
+        "JB Michael"
+      ],
+      "year": 2014,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 identifying human-in-the-loop decision points in the process \u2026 We developed techniques to specify and enforce workflow \u2026 We have analyzed the CDS Workflow process in terms of our \u2026",
+      "citation_count": 11,
+      "venue": "MA Schumann, D Drusinsky, JB Michael\u2026 - IEEE Transactions \u2026, 2014 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/6727512/",
+      "publication_date": null,
+      "relevance_score": 10.79181246047625
+    }
+  ]
+}

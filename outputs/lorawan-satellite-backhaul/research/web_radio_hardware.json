@@ -1,0 +1,81 @@
+{
+  "query": "UHF VHF S-band L-band satellite communication ground station IoT modem hardware available commercial",
+  "mode": "search",
+  "total_results": 9980,
+  "results": [
+    {
+      "title": "11.0 Ground Data Systems and Mission Operations",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/ground-data-systems-and-mission-operations/",
+      "snippet": "... UHF, VHF, S-, and L-band satellite communications. It combines the Expedite software modem (in Section 11.5.3), a sequencer, and a multi ...",
+      "position": 1,
+      "source": "https://www.nasa.gov › smallsat-institute › sst-soa › gro..."
+    },
+    {
+      "title": "Software-Defined Satellite Ground Stations | Remos Space ...",
+      "url": "https://www.remosspace.com/",
+      "snippet": "UHF/VHF/S/L-Band. Reliable multi-band performance for SmallSat missions, training programs, and rapid-deploy ground systems. Integrated with Expedite Modem and ...",
+      "position": 2,
+      "source": "https://www.remosspace.com"
+    },
+    {
+      "title": "S-band Ground Station - Product deprecated",
+      "url": "https://www.satlab.com/products/gnd/",
+      "snippet": "The S-band Ground Station has been deprecated and is no longer available for purchase or supported. Existing customers can still access support services. The ...",
+      "position": 3,
+      "source": "https://www.satlab.com › products › gnd"
+    },
+    {
+      "title": "Satsearch – Satellite ground stations: installing your own ...",
+      "url": "https://leaf.space/satsearch_gsn_article/",
+      "snippet": "A Do It Yourself (DIY) ground station can be very easily built for a few thousand dollars if you plan to operate within the UHF/VHF band for all purposes of ...",
+      "position": 4,
+      "source": "https://leaf.space › satsearch_gsn_article"
+    },
+    {
+      "title": "GS-Kit - Ground Station for UHF, VHF and S-band (RX)",
+      "url": "https://satsearch.co/products/alenspace-gs-kit-for-uhf-vhf-and-sband-rx",
+      "snippet": "The Alén Space Ground Station Kit (GS-Kit) includes all the elements needed to set up a gateway to communicate with Low Earth Orbit (LEO) satellites.",
+      "position": 5,
+      "source": "https://satsearch.co › products › alenspace-gs-kit-for-uh..."
+    },
+    {
+      "title": "ISISPACE Full Ground Station Kit for VHF/UHF/S-band",
+      "url": "https://www.cubesatshop.com/product/full-ground-station-kit-vhfuhfs-band/",
+      "snippet": "The ground station can autonomously track selected satellites by using a steerable antenna system. This complete kit includes all hardware and software to get ...",
+      "position": 6,
+      "source": "https://www.cubesatshop.com › Ground stations"
+    },
+    {
+      "title": "Ground Station for LEO Satellite Communication",
+      "url": "https://www.satcatalog.com/component/ground-station-for-leo-satellite-communication/",
+      "snippet": "The implemented UHF radio provides redundant TT&C, while S-band is used for data downlink. Applications With SGRS-12P you can: Track and communicate with LEO ...",
+      "position": 7,
+      "source": "https://www.satcatalog.com › ... › Mechanical GSE"
+    },
+    {
+      "title": "Satellite Ground Station",
+      "url": "https://fossa.systems/ground-stations/",
+      "snippet": "The FOSSA Ground Station offers versatile support for multiple frequency bands (UHF, S-band, and other frecuency ranges), tailored to your mission requirements.",
+      "position": 8,
+      "source": "https://fossa.systems › ground-stations"
+    },
+    {
+      "title": "Ground Stations – HSFL",
+      "url": "https://www.hsfl.hawaii.edu/ground-stations/",
+      "snippet": "At Kauai Community College, HSFL operates and maintains a UHF, VHF, and L/S-Band VHF amateur ground station for satellite operations.",
+      "position": 9,
+      "source": "https://www.hsfl.hawaii.edu › ground-stations"
+    },
+    {
+      "title": "Satellite Ground Station Market Size & Share Report, 2035",
+      "url": "https://www.gminsights.com/industry-analysis/satellite-ground-station-sgs-market",
+      "snippet": "The satellite ground station market was valued at USD 58.7 billion in 2025. The market is expected to grow from USD 63.5 billion in 2026 to USD 95 billion ...",
+      "position": 10,
+      "source": "https://www.gminsights.com › ... › Aviation Technology"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T20:44:17.164897",
+  "cached_at": "2026-06-22T20:44:17.165157"
+}

@@ -1,0 +1,10 @@
+# Auto-generated requirements for this agent workspace
+
+anthropic
+google-search-results
+openai
+pdfplumber
+pymupdf
+pypdf
+python-dotenv
+requests

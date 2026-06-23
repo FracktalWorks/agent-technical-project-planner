@@ -1,0 +1,98 @@
+{
+  "query": "AI meeting bot transcription auto-join Google Meet Zoom Teams API 2025",
+  "mode": "search",
+  "total_results": 26900,
+  "results": [
+    {
+      "title": "How to Build a Google Meet Bot from Scratch",
+      "url": "https://www.recall.ai/blog/how-i-built-an-in-house-google-meet-bot",
+      "snippet": "Understand how to build a Playwright bot with live caption scraping, basic speaker attribution, buffered segments, and an OpenAI ...",
+      "position": 1,
+      "source": "https://www.recall.ai › blog › how-i-built-an-in-house-g..."
+    },
+    {
+      "title": "Best APIs for recording Zoom, Microsoft Teams, and ...",
+      "url": "https://www.nylas.com/blog/best-apis-for-recording-zoom-microsoft-teams-google-meet/",
+      "snippet": "Fireflies.ai API gives developers access to Fireflies' transcription engine and meeting intelligence tools. ... Auto-join support for Zoom, Teams, ...",
+      "position": 2,
+      "source": "https://www.nylas.com › Developer how-tos"
+    },
+    {
+      "title": "Scribbl: AI Note Taker for Google Meet, Zoom, and MS Teams",
+      "url": "https://chromewebstore.google.com/detail/scribbl-ai-note-taker-for/kmjmlilenakedodldceipdnmmnfkahni",
+      "snippet": "Scribbl automatically records, transcribes, and generates AI-powered summaries that appear instantly after every call. Stay fully engaged in the conversation ...",
+      "position": 3,
+      "source": "https://chromewebstore.google.com › detail › kmjmlile..."
+    },
+    {
+      "title": "Does MS have an Ai agent that can join 3rd party Meetings ...",
+      "url": "https://learn.microsoft.com/en-sg/answers/questions/2155458/does-ms-have-an-ai-agent-that-can-join-3rd-party-m",
+      "snippet": "As businesses increasingly rely on a mix of video conferencing platforms, Microsoft AI solutions should extend beyond the Microsoft ecosystem to ...",
+      "position": 4,
+      "source": "https://learn.microsoft.com › en-sg › answers › questions"
+    },
+    {
+      "title": "How can I create a bot that joins a Google Meet ...",
+      "url": "https://www.reddit.com/r/techsupport/comments/1j9hw3q/how_can_i_create_a_bot_that_joins_a_google_meet/",
+      "snippet": "I would like to build my own project that involves a bot joining a meeting, similar to Otter.ai or Fireflies.ai. However, after looking into it, I found ...",
+      "position": 5,
+      "source": "10+ comments · 1 year ago"
+    },
+    {
+      "title": "Otter Meeting Agent - AI Notetaker, Transcription, Insights",
+      "url": "https://otter.ai/",
+      "snippet": "Schedule your AI Meeting Agent to automatically join all your Zoom, Microsoft Teams, and Google Meet meetings. ... Sync transcriptions and meeting notes for easy ...",
+      "position": 6,
+      "source": "https://otter.ai"
+    },
+    {
+      "title": "How to Transcribe Google Meet: 7 Best Chrome ...",
+      "url": "https://www.morgen.so/blog-posts/how-to-transcribe-google-meet",
+      "snippet": "The honest Chrome-extension comparison for Google Meet transcription: bot or no-bot, on-device or cloud, pricing, and free tiers.",
+      "position": 7,
+      "source": "https://www.morgen.so › blog-posts › how-to-transcrib..."
+    },
+    {
+      "title": "Best Free Google Meet Note Takers: Top 10 AI Tools for 2025",
+      "url": "https://www.saleswingsapp.com/tool-reviews/free-ai-google-meet-note-takers/",
+      "snippet": "Auto-join, record, and transcribe Google Meet; AI summaries and highlight reels; Team dashboard to track meetings; Slack and task tool ...",
+      "position": 8,
+      "source": "https://www.saleswingsapp.com › tool-reviews › free-ai..."
+    },
+    {
+      "title": "Meeting Hub and AI Notetaker",
+      "url": "https://support.rev.com/hc/en-us/articles/29563392825741-Meeting-Hub-and-AI-Notetaker",
+      "snippet": "Rev Notetaker is an AI meeting assistant that automatically joins meetings to create a transcript of your meeting. You can connect your ...",
+      "position": 9,
+      "source": "https://support.rev.com › en-us › articles › 29563392825..."
+    },
+    {
+      "title": "screenappai/meeting-bot: Universal ...",
+      "url": "https://github.com/screenappai/meeting-bot",
+      "snippet": "An open-source automation bot for joining and recording video meetings across multiple platforms including Google Meet, Microsoft Teams, and Zoom.",
+      "position": 10,
+      "source": "https://github.com › screenappai › meeting-bot"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Does Google Meet offer AI transcription?",
+      "snippet": "New. To use AI to take your meeting notes simply enable Gemini. From this screen here there are a few options like who the notes get shared with."
+    },
+    {
+      "question": "Does Google Meet automatically transcribe meetings?",
+      "snippet": "This feature is on by default, but it's not automatic for each meeting. Someone in the meeting has to start transcription. Transcripts save to the meeting organizer's Drive after the meeting and take up less Drive space than meeting recordings."
+    },
+    {
+      "question": "Is Google Meet API free?",
+      "snippet": "All standard use of the Google Meet API is available at no additional cost. Exceeding the quota request limits is planned to incur charges to your Google Cloud billing account later in 2026. For more information, see Google Workspace standardized model for agent tools and APIs."
+    },
+    {
+      "question": "Can AI transcribe a Teams meeting?",
+      "snippet": "Microsoft Teams AI transcription automatically converts spoken words into text during meetings to create a detailed and searchable record of conversations. This feature helps teams stay engaged without worrying about manual note-taking and ensures key discussions are always accessible."
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:57:51.743304",
+  "cached_at": "2026-05-25T14:57:51.743685"
+}

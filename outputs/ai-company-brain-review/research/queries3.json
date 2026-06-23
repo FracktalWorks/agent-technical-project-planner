@@ -1,0 +1,10 @@
+[
+  {"query":"Anthropic Claude Agent Skills SKILL.md format anthropics/skills GitHub 2026","mode":"search","output":".tmp/ai-company-brain-review/anthropic_skills.json","num_results":10},
+  {"query":"OpenHands sandbox agent skill development workbench 2026 web UI","mode":"search","output":".tmp/ai-company-brain-review/openhands_2026.json","num_results":10},
+  {"query":"agent UI chat interface 2026 open source CopilotKit AssistantUI OpenWebUI","mode":"search","output":".tmp/ai-company-brain-review/agent_ui.json","num_results":10},
+  {"query":"LangGraph Studio Agent Inbox skill management 2026","mode":"search","output":".tmp/ai-company-brain-review/langgraph_studio.json","num_results":10},
+  {"query":"git-backed prompt skill registry version control agent 2026 PromptLayer Helicone","mode":"search","output":".tmp/ai-company-brain-review/skill_registry.json","num_results":10},
+  {"query":"E2B Daytona Modal sandbox code execution agent 2026 self-hosted","mode":"search","output":".tmp/ai-company-brain-review/sandbox.json","num_results":10},
+  {"query":"Deep Agents skills directory format example github langchain-ai","mode":"search","output":".tmp/ai-company-brain-review/deepagents_skills.json","num_results":10},
+  {"query":"Promptfoo Inspect AI agent eval suite 2026 golden cases regression","mode":"search","output":".tmp/ai-company-brain-review/evals.json","num_results":10}
+]

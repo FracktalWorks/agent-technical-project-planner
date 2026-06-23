@@ -1,0 +1,112 @@
+{
+  "query": "AI workflow automation platform multi-tenant agent orchestration",
+  "mode": "prior-art",
+  "results": [
+    {
+      "title": "Architectural Approaches for AI and Machine Learning in ...",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/ai-machine-learning",
+      "snippet": "Learn approaches for AI and machine learning multitenancy, including tenant isolation, model training, inference, and how to use Foundry ...",
+      "source": "https://learn.microsoft.com › ... › Architecture Center",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "AI Agent Orchestration: An Innovator's Guide to Claude ...",
+      "url": "https://www.linkedin.com/pulse/ai-agent-orchestration-innovators-guide-claude-multi-agent-yang-kihsc",
+      "snippet": "Architecture Principle #2: Context Isolation by Design. The Anti-Pattern: Agent A processes 50,000 tokens and passes all of it to Agent B.",
+      "source": "10+ reactions · 9 months ago",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "Hierarchical Multi-Agent Systems: Concepts and Operational ...",
+      "url": "https://overcoffee.medium.com/hierarchical-multi-agent-systems-concepts-and-operational-considerations-e06fff0bea8c",
+      "snippet": "Furthermore, this will provide a reference architecture for organizations looking to implement AI-assisted development workflows within their ...",
+      "source": "20+ likes · 11 months ago",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "Building multi-tenant architectures for agentic AI on AWS",
+      "url": "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/agentic-ai-multitenant/agentic-ai-multitenant.pdf",
+      "snippet": "Your agent's design and architecture must address these foundational multi- tenant concepts, which we'll explore in the next section.",
+      "source": "https://docs.aws.amazon.com › pdfs › latest › agen...",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "10 Best Multi-Agent AI Frameworks & Orchestration Platforms",
+      "url": "https://redwerk.com/blog/best-multi-agent-ai-frameworks/",
+      "snippet": "Redwerk experts selected the top multi-agent AI frameworks for developers who want code-level control, and AI agent orchestration platforms ...",
+      "source": "https://redwerk.com › Blog",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "Agent Orchestration patterns Explained : r/generativeAI",
+      "url": "https://www.reddit.com/r/generativeAI/comments/1nvdfeo/multiagent_architecture_deep_dive_agent/",
+      "snippet": "Multi-Agent Architecture deep dive - Agent Orchestration patterns Explained ; Centralized structure setups are easier to manage but can become ...",
+      "source": "2 comments · 7 months ago",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "AI Agent Architecture: Security & Orchestration",
+      "url": "https://codewheel.ai/blog/ai-agent-architecture/",
+      "snippet": "How to design safe, reliable AI agents in production-tool calling, guardrails, orchestration, and architecture patterns for real-world AI ...",
+      "source": "https://codewheel.ai › Blog › Ai Agent Architecture",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "Multi-Agent AI Systems: Orchestrating AI Workflows",
+      "url": "https://www.v7labs.com/blog/multi-agent-ai",
+      "snippet": "A multi-agent system consists of multiple AI agents designed to interact within a shared environment to achieve specified goals. Unlike a ...",
+      "source": "https://www.v7labs.com › Blog",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "Unified Multi-Channel AI Orchestration Platform Architecture",
+      "url": "https://www.researchgate.net/publication/396816633_Unified_Multi-Channel_AI_Orchestration_Platform_Architecture",
+      "snippet": "This architecture provides consistent security through authentication, authorization, and audit logging, while enabling governance workflows for ...",
+      "source": "https://www.researchgate.net › publication › 39681663...",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration reference architecture design"
+    },
+    {
+      "title": "Design a Real-Time AI Agent Orchestration Platform",
+      "url": "https://medium.com/system-design-mastery-series/design-a-real-time-ai-agent-orchestration-platform-ee211ca510f0",
+      "snippet": "A deep-dive into the architecture, patterns, and engineering decisions behind multi-agent systems that actually work in production ...",
+      "source": "1 month ago",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration system implementation case study"
+    },
+    {
+      "title": "Multi-agent Enterprise Workflows Case Study",
+      "url": "https://www.griddynamics.com/blog/multi-agent-enterprise-workflows-case-study",
+      "snippet": "The organization partnered with Grid Dynamics to implement a production-safe agentic AI platform that standardizes how agents are built, orchestrated, and ...",
+      "source": "https://www.griddynamics.com › Insights › Case Studies",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration system implementation case study"
+    },
+    {
+      "title": "Case Study: Production Multi-Agent AI Platform | SoAZCloud",
+      "url": "https://soazcloud.com/case-study.html",
+      "snippet": "How SoAZCloud designed and built a fleet of autonomous AI agents projected to save $400K+ annually in headcount — with 89% LLM cost reduction, ...",
+      "source": "https://soazcloud.com › case-study",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration system implementation case study"
+    },
+    {
+      "title": "Stage5 Redefines Business Automation with a ...",
+      "url": "https://www.profisea.com/case-studies/stage5-redefines-business-automation-with-a-conversational-ai-platform-built-on-amazon-bedrock/",
+      "snippet": "Stage5's mission is to move routine and complex operational work out of inboxes and ad-hoc processes and into autonomous AI agents. The platform enables ...",
+      "source": "https://www.profisea.com › Case Studies",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration system implementation case study"
+    },
+    {
+      "title": "AI powered automation & multi-agent orchestration in ...",
+      "url": "https://www.youtube.com/watch?v=U20tVialbao",
+      "snippet": "Build multi?agent systems the right way with Microsoft Foundry. Go from single?agent prototypes to fleet?level orchestration using the ...",
+      "source": "3K+ views · 5 months ago",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration system implementation case study"
+    },
+    {
+      "title": "Multi-Agent-Custom-Automation-Engine-Solution-Accelerator",
+      "url": "https://github.com/microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator",
+      "snippet": "The Multi-Agent Custom Automation Engine Solution Accelerator is an AI-driven system that manages a group of AI agents to accomplish tasks based on user input.",
+      "source": "https://github.com › microsoft › Multi-Agent-Custom-Au...",
+      "search_query": "AI workflow automation platform multi-tenant agent orchestration system implementation case study"
+    }
+  ],
+  "timestamp": "2026-05-16T14:45:07.479563"
+}

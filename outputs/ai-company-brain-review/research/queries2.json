@@ -1,0 +1,10 @@
+[
+  {"query":"Mem0 Letta Zep Graphiti agent memory framework 2026 comparison","mode":"search","output":".tmp/ai-company-brain-review/agent_memory.json","num_results":10},
+  {"query":"Pydantic AI Mastra AutoGen v0.4 agent framework vs LangGraph 2026","mode":"search","output":".tmp/ai-company-brain-review/framework_alts.json","num_results":10},
+  {"query":"LiteLLM gateway vs OpenRouter Portkey 2026 self-hosted","mode":"search","output":".tmp/ai-company-brain-review/gateway_alts.json","num_results":10},
+  {"query":"n8n Activepieces Windmill Trigger.dev 2026 workflow automation self-hosted","mode":"search","output":".tmp/ai-company-brain-review/automation_alts.json","num_results":10},
+  {"query":"Vexa meeting bot alternatives 2026 self-hosted whisper transcription diarization","mode":"search","output":".tmp/ai-company-brain-review/meeting_alts.json","num_results":10},
+  {"query":"Apache AGE pgvector vs Neo4j Memgraph 2026 hybrid graph vector","mode":"search","output":".tmp/ai-company-brain-review/graph_db.json","num_results":10},
+  {"query":"KV cache reuse vLLM prefix caching agent multi-turn 2026","mode":"search","output":".tmp/ai-company-brain-review/kv_cache.json","num_results":10},
+  {"query":"Qwen3 Llama 3.3 8B function calling benchmark BFCL 2026","mode":"search","output":".tmp/ai-company-brain-review/qwen_llama.json","num_results":10}
+]

@@ -1,0 +1,81 @@
+{
+  "query": "high altitude balloon IoT relay communication payload LoRa backhaul gateway",
+  "mode": "search",
+  "total_results": 1210,
+  "results": [
+    {
+      "title": "Satellite IoT Communications for High-Altitude Balloon ...",
+      "url": "https://echostarmobile.com/blog/benchmarking-satellite-iot-communications-for-high-altitude-balloon-tracking-part-1/",
+      "snippet": "This article focuses on the specific objective of benchmarking satellite IoT communications for high-altitude balloon tracking, using Echostar Mobile's LoRa®- ...",
+      "position": 1,
+      "source": "https://echostarmobile.com › blog › benchmarking-satel..."
+    },
+    {
+      "title": "LoRa LoRa Packets",
+      "url": "http://www.daveakerman.com/?p=1850",
+      "snippet": "The payload was exactly where the GPS reported (see satellite image above), with the line/chute/balloon dangling down to about head height.",
+      "position": 2,
+      "source": "http://www.daveakerman.com › ..."
+    },
+    {
+      "title": "LoRa serial data transmission for weather balloon",
+      "url": "https://forum.arduino.cc/t/lora-serial-data-transmission-for-weather-balloon/1239330",
+      "snippet": "Be aware that LoRaWAN\\TTN transmissions from high altitude balloons can create a significant amount of traffic in the back end systems. At high ...",
+      "position": 3,
+      "source": "https://forum.arduino.cc › Projects › General Guidance"
+    },
+    {
+      "title": "Tracking high altitude balloons with LoRa using Raspberry Pi ...",
+      "url": "https://jaygould.co.uk/2023-05-20-hab-lora-balloon-tracking-sondehub/",
+      "snippet": "This post will document a solution for creating a balloon tracking gateway, including seeing live results on a public map dedicated to HAB activity around the ...",
+      "position": 4,
+      "source": "https://jaygould.co.uk › 2023-05-20-hab-lora-balloon-t..."
+    },
+    {
+      "title": "(PDF) Testing Next-Generation Telemetry Using LoRaWAN ...",
+      "url": "https://www.researchgate.net/publication/388349198_Testing_Next-Generation_Telemetry_Using_LoRaWAN_On_High-Altitude_Balloons",
+      "snippet": "Testing Next-Generation Telemetry Using LoRaWAN On High-Altitude Balloons. June 2024. DOI:10.31274/ahac.18022. License; CC BY 4.0.",
+      "position": 5,
+      "source": "https://www.researchgate.net › ... › Telemetry"
+    },
+    {
+      "title": "Stratospheric Ballooning Association Low-Cost Software ...",
+      "url": "https://www.iastatedigitalpress.com/ahac/article/20210/galley/17895/view/",
+      "snippet": "LoRaWAN operates at the MAC (Media Access Control) and network layers, providing standardized communication protocols and secure data exchange.",
+      "position": 6,
+      "source": "https://www.iastatedigitalpress.com › galley › view"
+    },
+    {
+      "title": "High-Altitude Ballon needs a long range lora antenna",
+      "url": "https://www.reddit.com/r/Lora/comments/1iplrbk/highaltitude_ballon_needs_a_long_range_lora/",
+      "snippet": "The LoRa comms to a high altitude baloon implies good line of sight, in which case a standard omnis directional antenna will will be good for several hundread ...",
+      "position": 7,
+      "source": "8 comments · 1 year ago"
+    },
+    {
+      "title": "004 Tracking and Chasing Weather Balloons with TTGO ...",
+      "url": "https://www.youtube.com/watch?v=FBcVwnaXqmk",
+      "snippet": "I will show you how to build a simple tracker to search for them and a surveillance station for long time monitoring.",
+      "position": 8,
+      "source": "6.7K+ views · 4 years ago"
+    },
+    {
+      "title": "Building Raspberry Pi HAB radio tracker software (part 1)",
+      "url": "https://0xfeed.tech/2017/01/building-raspberry-pi-hab-radio-tracker-software-part-1-introduction/",
+      "snippet": "The posts are focused on developing Linux-based software on Raspberry Pi for tracking high-altitude balloons.",
+      "position": 9,
+      "source": "https://0xfeed.tech › 2017/01 › building-raspberry-pi-ha..."
+    },
+    {
+      "title": "835km with LoRa ? How to find the owner of a TTN ...",
+      "url": "https://www.thethingsnetwork.org/forum/t/835km-with-lora-how-to-find-the-owner-of-a-ttn-gateway-from-eui/27092",
+      "snippet": "The balloon has reached a 31km altitude and a simple lorawan node with SF12 was transmitting packets. The longest gateway detected was in Weiz ...",
+      "position": 10,
+      "source": "https://www.thethingsnetwork.org › forum › 835km-wi..."
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T20:41:54.872406",
+  "cached_at": "2026-06-22T20:41:54.872890"
+}

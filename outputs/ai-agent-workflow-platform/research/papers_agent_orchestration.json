@@ -1,0 +1,367 @@
+{
+  "topic": "AI agent workflow orchestration multi-agent systems",
+  "searched_at": "2026-05-16T14:46:00.261961",
+  "year_range": null,
+  "sources": "all",
+  "total_found": 60,
+  "unique_papers": 52,
+  "papers": [
+    {
+      "source": "google_scholar",
+      "id": "gtuep3P4hNwJ",
+      "title": "Multi-agent collaboration via evolving orchestration",
+      "authors": [
+        "Y Dang",
+        "C Qian",
+        "X Luo",
+        "J Fan",
+        "Z Xie"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 intermediate context from agent ai to agent aj. Typically, this \u2026 agent interaction topologies throughout the learning process. \u2026 In a multi-agent system, to motivate each agent to act in the \u2026",
+      "citation_count": 66,
+      "venue": "Y Dang, C Qian, X Luo, J Fan, Z Xie\u2026 - \u2026 systems, 2026 - proceedings.neurips.cc",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f1320d2e2842169c6fc89dcbd80e94d0-Abstract-Conference.html",
+      "publication_date": null,
+      "relevance_score": 28.260748027008265
+    },
+    {
+      "source": "google_scholar",
+      "id": "WNo6aloUO9gJ",
+      "title": "The Orchestration of Multi-Agent Systems: Architectures, Protocols, and Enterprise Adoption",
+      "authors": [
+        "A Adimulam",
+        "R Gupta",
+        "S Kumar"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 of orchestrated multi-agent systems\u2014bridging conceptual architectures with implementation-ready design principles for enterprise-scale AI \u2026 that other agents depend on during \u2026",
+      "citation_count": 14,
+      "venue": "A Adimulam, R Gupta, S Kumar - arXiv preprint arXiv:2601.13671, 2026 - arxiv.org",
+      "url": "https://arxiv.org/abs/2601.13671",
+      "publication_date": null,
+      "relevance_score": 21.760912590556813
+    },
+    {
+      "source": "google_scholar",
+      "id": "3TuvFkEKhTcJ",
+      "title": "Review of autonomous and collaborative agentic AI and multi-agent systems for enterprise applications",
+      "authors": [
+        "S Joshi"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 fast embracing AI agents as a way of automating the workflow, \u2026 real-world agentic AI and multiagent system applications. For \u2026 in the orchestration of enterprise AI agents as described in \u2026",
+      "citation_count": 16,
+      "venue": "S Joshi - 2025 - philarchive.org",
+      "url": "https://philarchive.org/rec/JOSROA-3",
+      "publication_date": null,
+      "relevance_score": 21.304489213782738
+    },
+    {
+      "source": "google_scholar",
+      "id": "RShYgUNbsT8J",
+      "title": "Multi-agent AI",
+      "authors": [
+        "S Allmendinger",
+        "L Bonenberger",
+        "K Endres",
+        "D Fetzer"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 of process automation, agentic information systems, and AI, this \u2026 between single- and multi-agent systems. Franklin and \u2026 to the orchestration of multiple AI-based agents, moving beyond \u2026",
+      "citation_count": 8,
+      "venue": "S Allmendinger, L Bonenberger, K Endres, D Fetzer\u2026 - Electronic Markets, 2026 - Springer",
+      "url": "https://link.springer.com/article/10.1007/s12525-025-00862-z",
+      "publication_date": null,
+      "relevance_score": 19.54242509439325
+    },
+    {
+      "source": "crossref",
+      "id": "10.1109/kimas.2005.1427051",
+      "title": "AI planning in portal-based workflow management systems",
+      "authors": [
+        "M. Cheatham",
+        "M.T. Cox"
+      ],
+      "year": null,
+      "doi": "10.1109/kimas.2005.1427051",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 3,
+      "venue": "International Conference on Integration of Knowledge Intensive Multi-Agent Systems, 2005.",
+      "url": "https://doi.org/10.1109/kimas.2005.1427051",
+      "publication_date": null,
+      "relevance_score": 16.020599913279625
+    },
+    {
+      "source": "google_scholar",
+      "id": "oQWY7VTSkQAJ",
+      "title": "Orchestral AI: A Framework for Agent Orchestration",
+      "authors": [
+        "A Roman",
+        "J Roman"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 AI agents through visual workflow building, targeting business process automation rather than programmatic agent \u2026 Specialization via Tools: Multi-agent systems arise from agents with \u2026",
+      "citation_count": 3,
+      "venue": "A Roman, J Roman - arXiv preprint arXiv:2601.02577, 2026 - arxiv.org",
+      "url": "https://arxiv.org/abs/2601.02577",
+      "publication_date": null,
+      "relevance_score": 16.020599913279625
+    },
+    {
+      "source": "google_scholar",
+      "id": "dFiMLU37rYYJ",
+      "title": "Multi-Agent AI Orchestration Using MCP and Semantic Kernel for Autonomous Enterprise Systems",
+      "authors": [
+        "A Rao"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 The first was the Multi-Agent Layer, which deployed AI agents with domain-specific \u2026 to baseline systems like conventional rule-driven multi-agent systems and workflow-based \u2026",
+      "citation_count": 3,
+      "venue": "A Rao - Journal of Information Systems Engineering and \u2026, 2025 - researchgate.net",
+      "url": "https://www.researchgate.net/profile/Anup-Rao-4/publication/395938318_Multi-Agent_AI_Orchestration_Using_MCP_and_Semantic_Kernel_for_Autonomous_Enterprise_Systems/links/68d9524af3032e2b4be400f1/Multi-Agent-AI-Orchestration-Using-MCP-and-Semantic-Kernel-for-Autonomous-Enterprise-Systems.pdf",
+      "publication_date": null,
+      "relevance_score": 15.020599913279625
+    },
+    {
+      "source": "google_scholar",
+      "id": "KZ3pmqcF6UoJ",
+      "title": "Multi-Agent LLMs for Autonomous Workflow Orchestration",
+      "authors": [
+        "MK Patel"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 Models (LLMs) and multi-agent systems, there emerges an \u2026 demand for intelligent workflow orchestration systems. Traditional \u2026 Each agent is assigned a specific role\u2014such as planning, \u2026",
+      "citation_count": 2,
+      "venue": "MK Patel - International Journal of Research and Applied \u2026, 2025 - ijrai.org",
+      "url": "https://www.ijrai.org/index.php/ijrai/article/view/94",
+      "publication_date": null,
+      "relevance_score": 13.771212547196624
+    },
+    {
+      "source": "google_scholar",
+      "id": "jGamGco04MEJ",
+      "title": "Designing Multi-Agent Systems: Principles, Patterns and Implementation for AI Agents.",
+      "authors": [
+        "V Dibia"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 This chapter provides a taxonomy of multi-agent orchestration patterns, organizing ap\u2026 This analysis itself exemplifies the multi-agent workflow patterns we'll explore in ?@sec-multiagent-\u2026",
+      "citation_count": 2,
+      "venue": "V Dibia - 2025 - books.google.com",
+      "url": "https://books.google.com/books?hl=en&lr=&id=KmyXEQAAQBAJ&oi=fnd&pg=PP3&dq=AI+agent+workflow+orchestration+multi-agent+systems&ots=gP3PTy3_RK&sig=RcBKcKNWBs17ztQE08zuuH6ljpI",
+      "publication_date": null,
+      "relevance_score": 13.771212547196624
+    },
+    {
+      "source": "google_scholar",
+      "id": "oMbj9CIOqF8J",
+      "title": "Agents and Workflows",
+      "authors": [
+        "JS Yu",
+        "Y Yao"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 This chapter maps the transition from ad-hoc prompt interaction to agentic, workflow-orchestrated \u2026 client, and Google Vertex AI report compatibility. Multi-agent systems are using MCP to \u2026",
+      "citation_count": 1,
+      "venue": "JS Yu, Y Yao - Intelligent Language Services: Theory and Practice \u2026, 2026 - Springer",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-95-4632-9_5",
+      "publication_date": null,
+      "relevance_score": 13.010299956639813
+    },
+    {
+      "source": "google_scholar",
+      "id": "itCZTxyAjj0J",
+      "title": "Multi-Agent Reinforcement Learning for Distributed Workflow Orchestration at the Tactical Edge",
+      "authors": [
+        "A Amato",
+        "A Morelli",
+        "M Fogli"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": null,
+      "abstract": "\u2026 multi-agent reinforcement learning (MARL) to solve the distributed workflow orchestration \u2026 where I defines the set of agents, S is the global state of the environment, Ai i\u2208I represents \u2026",
+      "citation_count": 1,
+      "venue": "A Amato, A Morelli, M Fogli\u2026 - MILCOM 2024-2024 \u2026, 2024 - ieeexplore.ieee.org",
+      "url": "https://ieeexplore.ieee.org/abstract/document/10773787/",
+      "publication_date": null,
+      "relevance_score": 11.010299956639813
+    },
+    {
+      "source": "crossref",
+      "id": "10.2139/ssrn.5393186",
+      "title": "Dual-Mode AI Orchestration: Intelligent Coordination Mode Selection for Multi-Agent Systems",
+      "authors": [
+        "Erik Bernath"
+      ],
+      "year": null,
+      "doi": "10.2139/ssrn.5393186",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.2139/ssrn.5393186",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.2139/ssrn.6447261",
+      "title": "Agentic AI Orchestration: An Organizational Design Framework A Practitioner Framework for Reliable Multi-Agent Systems",
+      "authors": [
+        "Michael Reilly"
+      ],
+      "year": null,
+      "doi": "10.2139/ssrn.6447261",
+      "arxiv_id": null,
+      "abstract": "Agentic AI is moving fast. Organizations are rushing to adopt autonomous workflows before they have a coherent model for how those workflows should actually be governed. The result is a pattern playing out in real time. Agents given broad access and no accountability structure fail in ways that are visible, embarrassing, and sometimes costly. This paper argues the root cause is not a capability problem. It is an organizational design problem. Drawing on practical experience designing and deploying multi-agent engineering systems, and supported by current research in agentic AI safety, human-in-the-loop design, and security, this paper proposes a framework for treating AI agents the way effective organizations treat people. Defined roles, bounded authority, structured escalation paths, and explicit accountability. The organizations that get this right will compound their productivity gains over time. The ones that skip the design work will spend that time cleaning up failures.",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.2139/ssrn.6447261",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.20517/aiagent.2026.04",
+      "title": "DIVE-to-design: how a multi-agent workflow converts figure-centric literature into an ai-native hydrogen storage discovery engine",
+      "authors": [
+        "Yuyang Hong",
+        "Xin Mao"
+      ],
+      "year": 2026,
+      "doi": "10.20517/aiagent.2026.04",
+      "arxiv_id": null,
+      "abstract": "A major bottleneck in artificial intelligence (AI)-driven materials discovery is not model architecture, but limited data accessibility: critical experimental knowledge remains locked in figures, heterogeneous reporting formats, and unstructured PDFs. A recent study by Li et al. addresses this challenge by introducing DIVE (Descriptive Interpretation of Visual Expression), a multi-agent extraction framework that transforms figure-centric scientific content into structured, machine-actionable data. Applied to solid-state hydrogen storage materials, DIVE demonstrates substantial extraction gains over conventional direct large language model (LLM) parsing, then scales to mine 4,053 publications (1972-2025) and build a &gt; 30,000-entry database that powers a downstream inverse-design agent, DigHyd. This work offers a practical blueprint for moving from \u201cLLM-assisted reading\u201d to \u201cAI-enabled discovery infrastructure\u201d, linking literature mining, quality scoring, database construction, and target-driven candidate generation in a single workflow.",
+      "citation_count": 0,
+      "venue": "AI Agent",
+      "url": "https://doi.org/10.20517/aiagent.2026.04",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.2139/ssrn.5928934",
+      "title": "CodeAir: A Multi-Agent Orchestration Framework for AI-Assisted Software Development",
+      "authors": [
+        "Gabriel Avila Rangel"
+      ],
+      "year": null,
+      "doi": "10.2139/ssrn.5928934",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.2139/ssrn.5928934",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.36227/techrxiv.175693284.49252769/v1",
+      "title": "Adaptive Multi-Agent Role Reassignment over Model Context Protocol for Resilient AI Orchestration",
+      "authors": [
+        "Manish A Shukla"
+      ],
+      "year": null,
+      "doi": "10.36227/techrxiv.175693284.49252769/v1",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.36227/techrxiv.175693284.49252769/v1",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.36227/techrxiv.175099921.10546764/v1",
+      "title": "FATA: A Framework-Agnostic, Task-Agnostic Agentic AI Platform for Serverless Multi-Agent Orchestration",
+      "authors": [
+        "AKRAM SHERIFF"
+      ],
+      "year": null,
+      "doi": "10.36227/techrxiv.175099921.10546764/v1",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.36227/techrxiv.175099921.10546764/v1",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.1109/southeastcon63549.2026.11476299",
+      "title": "Agentic Data Pipeline Orchestration with Multi-Agent AI",
+      "authors": [
+        "Dharanidhar Vuppu",
+        "Mounica Achanta"
+      ],
+      "year": 2026,
+      "doi": "10.1109/southeastcon63549.2026.11476299",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "SoutheastCon 2026",
+      "url": "https://doi.org/10.1109/southeastcon63549.2026.11476299",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.2139/ssrn.6501601",
+      "title": "Agentic AI in Private Equity: Multi-Agent Orchestration for End-to-End Deal Workflows",
+      "authors": [
+        "Leigh Coney"
+      ],
+      "year": null,
+      "doi": "10.2139/ssrn.6501601",
+      "arxiv_id": null,
+      "abstract": "The term \"agentic AI\" has become the most overused phrase in enterprise software marketing. Every vendor now claims autonomous agents, yet most offerings amount to linear prompt chains wrapped in a loop. This paper separates the engineering reality from the vendor hype, presenting an architectural framework for deploying multi-agent systems across private equity deal workflows-from sourcing through investment committee preparation-with the verification patterns, failure modes, and human escalation protocols that production deployment actually requires. Drawing on Anthropic's published research demonstrating 90.2% outperformance of multi-agent versus single-model approaches, the NoLiMa benchmark findings on context window degradation, and established principles from distributed systems engineering, this paper introduces the Multi-Agent Orchestration Framework (MAOF). The MAOF provides PE firms with a practical architectural pattern for decomposing deal workflows into specialized agent roles with defined handoff protocols, confidence-based human escalation, and immutable audit trails. The framework addresses the specific challenges of PE environments: heterogeneous data formats, fiduciary accountability requirements, deal confidentiality constraints, and fixed investment committee deadlines. This paper is intended for general partners, chief technology officers, operating partners, and technology advisors responsible for evaluating and deploying AI systems in investment workflows. It assumes familiarity with PE deal processes but not with AI systems architecture.",
+      "citation_count": 0,
+      "venue": "",
+      "url": "https://doi.org/10.2139/ssrn.6501601",
+      "publication_date": null,
+      "relevance_score": 10.0
+    },
+    {
+      "source": "crossref",
+      "id": "10.1109/smartindustrycon68821.2026.11492954",
+      "title": "Centralized Agent Orchestration in Multi-Agent Systems",
+      "authors": [
+        "Oleg Yu. Maryasin",
+        "Andrey Ripnyagov"
+      ],
+      "year": 2026,
+      "doi": "10.1109/smartindustrycon68821.2026.11492954",
+      "arxiv_id": null,
+      "abstract": "",
+      "citation_count": 0,
+      "venue": "2026 International Russian Smart Industry Conference (SmartIndustryCon)",
+      "url": "https://doi.org/10.1109/smartindustrycon68821.2026.11492954",
+      "publication_date": null,
+      "relevance_score": 10.0
+    }
+  ]
+}

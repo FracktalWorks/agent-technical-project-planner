@@ -1,0 +1,81 @@
+{
+  "query": "knowledge graph entity resolution company CRM RAG agent memory",
+  "mode": "search",
+  "total_results": 13900,
+  "results": [
+    {
+      "title": "Entity Resolution at Scale: Deduplication Strategies for ...",
+      "url": "https://medium.com/graph-praxis/entity-resolution-at-scale-deduplication-strategies-for-knowledge-graph-construction-7499a60a97c3",
+      "snippet": "For knowledge graphs powering AI agents, the stakes are even higher. When your graph contains six nodes for what should be one customer, your ...",
+      "position": 1,
+      "source": "50+ likes · 4 months ago"
+    },
+    {
+      "title": "Stop Using RAG for Agent Memory - Zep",
+      "url": "https://blog.getzep.com/stop-using-rag-for-agent-memory/",
+      "snippet": "Based on my recent talk at the AI Engineer World's Faire, here's why you shouldn't be using RAG for memory—and what to do instead ...",
+      "position": 2,
+      "source": "https://blog.getzep.com › stop-using-rag-for-agent-mem..."
+    },
+    {
+      "title": "Hands-on AI workshop: Graph RAG, Memory & Multimodal ...",
+      "url": "https://www.youtube.com/watch?v=FzvIuoIJCcU",
+      "snippet": "Cloud Spanner Graph: To map complex relationships between survivors and resources, · Graph RAG: To perform hybrid searches that are more accurate ...",
+      "position": 3,
+      "source": "15.7K+ views · 1 month ago"
+    },
+    {
+      "title": "Agent Memory (my take) : r/Rag",
+      "url": "https://www.reddit.com/r/Rag/comments/1se2t91/agent_memory_my_take/",
+      "snippet": "In the case of knowledge graphs, ontology management is already hard at scale. If you depend on non-deterministic destructive writes from an LLM ...",
+      "position": 4,
+      "source": "20+ comments · 1 month ago"
+    },
+    {
+      "title": "Beyond Recall: Building Persistent Memory in AI Agents ...",
+      "url": "https://www.cognee.ai/blog/tutorials/beyond-recall-building-persistent-memory-in-ai-agents-with-cognee",
+      "snippet": "Learn how Cognee enables long-term memory in AI agents using knowledge graphs, vector search, and feedback-driven optimization compared to ...",
+      "position": 5,
+      "source": "https://www.cognee.ai › Blog › Tutorials"
+    },
+    {
+      "title": "AI Memory vs RAG vs Knowledge Graph: Enterprise Guide ...",
+      "url": "https://atlan.com/know/ai-memory-vs-rag-vs-knowledge-graph/",
+      "snippet": "RAG retrieves documents at query time; memory persists context across sessions; knowledge graphs store entities and explicit relationships for ...",
+      "position": 6,
+      "source": "https://atlan.com › Learn with Atlan"
+    },
+    {
+      "title": "Building GraphRAG for AI Agent Memory",
+      "url": "https://fast.io/resources/graphrag-agent-memory/",
+      "snippet": "GraphRAG is a way to help AI agents remember information using knowledge graphs instead of just searching through text snippets. This lets an agent recall how ...",
+      "position": 7,
+      "source": "https://fast.io › Resources"
+    },
+    {
+      "title": "Building Agentic GraphRAG Systems",
+      "url": "https://www.decodingai.com/p/agentic-graphrag",
+      "snippet": "Building Agentic GraphRAG Systems. From knowledge graphs and ontologies to a unified memory as an MCP server for your AI agent.",
+      "position": 8,
+      "source": "https://www.decodingai.com › agentic-graphrag"
+    },
+    {
+      "title": "Best AI Agent Memory Systems in 2026: 8 Frameworks ...",
+      "url": "https://vectorize.io/articles/best-ai-agent-memory-systems",
+      "snippet": "A knowledge graph that tracks entities and relationships over time; A full extraction engine that identifies facts, resolves entities, and ...",
+      "position": 9,
+      "source": "https://vectorize.io › articles › best-ai-agent-memory-sy..."
+    },
+    {
+      "title": "Anthony Alcaraz's Post",
+      "url": "https://www.linkedin.com/posts/anthony-alcaraz-b80763155_the-agent-that-only-reads-its-knowledge-graph-activity-7446842722201542656-IErt",
+      "snippet": "The agent that only reads its knowledge graph random-walks through stale context. The agent that writes back compounds.",
+      "position": 10,
+      "source": "30+ reactions · 1 month ago"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:58:12.242868",
+  "cached_at": "2026-05-25T14:58:12.243163"
+}

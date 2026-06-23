@@ -1,0 +1,81 @@
+{
+  "query": "context compression LLMLingua agent token reduction 2026",
+  "mode": "search",
+  "total_results": 2600,
+  "results": [
+    {
+      "title": "Tool output compression for agents - 60-70% token ...",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1qbei13/tool_output_compression_for_agents_6070_token/",
+      "snippet": "Google's TurboQuant AI-compression algorithm can reduce LLM memory usage by 6x. 244. 57. Google Research: Challenges and Research Directions ...",
+      "position": 1,
+      "source": "10+ comments · 4 months ago"
+    },
+    {
+      "title": "How to Compress Your Prompts and Reduce LLM Costs",
+      "url": "https://medium.com/data-science-collective/how-to-compress-your-prompts-and-reduce-llm-costs-a8216346d056",
+      "snippet": "By combining retrieval with compression, you can fit more context into your LLM without hitting token limits. LLMLingua-2: Faster and Smarter.",
+      "position": 2,
+      "source": "50+ likes · 6 months ago"
+    },
+    {
+      "title": "Semantic Prompt Compression via Structured Symbolic ...",
+      "url": "https://arxiv.org/html/2605.04426v1",
+      "snippet": "At roughly 50% token reduction, TE preserves 99.1% accuracy on key facts with GPT-4.1 and outperforms LLMLingua-2 at matched compression ratios ...",
+      "position": 3,
+      "source": "https://arxiv.org › html"
+    },
+    {
+      "title": "Prompt Compression: Past, Present & Profit",
+      "url": "https://www.linkedin.com/pulse/prompt-compression-past-present-profit-kanis-patel-umlzc",
+      "snippet": "That's where prompt compression comes in: a practical technique to shrink inputs before sending them to an LLM — preserving meaning but reducing ...",
+      "position": 4,
+      "source": "20+ reactions · 5 months ago"
+    },
+    {
+      "title": "LLM Token Optimization: Cut Costs & Latency in 2026",
+      "url": "https://redis.io/blog/llm-token-optimization-speed-up-apps/",
+      "snippet": "LLM token optimization minimizes token consumption in AI apps to reduce API costs and improve inference latency. LLMs process tokens, which are ...",
+      "position": 5,
+      "source": "https://redis.io › llm-token-optimization-speed-up-apps"
+    },
+    {
+      "title": "Implementing Prompt Compression to Reduce Agentic ...",
+      "url": "https://machinelearningmastery.com/implementing-prompt-compression-to-reduce-agentic-loop-costs/",
+      "snippet": "In this article, you will learn what prompt compression is, why it matters for agentic AI loops, and how to implement it practically using ...",
+      "position": 6,
+      "source": "https://machinelearningmastery.com › Blog"
+    },
+    {
+      "title": "Top techniques to Manage Context Lengths in LLMs",
+      "url": "https://agenta.ai/blog/top-6-techniques-to-manage-context-length-in-llms",
+      "snippet": "Overcome LLM token limits with 6 practical techniques. Learn how you can use truncation, RAG, memory buffering, and compression to overcome the token limit.",
+      "position": 7,
+      "source": "https://agenta.ai › blog › top-6-techniques-to-manage-c..."
+    },
+    {
+      "title": "[Tool] Open-source prompt compressor for LLMs",
+      "url": "https://discuss.huggingface.co/t/tool-open-source-prompt-compressor-for-llms-22-avg-savings-with-spacy-rules/150483",
+      "snippet": "A very experimental semantic prompt compressor aimed at reducing LLM token usage without losing important context.",
+      "position": 8,
+      "source": "https://discuss.huggingface.co › tool-open-source-prom..."
+    },
+    {
+      "title": "Building Efficient AI with LLMLingua and Advanced ...",
+      "url": "https://www.cloudthat.com/resources/blog/building-efficient-ai-with-llmlingua-and-advanced-compression-techniques/",
+      "snippet": "Context may improve accuracy, but it also increases latency, increases token costs, and often forces you to use larger models unnecessarily.",
+      "position": 9,
+      "source": "https://www.cloudthat.com › Home › Blogs"
+    },
+    {
+      "title": "Two Efficient Technologies to Reduce AI Token Costs",
+      "url": "https://dev.to/sreeni5018/two-efficient-technologies-to-reduce-ai-token-costs-toon-and-microsofts-llmlingua-2-294e",
+      "snippet": "LLMLingua-2 is Microsoft's prompt compression technology that reduces your prompts by 50-80% without losing meaning. While TOON handles ...",
+      "position": 10,
+      "source": "https://dev.to › sreeni5018 › two-efficient-technologies-..."
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:26:00.838162",
+  "cached_at": "2026-05-25T15:26:00.838695"
+}

@@ -1,0 +1,68 @@
+{
+  "query": "multi-tenant SaaS security standards SOC2 data isolation enterprise",
+  "mode": "standards",
+  "results": [
+    {
+      "title": "Data Isolation in Multi-Tenant Software as a Service (SaaS)",
+      "url": "https://redis.io/blog/data-isolation-multi-tenant-saas/",
+      "snippet": "Learn how to implement data isolation in multi-tenant SaaS environments. Explore database-per-tenant, schema-per-tenant & tenant-scoped ...",
+      "source": "https://redis.io › blog › data-isolation-multi-tenant-saas"
+    },
+    {
+      "title": "SOC 2 for SaaS Shared Infrastructure & Protecting Customer ...",
+      "url": "https://www.isms.online/soc-2/sectors/saas-securing-shared-infrastructure/",
+      "snippet": "A robust SOC 2 framework establishes clear control mapping that anchors every security measure in an evidence chain documented within a defined audit window ...",
+      "source": "https://www.isms.online › soc-2 › sectors › saas-securin..."
+    },
+    {
+      "title": "SOC 2 for B2B SaaS Marketplaces: Multi-Tenant Security and ...",
+      "url": "https://security-docs.com/blog/soc2-for-b2b-saas",
+      "snippet": "How B2B SaaS marketplaces and multi-tenant platforms approach SOC 2 compliance. Covers data isolation, subprocessor management, and marketplace ...",
+      "source": "https://security-docs.com › blog › soc2-for-b2b-saas"
+    },
+    {
+      "title": "SOC 2 for SaaS Companies | Complete Guide",
+      "url": "https://www.tcsa.in/frameworks/soc-2/for-saas",
+      "snippet": "SOC 2 is the gold standard for B2B SaaS security compliance. 85% of enterprise buyers require SOC 2 before signing contracts. 85%. Enterprise Buyers. Require ...",
+      "source": "https://www.tcsa.in › frameworks › soc-2 › for-saas"
+    },
+    {
+      "title": "Enterprise-Grade Security Remediation in 2026: A Step-by ...",
+      "url": "https://lalatenduswain.medium.com/enterprise-grade-security-remediation-in-2026-a-step-by-step-action-plan-for-saas-production-3b58ee9300e8",
+      "snippet": "This blog post is a comprehensive, prioritized action plan for security remediation and compliance auditing of a multi-tenant SaaS platform. It ...",
+      "source": "2 months ago"
+    },
+    {
+      "title": "Creating Governance Frameworks for Multi-Tenant SaaS ...",
+      "url": "https://agileseekers.com/blog/creating-governance-frameworks-for-multi-tenant-saas-products",
+      "snippet": "This post breaks down the principles and practical steps to design an effective governance model tailored for multi-tenant SaaS systems.",
+      "source": "https://agileseekers.com › blog › creating-governance-f..."
+    },
+    {
+      "title": "Implementing Secure Multi-Tenancy in SaaS Applications",
+      "url": "https://dzone.com/articles/secure-multi-tenancy-saas-developer-checklist",
+      "snippet": "A Practical checklist and technical insights for securely implementing multi-tenancy in SaaS applications. Strategies for data isolation and ...",
+      "source": "https://dzone.com › ... › Security"
+    },
+    {
+      "title": "Multi-Tenant SaaS Security: How Edge Platforms Simplify ...",
+      "url": "https://www.tencentcloud.com/techpedia/143883",
+      "snippet": "Summary: Multi-tenant SaaS platforms face unique security challenges: hundreds or thousands of customer domains, SSL certificate management nightmares, and ...",
+      "source": "https://www.tencentcloud.com › techpedia"
+    },
+    {
+      "title": "Multi-Tenant Data Isolation: How SaaS Protects Customer ...",
+      "url": "https://www.wattlecorp.com/multi-tenant-data-isolation-in-saas-platforms-india/",
+      "snippet": "Ensure robust security for 50K+ records in India with multi-tenant data isolation. Strengthen privacy and comply with DPDP Act to secure ...",
+      "source": "https://www.wattlecorp.com › multi-tenant-data-isolatio..."
+    },
+    {
+      "title": "Multi-Tenant SaaS Architectures: Design Principles and ...",
+      "url": "https://www.questjournals.org/jses/papers/Vol6-issue-5/06052841.pdf",
+      "snippet": "A multi-tenant SaaS platform serving financial institutions required strict data isolation, security, and regulatory compliance while maintaining high ...",
+      "source": "https://www.questjournals.org › jses › Vol6-issue-5"
+    }
+  ],
+  "timestamp": "2026-05-16T14:45:33.914038",
+  "cached_at": "2026-05-16T14:45:33.914351"
+}

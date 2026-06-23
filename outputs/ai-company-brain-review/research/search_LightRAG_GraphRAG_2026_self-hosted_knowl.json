@@ -1,0 +1,81 @@
+{
+  "query": "LightRAG GraphRAG 2026 self-hosted knowledge graph agent memory",
+  "mode": "search",
+  "total_results": 142,
+  "results": [
+    {
+      "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "url": "https://github.com/hkuds/lightrag",
+      "snippet": "The LightRAG Server is designed to provide Web UI and API support. The Web UI facilitates document indexing, knowledge graph exploration, and a simple RAG query ...",
+      "position": 1,
+      "source": "https://github.com › hkuds › lightrag"
+    },
+    {
+      "title": "Building a self-hosted AI Knowledge System with ...",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1r5jrti/building_a_selfhosted_ai_knowledge_system_with/",
+      "snippet": "Runs self-hosted on a VPS (47GB RAM, no GPU). What I tried first (and ... → LightRAG + Neo4j (knowledge graph + GraphRAG). → Scheduled ...",
+      "position": 2,
+      "source": "9 comments · 3 months ago"
+    },
+    {
+      "title": "Graph RAG in 2026: A Practitioner's Guide to What Actually ...",
+      "url": "https://medium.com/graph-praxis/graph-rag-in-2026-a-practitioners-guide-to-what-actually-works-dca4962e7517",
+      "snippet": "Graphiti — Temporal KG for agent memory ... A step-by-step guide to using Graphify, the open-source tool that builds a queryable knowledge graph.",
+      "position": 3,
+      "source": "3 months ago"
+    },
+    {
+      "title": "The PROVEN Solution for Unbelievable RAG Performance ...",
+      "url": "https://www.youtube.com/watch?v=Fx3J8k--U3E&vl=en",
+      "snippet": "How To Build a Self-Hosted RAG AI Voice Agent (LightRAG + LiveKit with UI + N8N). Martí Blanes•9.1K views · 56:40 · Go to channel KodeKloud ...",
+      "position": 4,
+      "source": "79.3K+ views · 1 year ago"
+    },
+    {
+      "title": "LightRAG and GraphRAG: The New Area of RAG ...",
+      "url": "https://towardsai.net/p/machine-learning/lightrag-and-graphrag-the-new-area-of-rag-applications-2",
+      "snippet": "Because of ability to capture relationship between data entities, GraphRAGs are ideal for answering complex queries. This is called enhanced ...",
+      "position": 5,
+      "source": "https://towardsai.net › Publication › Artificial Intelligence"
+    },
+    {
+      "title": "Memory, Knowledge Graph, GraphRAG, AI Agents and more",
+      "url": "https://neo4j.com/blog/twin4j/this-week-in-neo4j-memory-knowledgegraph-graphrag-aiagents-and-more/",
+      "snippet": "This edition goes deep on agent memory and graph architecture: the neo4j-labs agent-memory three-tier model, why siloed data systems break under ...",
+      "position": 6,
+      "source": "https://neo4j.com › blog › this-week-in-neo4j-memory-..."
+    },
+    {
+      "title": "GraphRAG",
+      "url": "https://memgraph.com/docs/ai-ecosystem/graph-rag",
+      "snippet": "GraphRAG takes RAG a step further by combining the strengths of knowledge graphs with LLMs, creating a system that leverages structured relationships.",
+      "position": 7,
+      "source": "https://memgraph.com › docs › ai-ecosystem › graph-rag"
+    },
+    {
+      "title": "NODES AI 2026 - Agentic GraphRAG: Autonomous ...",
+      "url": "https://neo4j.com/videos/nodes-ai-2026-agentic-graphrag-autonomous-knowledge-graph-construction-and-adaptive-retrieval-2/",
+      "snippet": "In this session, Athulya Anil presents Agentic GraphRAG, a multi-agent system that automatically infers schemas, constructs knowledge graphs, ...",
+      "position": 8,
+      "source": "https://neo4j.com · Apr 23, 2026"
+    },
+    {
+      "title": "GraphRAG: When Your RAG Needs a Memory Palace",
+      "url": "https://pureinsights.com/blog/2025/graphrag-when-your-rag-needs-a-memory-palace/",
+      "snippet": "GraphRAG upgrades RAG with a knowledge graph for better multi-hop reasoning, context, and accuracy—turning data into a true memory palace.",
+      "position": 9,
+      "source": "https://pureinsights.com › blog › graphrag-when-your-r..."
+    },
+    {
+      "title": "LightRAG",
+      "url": "https://lightrag.github.io/",
+      "snippet": "This innovative framework employs a dual-level retrieval system that enhances comprehensive information retrieval from both low-level and high-level knowledge ...",
+      "position": 10,
+      "source": "https://lightrag.github.io"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:31.540713",
+  "cached_at": "2026-05-25T15:25:31.540939"
+}

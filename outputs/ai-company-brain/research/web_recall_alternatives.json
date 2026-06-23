@@ -1,0 +1,81 @@
+{
+  "query": "Recall.ai meeting bot API self-host alternative open source MeetBot",
+  "mode": "search",
+  "total_results": 117,
+  "results": [
+    {
+      "title": "Recall.ai vs Attendee",
+      "url": "https://www.recall.ai/recall-ai-vs-attendee",
+      "snippet": "Self-hosting vs cloud hosting. Unlike Recall.ai, Attendee is open source and supports self-hosting. Though some companies prefer self-hosting because it ...",
+      "position": 1,
+      "source": "https://www.recall.ai › recall-ai-vs-attendee"
+    },
+    {
+      "title": "Vexa – Self-Hosted Alternative to Recall.ai & Meeting ...",
+      "url": "https://www.reddit.com/r/opensource/comments/1k6y85o/vexa_selfhosted_alternative_to_recallai/",
+      "snippet": "I'm the creator of Vexa, an Apache-2.0 project that gives you real-time meeting transcripts via drop-in bots and a streaming API.",
+      "position": 2,
+      "source": "10+ comments · 1 year ago"
+    },
+    {
+      "title": "The Meeting Bot API for every platform",
+      "url": "https://www.recall.ai/product/meeting-bot-api",
+      "snippet": "Recall.ai provides a Meeting Bot API to get recordings, transcripts and metadata from video conferencing platforms like Zoom, Google Meet, Microsoft Teams, ...",
+      "position": 3,
+      "source": "https://www.recall.ai › product › meeting-bot-api"
+    },
+    {
+      "title": "Recall.ai Alternatives: 6 Meeting Bot APIs Compared",
+      "url": "https://meetstream.ai/blog/recall-ai-alternatives/",
+      "snippet": "Compare Recall.ai alternatives for meeting bot APIs — MeetStream, Nylas, MeetingBaaS, and Attendee.dev evaluated on price, features, ...",
+      "position": 4,
+      "source": "https://meetstream.ai › blog › recall-ai-alternatives"
+    },
+    {
+      "title": "Vexa-ai/vexa: Open-source meeting transcription API ...",
+      "url": "https://github.com/Vexa-ai/vexa",
+      "snippet": "Vexa is an open-source, self-hostable meeting bot API and meeting transcription API for Google Meet, Microsoft Teams, and Zoom. Alternative to Recall.ai, Otter.",
+      "position": 5,
+      "source": "https://github.com › Vexa-ai › vexa"
+    },
+    {
+      "title": "How to Build a Google Meet Bot from Scratch",
+      "url": "https://www.recall.ai/blog/how-i-built-an-in-house-google-meet-bot",
+      "snippet": "Is there an open source solution to record Google Meet meetings? ... There is an option to use a 3rd-party meeting bot API, like Recall.",
+      "position": 6,
+      "source": "https://www.recall.ai › blog › how-i-built-an-in-house-g..."
+    },
+    {
+      "title": "Recall AI Alternative: Best Open Source Meeting Bot 2026",
+      "url": "https://screenapp.io/blog/recall-ai-alternative-open-source-meeting-bot",
+      "snippet": "It offers real-time meeting data access across platforms like Zoom, Google Meet, and Microsoft Teams, with usage-based pricing starting at $0.30 ...",
+      "position": 7,
+      "source": "https://screenapp.io › Blog"
+    },
+    {
+      "title": "Recall.ai - The API for Meeting Recording",
+      "url": "https://www.recall.ai/",
+      "snippet": "Recall.ai provides an API to get recordings, transcripts and metadata from video conferencing platforms like Zoom, Google Meet, Microsoft Teams, and more.",
+      "position": 8,
+      "source": "https://www.recall.ai"
+    },
+    {
+      "title": "Vexa — Open-Source Meeting Bot API | Self-Hosted ...",
+      "url": "https://vexa.ai/",
+      "snippet": "How does Vexa compare to Recall.ai? Vexa is open source, self-hostable, and up to 40% cheaper. Bot: $0.30/hr vs Recall.ai ~$0.50/hr. Transcription add-on ...",
+      "position": 9,
+      "source": "https://vexa.ai"
+    },
+    {
+      "title": "Meeting Bot APIs Compared: Skribby vs Recall.ai vs ...",
+      "url": "http://skribby.io/blog/meeting-bot-api-comparison-2026",
+      "snippet": "Vexa is a self-hosted meeting bot API alternative that launched in early 2025. ... Vexa is an open-source meeting bot you can self-host for free.",
+      "position": 10,
+      "source": "http://skribby.io › Blog"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T14:59:10.449527",
+  "cached_at": "2026-05-25T14:59:10.449809"
+}

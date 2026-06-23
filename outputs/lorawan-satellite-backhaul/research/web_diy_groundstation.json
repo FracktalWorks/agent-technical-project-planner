@@ -1,0 +1,91 @@
+{
+  "query": "build your own satellite ground station DIY CubeSat UHF S-band downlink cost equipment antenna tracking",
+  "mode": "search",
+  "total_results": 6420,
+  "results": [
+    {
+      "title": "GS-Kit - Ground Station for UHF, VHF and S-band (RX)",
+      "url": "https://satsearch.co/products/alenspace-gs-kit-for-uhf-vhf-and-sband-rx",
+      "snippet": "The GS-Kit provides customers with all the necessary elements to install a tracking station for small satellites: structure, antennas, cables, azimuth and ...",
+      "position": 1,
+      "source": "https://satsearch.co › products › alenspace-gs-kit-for-uh..."
+    },
+    {
+      "title": "Building a Ground Station - SatNOGS - Libre Space Community",
+      "url": "https://community.libre.space/t/building-a-ground-station/5497",
+      "snippet": "We are a group of university students building a ground station on campus. The goal of the ground station will be to do VHF/UHF communication with LEO small ...",
+      "position": 2,
+      "source": "https://community.libre.space › building-a-ground-station"
+    },
+    {
+      "title": "Build - SatNOGS Wiki",
+      "url": "https://wiki.satnogs.org/Build",
+      "snippet": "A satellite ground station is made up from different parts. The following diagram can help you select your setup based on your needs and/or your existing setup.",
+      "position": 3,
+      "source": "https://wiki.satnogs.org › Build"
+    },
+    {
+      "title": "AMSAT Satellite Station Setups and Experiences",
+      "url": "https://www.facebook.com/groups/AMSATNA/posts/2261824404006158/",
+      "snippet": "I’m curious how many in this group have an actual home sat station with antennas permanently mounted outside? Just curious. My inside is ready, just ...",
+      "position": 4,
+      "source": "80+ comments · 2 years ago"
+    },
+    {
+      "title": "Design and Development of the Space Campus Ground ...",
+      "url": "https://www.diva-portal.org/smash/get/diva2:1646645/FULLTEXT01.pdf",
+      "snippet": "The ground station was re-designed to support the planned APTAS CubeSat with half-duplex communication in the UHF frequency band. The re-design ...",
+      "position": 5,
+      "source": "https://www.diva-portal.org › get › FULLTEXT01"
+    },
+    {
+      "title": "How to set up a UHF/VHF ground station : r/cubesat",
+      "url": "https://www.reddit.com/r/cubesat/comments/bo647j/how_to_set_up_a_uhfvhf_ground_station/",
+      "snippet": "My CubeSat team is looking to set up a basic UHF/VHF ground station for our project. What sort of things do we need?",
+      "position": 6,
+      "source": "7 comments · 7 years ago"
+    },
+    {
+      "title": "11.0 Ground Data Systems and Mission Operations",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/ground-data-systems-and-mission-operations/",
+      "snippet": "Ground station operators can point a directional antenna 5-10 degrees above the horizon to detect the satellite and synchronize with the radio.",
+      "position": 7,
+      "source": "https://www.nasa.gov › smallsat-institute › sst-soa › gro..."
+    },
+    {
+      "title": "Ground Stations",
+      "url": "https://www.cubesatshop.com/wp-content/uploads/2016/06/ISIS-Ground-Stations-Brochure-v1.pdf",
+      "snippet": "The ISIS small Ground station is a low cost, turnkey solution that is designed to communicate with satellites in low earth.",
+      "position": 8,
+      "source": "https://www.cubesatshop.com › uploads › 2016/06"
+    },
+    {
+      "title": "Satsearch – Satellite ground stations: installing your own ...",
+      "url": "https://leaf.space/satsearch_gsn_article/",
+      "snippet": "A Do It Yourself (DIY) ground station can be very easily built for a few thousand dollars if you plan to operate within the UHF/VHF band for all purposes of ...",
+      "position": 9,
+      "source": "https://leaf.space › satsearch_gsn_article"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How much does a CubeSat satellite cost?",
+      "snippet": null
+    },
+    {
+      "question": "Can you legally launch your own satellite?",
+      "snippet": null
+    },
+    {
+      "question": "How to make a DIY satellite dish?",
+      "snippet": null
+    },
+    {
+      "question": "How much would it cost to have your own personal satellite?",
+      "snippet": "United Spaceports Corp., the corporate entity that owns the Las Vegas Spaceport, has begun sales of the Black Star 1000 advanced military private satellite for a flat-rate fee of $5.5 million, which includes the small-refrigerator-sized satellite, the satellite's trip into space with a contracted launch by a private ..."
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T21:06:07.615626",
+  "cached_at": "2026-06-22T21:06:07.616039"
+}

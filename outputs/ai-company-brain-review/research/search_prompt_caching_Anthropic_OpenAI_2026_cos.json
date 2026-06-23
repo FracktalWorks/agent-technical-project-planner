@@ -1,0 +1,74 @@
+{
+  "query": "prompt caching Anthropic OpenAI 2026 cost reduction agent",
+  "mode": "search",
+  "total_results": 233000,
+  "results": [
+    {
+      "title": "Prompt caching - Claude API Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "snippet": "If found, it uses the cached version, reducing processing time and costs. Otherwise, it processes the full prompt and caches the prefix once the response begins ...",
+      "position": 1,
+      "source": "https://platform.claude.com › docs › build-with-claude"
+    },
+    {
+      "title": "An Evaluation of Prompt Caching for Long-Horizon Agentic ...",
+      "url": "https://arxiv.org/html/2601.06007v2",
+      "snippet": "We present a comprehensive evaluation of prompt caching across three major LLM providers (OpenAI, Anthropic, and Google) and compare three ...",
+      "position": 2,
+      "source": "https://arxiv.org › html"
+    },
+    {
+      "title": "Prompt Caching Infrastructure | Introl Blog",
+      "url": "https://introl.com/blog/prompt-caching-infrastructure-llm-cost-latency-reduction-guide-2025",
+      "snippet": "Anthropic's prompt caching reduces costs by up to 90% and latency by up to 85% for long prompts.¹ OpenAI achieves 50% cost reduction with ...",
+      "position": 3,
+      "source": "https://introl.com › Blog"
+    },
+    {
+      "title": "Prompt Caching: What It Is, What It Is Not",
+      "url": "https://medium.com/@michael.hannecke/prompt-caching-explained-what-it-is-what-it-isnt-and-when-to-use-it-9f5c6fce7bdb",
+      "snippet": "- Prompt caching stores the model's internal computation (KV tensors) for stable prompt prefixes. It cuts costs by 50–90% and latency by up to ...",
+      "position": 4,
+      "source": "4 likes · 3 months ago"
+    },
+    {
+      "title": "Anthropic Chat Model node — Add cache_control / prompt ...",
+      "url": "https://community.n8n.io/t/anthropic-chat-model-node-add-cache-control-prompt-caching-support/294797",
+      "snippet": "I think it would be beneficial to add this because: · Direct cost reduction (~50-70% on Anthropic input tokens) for any user with · The underlying ...",
+      "position": 5,
+      "source": "https://community.n8n.io › anthropic-chat-model-node-..."
+    },
+    {
+      "title": "Anyone actually saving money with Claude's prompt ...",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1idf7x7/anyone_actually_saving_money_with_claudes_prompt/",
+      "snippet": "Anthropic offers 5-minute and 1-hour cache windows, but it can be tricky to decide when to use whic, especially in dynamic chat contexts. If ...",
+      "position": 6,
+      "source": "10+ comments · 1 year ago"
+    },
+    {
+      "title": "What Is Anthropic's Prompt Caching and Why Does It Affect ...",
+      "url": "https://www.mindstudio.ai/blog/anthropic-prompt-caching-claude-subscription-limits/",
+      "snippet": "Anthropic uses prompt caching to reduce compute costs. When third-party tools break caching, your session limits drain faster.",
+      "position": 7,
+      "source": "https://www.mindstudio.ai › blog › anthropic-prompt-ca..."
+    },
+    {
+      "title": "Prompt caching | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "snippet": "Prompt Caching can reduce latency by up to 80% and input token costs by up to 90%. Prompt Caching works automatically on all your API requests (no code changes ...",
+      "position": 8,
+      "source": "https://developers.openai.com › api › docs › guides › pr..."
+    },
+    {
+      "title": "Prompt Caching for Anthropic and OpenAI Models",
+      "url": "https://www.digitalocean.com/blog/prompt-caching-with-digital-ocean",
+      "snippet": "Prompt caching allows repeated prompt segments to be reused across requests, significantly reducing both latency and cost. In this article, we ...",
+      "position": 9,
+      "source": "https://www.digitalocean.com › blog › prompt-caching-..."
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:25:28.218182",
+  "cached_at": "2026-05-25T15:25:28.218973"
+}

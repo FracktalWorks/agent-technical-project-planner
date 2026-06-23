@@ -1,0 +1,91 @@
+{
+  "query": "HAB high altitude balloon backhaul to internet Iridium satellite modem ground station telemetry downlink options",
+  "mode": "search",
+  "total_results": 549,
+  "results": [
+    {
+      "title": "Repurposing an Iridium Network Satellite Modem into a ...",
+      "url": "https://www.iastatedigitalpress.com/ahac/article/id/8158/",
+      "snippet": "An undergraduate student project to track high-altitude balloon payloads using an Iridium network satellite modem to send and receive data from a payload",
+      "position": 1,
+      "source": "https://www.iastatedigitalpress.com › ahac › article"
+    },
+    {
+      "title": "University of Florida's High-Altitude Balloon Launch (HAB) ...",
+      "url": "https://www.researchgate.net/figure/University-of-Floridas-High-Altitude-Balloon-Launch-HAB-for-SwampSats-communication_fig10_267382416",
+      "snippet": "Intersatellite links or crosslinks provide direct connectivity between two or more satellites, thus eliminating the need for intermediate ground stations ...",
+      "position": 2,
+      "source": "https://www.researchgate.net › figure › University-of-Fl..."
+    },
+    {
+      "title": "Iridium: Global OTH data communications for high altitude ...",
+      "url": "https://ui.adsabs.harvard.edu/abs/2004cosp...35.3095D/abstract",
+      "snippet": "Current OTH equipment planning to be phased-out include: HF commanding systems, ARGOS PTT telemetry downlinks and INMARSAT data terminals.",
+      "position": 3,
+      "source": "https://ui.adsabs.harvard.edu › abs › abstract"
+    },
+    {
+      "title": "Tracking High Altitude Balloons with Delphi and TMS Miletus",
+      "url": "https://www.daveakerman.com/?p=3099",
+      "snippet": "The balloon carries a tracker which consists of a GPS receiver (so it knows where it is), a radio transmitter (so it can transmit that position ...",
+      "position": 4,
+      "source": "https://www.daveakerman.com › ..."
+    },
+    {
+      "title": "A Comprehensive Guide to Launching a High-Altitude ...",
+      "url": "https://www.youtube.com/watch?v=E7JSeQEjvnY",
+      "snippet": "This video details and documents every step needed to successfully launch a high-altitude balloon (HAB). This is an excellent science club ...",
+      "position": 5,
+      "source": "10.4K+ views · 3 years ago"
+    },
+    {
+      "title": "SPACE Camp Lesson #2 - Balloon Tracking and Recovery ...",
+      "url": "https://launchwithus.com/lwu-blog/2015/11/30/space-camp-lesson-2-balloon-tracking-and-recovery-methods-ie-telemetry",
+      "snippet": "It was determined that there were three options for tracking – an RF radio link, a cellular phone, and an Iridium (or other constellation) ...",
+      "position": 6,
+      "source": "https://launchwithus.com › lwu-blog › 2015/11/30 › spa..."
+    },
+    {
+      "title": "An open source toolkit for the tracking, termination and ... - ar5iv",
+      "url": "https://ar5iv.labs.arxiv.org/html/1904.04321",
+      "snippet": "We present an open source toolkit of flight-proven electronic devices which can be used to track, terminate and recover high altitude balloon flights and ...",
+      "position": 7,
+      "source": "https://ar5iv.labs.arxiv.org › html"
+    },
+    {
+      "title": "Low Cost High Altitude Balloon System Configurations with ...",
+      "url": "https://commons.erau.edu/cgi/viewcontent.cgi?article=1384&context=discovery-day",
+      "snippet": "This poster presents development of a standard balloon bus and controlled descent units based on COTS components to achieve high telemetry rates that ...",
+      "position": 8,
+      "source": "https://commons.erau.edu › cgi › viewcontent"
+    },
+    {
+      "title": "Category: HAB - VK5ZM's Radio & Hobbies",
+      "url": "https://zedm.net/archives/category/amateur-radio/high-altitude-ballooning",
+      "snippet": "I wanted to build a HAB Telemetry system that could track the majority of telemetry that the Project Horus Balloon flew.",
+      "position": 9,
+      "source": "https://zedm.net › Category: Ham Radio"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What is the best satellite tracker to be used in high altitude balloon?",
+      "snippet": "The Spot Trace Satellite Tracker is one of the most popular tracking solutions for high altitude balloon flights. This exceptional piece of hardware communicates directly with satellites in orbit allowing you to track your payload just about anywhere on (or off) the planet."
+    },
+    {
+      "question": "Can anyone launch a high altitude balloon?",
+      "snippet": null
+    },
+    {
+      "question": "Are haps lighter than air?",
+      "snippet": "The lighter-than-air (LTA) HAPS vehicles rely on buoyancy to lift off and stay afloat. Heavier than air (HTA) HAPS are fixed-wing aircraft-type vehicles with a more conventional take-off method. HAPS fly or float, depending on whether they are free-floating balloons, airships, or powered fixed-wing aircraft."
+    },
+    {
+      "question": "What does a high altitude balloon do?",
+      "snippet": null
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T21:06:14.161467",
+  "cached_at": "2026-06-22T21:06:14.161782"
+}

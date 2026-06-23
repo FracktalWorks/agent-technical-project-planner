@@ -1,0 +1,81 @@
+{
+  "query": "3GPP NTN non-terrestrial network IoT LoRa NB-IoT satellite direct-to-device 2024 2025",
+  "mode": "search",
+  "total_results": 1540,
+  "results": [
+    {
+      "title": "Non-Terrestrial Networks (NTN)",
+      "url": "https://www.3gpp.org/technologies/ntn-overview",
+      "snippet": "Non-terrestrial networks (NTN) are networks or segments of networks that use either Uncrewed Aircraft Systems (UAS) operating typically between 8 and 50km ...",
+      "position": 1,
+      "source": "https://www.3gpp.org › Technologies › Deep Dive"
+    },
+    {
+      "title": "Satellite IoT through Non-Terrestrial Networks (NTN)",
+      "url": "https://www.sierrawireless.com/iot-blog/satellite-iot-through-non-terrestrial-networks-ntn/",
+      "snippet": "3GPP Rel-19 provides a major step forward in the integration of NTNs with 5G by its inclusion of a complete gNodeB (gNB) on a satellite, which ...",
+      "position": 2,
+      "source": "https://www.sierrawireless.com › IoT Blog"
+    },
+    {
+      "title": "Non-Terrestrial Networks (NTN)",
+      "url": "https://www.nordicsemi.com/Products/Wireless/Low-power-cellular-IoT/What-is-NTN",
+      "snippet": "3GPP Non-Terrestrial Networks enables you to keep track of your assets and stay updated, Put simply, it is NB-IoT via Satellite instead of cell towers. The ...",
+      "position": 3,
+      "source": "https://www.nordicsemi.com › Wireless › What-is-NTN"
+    },
+    {
+      "title": "Satellite direct to device: 4G or 3GPP NTN?",
+      "url": "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/satellite-direct-to-device-communication",
+      "snippet": "As satellite-to-device services are advancing, two approaches have emerged: unmodified 4G LTE for broad reach and 3GPP NTN for future-proof ...",
+      "position": 4,
+      "source": "https://www.ericsson.com › reports-and-papers › articles"
+    },
+    {
+      "title": "The 3GPP Non-Terrestrial Networks (NTN) Revolution",
+      "url": "https://medium.com/@ishakalkus/the-3gpp-non-terrestrial-networks-ntn-revolution-why-satellite-iot-is-finally-standardizing-e81e05f7909b",
+      "snippet": "NR-NTN: 5G New Radio adapted for satellite, aimed largely at direct-to-handset voice, messaging, and broadband-adjacent services. · IoT-NTN: NB- ...",
+      "position": 5,
+      "source": "50+ likes · 2 months ago"
+    },
+    {
+      "title": "Iridium NTN Direct",
+      "url": "https://www.iridium.com/services/iridium-ntn-direct",
+      "snippet": "Iridium NTN Direct, to go live in 2026, will be the world's first truly global 3GPP standards-based NB-IoT/Direct-to-Device (D2D) satellite service, connecting.",
+      "position": 6,
+      "source": "https://www.iridium.com › services › iridium-ntn-direct"
+    },
+    {
+      "title": "Non-Terrestrial Network Basics, Advantages, and Challenges",
+      "url": "https://www.keysight.com/us/en/cmp/topics/non-terrestrial-network-basics-advantages-and-challenges.html",
+      "snippet": "NB-IoT NTN supports access to IoT devices directly from satellites for agriculture, transportation, and other applications, enabling global sensing capabilities",
+      "position": 7,
+      "source": "https://www.keysight.com › cmp › topics › non-terrestri..."
+    },
+    {
+      "title": "Direct-to-satellite internet of things (DtS-IoT): a tutorial ...",
+      "url": "https://www.frontiersin.org/journals/communications-and-networks/articles/10.3389/frcmn.2026.1750955/full",
+      "snippet": "LoRa and Narrowband IoT (NB-IoT), which both enable direct communication between IoT devices and Low Earth Orbit (LEO) satellites",
+      "position": 8,
+      "source": "https://www.frontiersin.org › frcmn.2026.1750955 › full"
+    },
+    {
+      "title": "MSSA-Presents-at-CITEL-MSS_D2D_IoT-Case-Studies-2- ...",
+      "url": "https://www.mss-association.org/wp-content/uploads/2025/05/MSSA-Presents-at-CITEL-MSS_D2D_IoT-Case-Studies-2-June-2025.pdf",
+      "snippet": "3GPP Release 17 enhances key features of the 5G Core Architecture to support Non-Terrestrial Networks. (NTNs) for various use cases, including ...",
+      "position": 9,
+      "source": "https://www.mss-association.org › 2025/05 › MS..."
+    },
+    {
+      "title": "Satellite IoT Connectivity (NTN) for Global Devices",
+      "url": "https://monogoto.io/satellite-connectivity/",
+      "snippet": "Modern satellite IoT solutions built on 3GPP Non-Terrestrial Network (NTN) standards are designed to work with NTN-capable NB-IoT and LTE-M modules, eliminating ...",
+      "position": 10,
+      "source": "https://monogoto.io › satellite-connectivity"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T20:43:40.611625",
+  "cached_at": "2026-06-22T20:43:40.611983"
+}

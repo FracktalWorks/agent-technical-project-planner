@@ -1,0 +1,98 @@
+{
+  "query": "LangGraph Studio Agent Inbox skill management 2026",
+  "mode": "search",
+  "total_results": 15600,
+  "results": [
+    {
+      "title": "README.md - langchain-ai/agent-inbox-langgraph-example",
+      "url": "https://github.com/langchain-ai/agent-inbox-langgraph-example/blob/main/README.md",
+      "snippet": "The repository contains a bare minimum code example to get started with the Agent Inbox with LangGraph.",
+      "position": 1,
+      "source": "https://github.com › langchain-ai › blob › main › READ..."
+    },
+    {
+      "title": "Agentic AI: Beyond the Buzz (LangGraph Studio V2)",
+      "url": "https://medium.com/@shashikant.jagtap/talk-recap-agentic-ai-beyond-the-buzz-langgraph-studio-v2-686423565c16",
+      "snippet": "In my session, I explored what lies beyond the hype of AI agents — diving into the practical, structural, and future-facing aspects of Agentic ...",
+      "position": 2,
+      "source": "11 months ago"
+    },
+    {
+      "title": "State of Agent Engineering",
+      "url": "https://www.langchain.com/state-of-agent-engineering",
+      "snippet": "As we enter 2026, organizations are no longer asking whether to build agents, but rather how to deploy them reliably, efficiently, and at scale.",
+      "position": 3,
+      "source": "https://www.langchain.com › state-of-agent-engineering"
+    },
+    {
+      "title": "Autogen vs CrewAI vs LangGraph 2026 Comparison Guide",
+      "url": "https://python.plainenglish.io/autogen-vs-crewai-vs-langgraph-2026-comparison-guide-fd8490397977",
+      "snippet": "LangGraph is all about control flow and state management. It treats agent workflows as a state machine using a graph of nodes (actions) and ...",
+      "position": 4,
+      "source": "https://python.plainenglish.io › autogen-vs-crewai-vs-la..."
+    },
+    {
+      "title": "Wanting to get into AI agent dev but completely lost",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1sdz1u4/wanting_to_get_into_ai_agent_dev_but_completely/",
+      "snippet": "Problem is I have zero clue where to start. Every time I Google it I get 10 different answers - some say start with n8n, some say LangGraph, some say ...",
+      "position": 5,
+      "source": "60+ comments · 1 month ago"
+    },
+    {
+      "title": "LangGraph Crash Course 2026 | LangGraph Tutorial For ...",
+      "url": "https://www.youtube.com/watch?v=6BojQsfa2bg",
+      "snippet": "Langraph allows you to create stateful workflows meaning your AI systems can remember user interactions and adjust accordingly.",
+      "position": 6,
+      "source": "2.4K+ views · 3 months ago"
+    },
+    {
+      "title": "Building AI Agents with LangGraph (2026 Edition): A Step- ...",
+      "url": "https://ai.gopubby.com/building-ai-agents-with-langgraph-2026-edition-a-step-by-step-guide-494d36e801f9",
+      "snippet": "LangGraph is a library built on top of LangChain that focuses on explicit control flow for LLM-based applications. Instead of structuring an ...",
+      "position": 7,
+      "source": "https://ai.gopubby.com › building-ai-agents-with-langg..."
+    },
+    {
+      "title": "AI Agent Frameworks 2026: Production-Tested Ranking",
+      "url": "https://alicelabs.ai/en/insights/best-ai-agent-frameworks-2026",
+      "snippet": "An engineer's ranking of the 7 leading AI agent frameworks for 2026, based on 18+ Alice Labs production deployments. Covers LangGraph, Claude ...",
+      "position": 8,
+      "source": "https://alicelabs.ai › Home › Insights › AI Agents"
+    },
+    {
+      "title": "🦜 A Complete Guide to LangGraph [2026 Edition]",
+      "url": "https://www.linkedin.com/pulse/complete-guide-langgraph-2026-edition-learnbay-esb7c",
+      "snippet": "Build production-grade agentic AI systems with stateful, controllable workflows. If you've outgrown LangChain's linear pipelines and need real ...",
+      "position": 9,
+      "source": "10+ reactions · 2 months ago"
+    },
+    {
+      "title": "LangChain, LangGraph & Model Context Protocol (MCP)",
+      "url": "https://skillsfuture.gobusiness.gov.sg/course-directory/courses/TGS-2025058976",
+      "snippet": "This two-day intensive course equips business and domain specialists to harness agentic AI systems that plan, act and learn, all without needing deep ...",
+      "position": 10,
+      "source": "https://skillsfuture.gobusiness.gov.sg › TGS-2025058976"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "What are the alternatives to LangGraph?",
+      "snippet": null
+    },
+    {
+      "question": "How to build an AI agent in 2026?",
+      "snippet": null
+    },
+    {
+      "question": "Does LangGraph have agents?",
+      "snippet": "LangGraph, created by LangChain, is an open source AI agent framework designed to build, deploy and manage complex generative AI agent workflows."
+    },
+    {
+      "question": "What is agent inbox?",
+      "snippet": "The Agent Inbox UI is a generic app which can connect to, and interact with any LangGraph app that uses interrupt events for human-in-the-loop workflows. The Agent Inbox UI allows anyone from developers, to non technical users to interact with human-in-the-loop (HITL) workflows using a simple, yet powerful UI."
+    }
+  ],
+  "knowledge_graph": null,
+  "timestamp": "2026-05-25T15:43:21.657602",
+  "cached_at": "2026-05-25T15:43:21.657872"
+}

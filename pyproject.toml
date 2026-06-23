@@ -1,0 +1,23 @@
+[project]
+name = "agent-technical-project-planner"
+version = "0.2.0"
+description = "Research-backed technical project planning: feasibility reports, PRD + systems engineering plans, and detailed project plans."
+requires-python = ">=3.11"
+dependencies = [
+    "requests",
+    "python-dotenv",
+    "pdfplumber",
+    "pymupdf",
+    "pypdf",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

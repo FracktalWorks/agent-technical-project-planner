@@ -1,0 +1,81 @@
+{
+  "query": "delay tolerant networking DTN remote IoT sensor data backhaul disconnected environment",
+  "mode": "search",
+  "total_results": 2150,
+  "results": [
+    {
+      "title": "Study to integrate Delay-Tolerant Network protocols in IoT ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0094576524005009",
+      "snippet": "This work tackles this challenge by integrating Delay-Tolerant Network protocols with NB-IoT architecture.",
+      "position": 1,
+      "source": "https://www.sciencedirect.com › science › article › pii"
+    },
+    {
+      "title": "FloatingBlue: A Delay Tolerant Networks-Enabled Internet ...",
+      "url": "https://www.mdpi.com/1424-8220/24/19/6218",
+      "snippet": "A delay tolerant networks-enabled internet of things architecture for remote areas combining data mules and low power communications.",
+      "position": 2,
+      "source": "https://www.mdpi.com › ..."
+    },
+    {
+      "title": "Blog",
+      "url": "https://d3tn.com/blog/posts/2024-12-19-lora-dtn/",
+      "snippet": "Integrating LoRa with Delay-Tolerant Networking (DTN) protocols has showcased a transformative potential for IoT communications in scenarios ...",
+      "position": 3,
+      "source": "https://d3tn.com › blog › posts › 2024-12-19-lora-dtn"
+    },
+    {
+      "title": "Delay- and Disruption-Tolerant Networks (DTNs) - A Tutorial",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/09/dtn-tutorial-v3.2-0.pdf",
+      "snippet": "A DTN is a network of smaller networks. It is an overlay on top of special-pur- pose networks, including the Internet. DTNs support interoperability of other ...",
+      "position": 4,
+      "source": "https://www.nasa.gov › dtn-tutorial-v3.2-0.pdf"
+    },
+    {
+      "title": "Performance evaluation and analysis of delay tolerant ...",
+      "url": "https://dl.acm.org/doi/10.1145/1247721.1247722",
+      "snippet": "Wireless opportunistic connections are the primary mechanism for transferring data between disconnected nodes, such as vehicles, remote sensors, ...",
+      "position": 5,
+      "source": "https://dl.acm.org › doi"
+    },
+    {
+      "title": "Delay Tolerant Networks for Industry 4.0",
+      "url": "https://cymanii.org/resource/delay-tolerant-networks-for-industry-4-0/",
+      "snippet": "In this paper, we examine the use of DTN in manufacturing environments. We propose a method for combating network denial and delay attacks.",
+      "position": 6,
+      "source": "https://cymanii.org › Resources › Publications"
+    },
+    {
+      "title": "RFC 4838 - Delay-Tolerant Networking Architecture",
+      "url": "https://datatracker.ietf.org/doc/html/rfc4838",
+      "snippet": "This document describes an architecture for delay-tolerant and disruption-tolerant networks, and is an evolution of the architecture originally designed for ...",
+      "position": 7,
+      "source": "https://datatracker.ietf.org › doc › html › rfc4838"
+    },
+    {
+      "title": "Delay-tolerant networking",
+      "url": "https://en.wikipedia.org/wiki/Delay-tolerant_networking",
+      "snippet": "Delay-tolerant networking (DTN) is an approach to computer network architecture that seeks to address the technical issues in heterogeneous networks",
+      "position": 8,
+      "source": "https://en.wikipedia.org › wiki › Delay-tolerant_networ..."
+    },
+    {
+      "title": "(PDF) All about Delay-Tolerant Networking (DTN ...",
+      "url": "https://www.researchgate.net/publication/379722899_All_about_Delay-Tolerant_Networking_DTN_Contributions_to_Future_Internet",
+      "snippet": "This survey paper aims to explore the diverse array of applications where DTN technologies have proven successful, with a focus on emerging and novel ...",
+      "position": 9,
+      "source": "https://www.researchgate.net › ... › DTN"
+    },
+    {
+      "title": "Lecture: Introduction to Delay/Disruption Tolerant Networking ...",
+      "url": "https://www.youtube.com/watch?v=2RHzIxbBJgo",
+      "snippet": "NASA's Interplanetary Overlay Network (ION) is an implementation of Delay/Disruption Tolerant Networking. This series videos takes the ...",
+      "position": 10,
+      "source": "10K+ views · 5 years ago"
+    }
+  ],
+  "related_questions": [],
+  "knowledge_graph": null,
+  "timestamp": "2026-06-22T20:42:06.345540",
+  "cached_at": "2026-06-22T20:42:06.345860"
+}
