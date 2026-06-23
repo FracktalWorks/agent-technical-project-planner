@@ -32,11 +32,26 @@ the `drawio` MCP server** — start it. Also install the recommended
 
 Manage: Command Palette → "MCP: List Servers" → start/restart `drawio`.
 
-## GitHub Copilot (chat)
+## GitHub Copilot (VS Code chat)
 
-Copilot Chat reads the same `.vscode/mcp.json`. Enable the `drawio` server from
-the MCP/tools picker in the chat panel, then select the Technical Project
-Planner agent.
+GitHub Copilot Chat uses the **same `.vscode/mcp.json`** (MCP support is enabled
+via `chat.mcp.enabled` in `.vscode/settings.json`, which ships in this repo).
+Steps:
+
+1. **Prerequisites:** Node.js 18+ (`node --version`) and the **draw.io VS Code
+   extension** (`hediet.vscode-drawio`) — VS Code offers to install it from the
+   repo's recommended extensions.
+2. **Start the server:** open this folder; VS Code shows a CodeLens / toast on
+   `.vscode/mcp.json` to **Start** the `drawio` server (or Command Palette →
+   *MCP: List Servers* → `drawio` → *Start*). First start runs `npx -y @drawio/mcp`.
+3. **Use it in Copilot:** open Copilot Chat → switch the mode dropdown to
+   **Agent** (MCP tools are only available in Agent mode, not Ask) → click the
+   **Tools** (🛠) picker → ensure the **drawio** tools are checked.
+4. Pick the **Technical Project Planner** agent and ask for a diagram — Copilot
+   will call the draw.io tools, save `.drawio` sources, and export PNGs.
+
+Verify the server is healthy any time via Command Palette → *MCP: List Servers* →
+`drawio` → *Show Output*.
 
 ## Fallback (no MCP)
 

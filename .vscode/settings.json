@@ -28,13 +28,8 @@
     "**/__pycache__": true,
     "**/.venv": true
   },
-  "mcp": {
-    "servers": {
-      "drawio": {
-        "type": "stdio",
-        "command": "npx",
-        "args": ["-y", "@drawio/mcp"]
-      }
-    }
-  }
+  "// MCP servers are defined in .vscode/mcp.json (single source of truth)": "",
+  "chat.mcp.enabled": true,
+  "chat.mcp.discovery.enabled": true,
+  "chat.agent.enabled": true
 }
