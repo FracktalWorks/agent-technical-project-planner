@@ -41,7 +41,26 @@ Scripts live in `.github/skills/technical_project_planning/scripts/`. Read
 | `search_papers.py` | Academic search across **Semantic Scholar, CrossRef, arXiv, OpenAlex, Europe PMC, DBLP, Hugging Face Papers** (no key) and **Google Scholar, CORE** (key). `--source all` queries everything; key-gated sources skip gracefully. |
 | `fetch_paper.py` | Download open-access papers (Unpaywall/arXiv). |
 | `pdf_to_markdown.py` | Convert paper PDFs to readable markdown. |
-| `generate_project_plan.py` | Generate all deliverables: `--mode feasibility` / `prd` / `wbs` / `gantt` / `risks` / `references` / `compile`. |
+| `generate_project_plan.py` | Generate all deliverables: `--mode feasibility` / `prd` / `wbs` / `gantt` / `risks` / `references` / `plan` / `compile`. |
+| `export_drawio_to_png.py` | Export `.drawio` diagrams to PNG/SVG (headless fallback to the draw.io MCP). |
+
+## Diagrams (draw.io MCP)
+
+Produce **proper draw.io diagrams** — system architecture, block diagrams,
+data-flow / interface diagrams — using the **draw.io MCP server**, then export
+them to PNG and embed them in deliverables. draw.io is the default for
+architecture diagrams; use Mermaid only for quick inline diagrams (sequence,
+simple flow, Gantt).
+
+**Before producing any diagram, confirm the `drawio` MCP tools are available. If
+they are not, STOP and prompt the user to set it up** — point them to
+`.github/MCP_SETUP.md` (Claude Code: `claude mcp add drawio -- npx -y @drawio/mcp`;
+VS Code/Copilot: start the `drawio` server from `.vscode/mcp.json`). Don't
+silently skip the diagram or downgrade quality without telling the user.
+
+- Save editable sources to `outputs/<slug>/diagrams/*.drawio`.
+- Export images to `outputs/<slug>/images/*.png` (via the MCP, or
+  `export_drawio_to_png.py` as a fallback) and embed them with `![...](...)`.
 
 ## Platform Tools (injected by CommandCenter)
 
@@ -92,6 +111,9 @@ Everything for a project lives under `outputs/{project-slug}/`:
 3. **Run scripts for deterministic work** (search, generation, compilation);
    reserve your judgment for synthesis, architecture, and trade-offs.
 4. **Replace all `<!-- COPILOT -->` placeholders** before delivering.
-5. **Raise errors explicitly** — never silently return partial results.
-6. One project per `outputs/{slug}/` subfolder; multiple deliverables for the
+5. **Diagrams via draw.io MCP.** For architecture/system/interface diagrams, use
+   the draw.io MCP (prompt the user to set it up if missing). Save `.drawio`
+   sources, export PNGs, and embed them. Reserve Mermaid for quick inline diagrams.
+6. **Raise errors explicitly** — never silently return partial results.
+7. One project per `outputs/{slug}/` subfolder; multiple deliverables for the
    same project share that folder.

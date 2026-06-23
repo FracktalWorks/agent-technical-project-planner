@@ -210,6 +210,31 @@ async def generate_plan(mode: str, project_name: str, output: str,
     return await _run(args)
 
 
+async def export_diagrams(input_dir: str = "", output_dir: str = "",
+                          input_file: str = "", output_file: str = "",
+                          fmt: str = "png") -> str:
+    """Export draw.io diagrams (.drawio) to PNG/SVG/PDF for embedding in deliverables.
+
+    Prefer authoring and exporting diagrams via the **draw.io MCP** (see
+    .github/MCP_SETUP.md). Use this headless fallback to batch-render .drawio
+    files the agent has saved.
+
+    input_dir / output_dir: render every .drawio in a folder, e.g.
+        input_dir='outputs/<slug>/diagrams', output_dir='outputs/<slug>/images'.
+    input_file / output_file: render a single diagram.
+    fmt: png (default), svg, or pdf.
+    """
+    args = [sys.executable, _script("export_drawio_to_png.py"), "--format", fmt]
+    if input_file and output_file:
+        args += ["--input", input_file, "--output", output_file]
+    elif input_dir and output_dir:
+        args += ["--input-dir", input_dir, "--output-dir", output_dir]
+    else:
+        raise RuntimeError(
+            "Provide either input_file+output_file or input_dir+output_dir.")
+    return await _run(args)
+
+
 # ── LiteLLM provider (CommandCenter mode) ────────────────────────────────────
 
 def _llm_provider() -> dict[str, Any]:
@@ -238,6 +263,7 @@ def build_agent() -> "GitHubCopilotAgent":
             fetch_papers,
             pdf_to_markdown,
             generate_plan,
+            export_diagrams,
         ],
         default_options={
             "model": "tier-balanced",

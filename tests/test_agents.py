@@ -61,6 +61,7 @@ def test_agent_has_tools():
     "fetch_paper.py",
     "pdf_to_markdown.py",
     "generate_project_plan.py",
+    "export_drawio_to_png.py",
 ])
 def test_scripts_help_works(script):
     """Every skill script must exist and respond to --help."""
@@ -78,6 +79,15 @@ def test_generator_modes_present():
     for mode in ("feasibility", "prd", "wbs", "gantt", "risks",
                  "references", "plan", "compile"):
         assert mode in r.stdout, f"mode '{mode}' missing from generator CLI"
+
+
+def test_drawio_mcp_configured():
+    """Both Claude Code and VS Code must ship a valid drawio MCP config."""
+    claude = json.loads((REPO / ".mcp.json").read_text(encoding="utf-8"))
+    assert "drawio" in claude.get("mcpServers", {})
+    vscode = json.loads((REPO / ".vscode" / "mcp.json").read_text(encoding="utf-8"))
+    assert "drawio" in vscode.get("servers", {})
+    assert (REPO / ".github" / "MCP_SETUP.md").exists()
 
 
 def test_paper_sources_present():

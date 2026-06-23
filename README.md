@@ -99,10 +99,14 @@ technical-project-planner/
 ├── .github/
 │   ├── agents/                     # VS Code Copilot Chat agent definition
 │   ├── prompts/system.md           # Runtime system prompt (CommandCenter)
+│   ├── MCP_SETUP.md                # draw.io MCP setup (Claude Code / VS Code / Copilot)
 │   └── skills/
 │       └── technical_project_planning/
 │           ├── SKILL.md            # Skill instructions (source of truth)
 │           └── scripts/            # All execution scripts
+├── .mcp.json                       # draw.io MCP config (Claude Code)
+├── .vscode/mcp.json                # draw.io MCP config (VS Code / Copilot)
+├── CLAUDE.md                       # Claude Code entry point
 ├── directives/                     # Legacy SOP (points to SKILL.md)
 ├── agent-data/                     # Reference assets (see INDEX.md)
 ├── inputs/                         # User-provided files (per project)
@@ -120,6 +124,20 @@ technical-project-planner/
 
 See [SKILL.md](.github/skills/technical_project_planning/SKILL.md) for the full
 script reference.
+
+## Diagrams (draw.io MCP)
+
+The agent draws **proper draw.io diagrams** (system architecture, block, and
+data-flow diagrams) via the **draw.io MCP server** and embeds the exported PNGs
+in deliverables. It needs **Node.js 18+** (`npx`). Set it up once:
+
+- **Claude Code** — `.mcp.json` ships in the repo; approve the `drawio` server on
+  first run, or `claude mcp add drawio -- npx -y @drawio/mcp`.
+- **VS Code / Copilot** — `.vscode/mcp.json` ships in the repo; start the `drawio`
+  server when prompted and install the recommended draw.io extension.
+
+When you open the agent it will **prompt you to set up the draw.io MCP** if it's
+missing. Full steps: [.github/MCP_SETUP.md](.github/MCP_SETUP.md).
 
 ## API Keys
 

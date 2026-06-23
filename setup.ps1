@@ -67,15 +67,26 @@ if (-not (Test-Path ".tmp")) {
     Write-Host "âœ“ Created .tmp directory" -ForegroundColor Green
 }
 
+# Check Node.js / npx for the draw.io MCP (diagrams)
+Write-Host ""
+$nodeVersion = node --version 2>&1
+if ($LASTEXITCODE -eq 0) {
+    Write-Host "âœ“ Found Node $nodeVersion - draw.io MCP can run via 'npx -y @drawio/mcp'" -ForegroundColor Green
+} else {
+    Write-Host "! Node.js not found - needed for the draw.io diagram MCP." -ForegroundColor Yellow
+    Write-Host "  Install Node 18+ from https://nodejs.org/ then see .github/MCP_SETUP.md" -ForegroundColor Yellow
+}
+
 Write-Host ""
 Write-Host "============================================" -ForegroundColor Cyan
 Write-Host "âœ“ SETUP COMPLETE!" -ForegroundColor Green
 Write-Host "============================================" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "Next steps:" -ForegroundColor White
-Write-Host "  1. Edit .env with your API keys (if any required)" -ForegroundColor White
-Write-Host "  2. Open this folder in VS Code" -ForegroundColor White
-Write-Host "  3. Select 'Technical Project Planner' from Copilot Chat agent dropdown" -ForegroundColor White
+Write-Host "  1. Edit .env with your API keys (all optional)" -ForegroundColor White
+Write-Host "  2. Open this folder in VS Code (or Claude Code)" -ForegroundColor White
+Write-Host "  3. Set up the draw.io MCP for diagrams - see .github/MCP_SETUP.md" -ForegroundColor White
+Write-Host "  4. Select 'Technical Project Planner' from the Copilot Chat agent dropdown" -ForegroundColor White
 Write-Host ""
 Write-Host "To activate the environment manually:" -ForegroundColor Gray
 Write-Host "  .\.venv\Scripts\Activate.ps1" -ForegroundColor Gray

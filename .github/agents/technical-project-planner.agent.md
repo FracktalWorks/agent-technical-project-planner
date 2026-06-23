@@ -55,6 +55,17 @@ Ask which deliverable the user wants if it is not clear.
 4. Generate the deliverable with `generate_project_plan.py`, then **replace every
    `<!-- COPILOT -->` placeholder** with real, research-grounded content.
 
+## Diagrams (draw.io MCP)
+
+Draw architecture / block / data-flow diagrams with the **draw.io MCP**
+(configured in `.vscode/mcp.json` as `drawio` → `npx -y @drawio/mcp`). **At the
+start of a session, if the `drawio` MCP server isn't running, prompt the user to
+start it** (Command Palette → "MCP: List Servers") or install the draw.io
+extension — full steps in [`.github/MCP_SETUP.md`](../MCP_SETUP.md). Save
+`.drawio` sources to `outputs/<slug>/diagrams/`, export PNGs to
+`outputs/<slug>/images/`, and embed them. Use Mermaid only for quick inline
+diagrams.
+
 ## Skills
 
 - **technical_project_planning** (`.github/skills/technical_project_planning/SKILL.md`)

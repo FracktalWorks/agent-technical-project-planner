@@ -27,5 +27,14 @@
     "**/.tmp": true,
     "**/__pycache__": true,
     "**/.venv": true
+  },
+  "mcp": {
+    "servers": {
+      "drawio": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@drawio/mcp"]
+      }
+    }
   }
 }

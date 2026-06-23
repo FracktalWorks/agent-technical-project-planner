@@ -57,15 +57,25 @@ fi
 mkdir -p .tmp
 echo "✓ Created .tmp directory"
 
+# Check Node.js / npx for the draw.io MCP (diagrams)
+echo ""
+if command -v node &> /dev/null; then
+    echo "✓ Found Node $(node --version) — draw.io MCP can run via 'npx -y @drawio/mcp'"
+else
+    echo "⚠ Node.js not found — needed for the draw.io diagram MCP."
+    echo "  Install Node 18+ from https://nodejs.org/ then see .github/MCP_SETUP.md"
+fi
+
 echo ""
 echo "============================================"
 echo "✓ SETUP COMPLETE!"
 echo "============================================"
 echo ""
 echo "Next steps:"
-echo "  1. Edit .env with your API keys (if any required)"
-echo "  2. Open this folder in VS Code"
-echo "  3. Select 'Technical Project Planner' from Copilot Chat agent dropdown"
+echo "  1. Edit .env with your API keys (all optional)"
+echo "  2. Open this folder in VS Code (or Claude Code)"
+echo "  3. Set up the draw.io MCP for diagrams — see .github/MCP_SETUP.md"
+echo "  4. Select 'Technical Project Planner' from the Copilot Chat agent dropdown"
 echo ""
 echo "To activate the environment manually:"
 echo "  source .venv/bin/activate"

@@ -47,6 +47,7 @@ All three are research-backed — always run the research phase first.
 | `fetch_paper.py` | Download open-access papers |
 | `pdf_to_markdown.py` | Convert paper PDFs to markdown |
 | `generate_project_plan.py` | Generate every deliverable mode |
+| `export_drawio_to_png.py` | Export `.drawio` diagrams to PNG/SVG (draw.io MCP fallback) |
 
 ### Academic sources
 
@@ -55,6 +56,15 @@ Face Papers. Key: Google Scholar (`SERPAPI_API_KEY`), CORE (`CORE_API_KEY`).
 Use `search_papers.py --source all` (key-gated sources skip gracefully) or
 combine specific ones, e.g. `--source openalex,dblp,huggingface`.
 
+## Diagrams (draw.io MCP)
+
+Architecture, block, and data-flow diagrams are drawn with the **draw.io MCP**
+(`@drawio/mcp`), saved as `.drawio` under `outputs/<slug>/diagrams/`, exported to
+PNG in `outputs/<slug>/images/`, and embedded in deliverables. Setup for Claude
+Code / VS Code / Copilot is in [`.github/MCP_SETUP.md`](.github/MCP_SETUP.md);
+**prompt the user to configure the MCP if it isn't available.** Mermaid is kept
+for quick inline diagrams only.
+
 ## File Organization
 
 - `.github/skills/` — skill instructions + scripts
@@ -62,7 +72,8 @@ combine specific ones, e.g. `--source openalex,dblp,huggingface`.
 - `agent-data/` — reference data (see `agent-data/INDEX.md`)
 - `inputs/` — user-provided files (one subfolder per project)
 - `outputs/{project-slug}/` — deliverables + synthesized research; raw search
-  JSON in `outputs/{project-slug}/research/`
+  JSON in `outputs/{project-slug}/research/`; draw.io sources in `diagrams/`,
+  exported images in `images/`
 - `.tmp/` — regenerable caches only (`search_cache/`, `web_cache/`)
 
 ## Operating Principles

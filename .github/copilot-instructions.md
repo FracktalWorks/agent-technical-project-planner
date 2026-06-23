@@ -12,3 +12,6 @@ engineering plans, and (3) detailed project plans (WBS, Gantt, risk register).
 - Always research prior art / SOTA first (`search_papers.py`, `web_research.py`),
   then generate the deliverable with `generate_project_plan.py`.
 - Write all deliverables to `outputs/{project-slug}/`; never fabricate citations.
+- Draw architecture diagrams with the **draw.io MCP** (`.vscode/mcp.json`); if the
+  `drawio` server isn't running, prompt the user to set it up — see
+  [`.github/MCP_SETUP.md`](MCP_SETUP.md). Save `.drawio` sources + embed PNGs.

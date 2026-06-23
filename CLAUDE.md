@@ -9,6 +9,23 @@ CommandCenter do. The agent definition lives in `.github/` — read these first:
 - **`.github/agents/technical-project-planner.agent.md`** — the agent persona.
 - **`AGENTS.md`** — full orientation.
 
+## ⚙️ First — draw.io MCP for diagrams
+
+This agent produces **proper draw.io diagrams** (architecture, block, data-flow)
+via the **draw.io MCP server**, then exports them to PNG and embeds them.
+
+**At the start of a session, before producing any diagram, confirm the `drawio`
+MCP is available** (`claude mcp list` should show `drawio`). If it is NOT
+available, **prompt the user to set it up** — point them to
+[`.github/MCP_SETUP.md`](.github/MCP_SETUP.md) and offer the one-liner
+`claude mcp add drawio -- npx -y @drawio/mcp` (needs Node 18+). Do not silently
+skip diagrams or fall back to a lower-quality method without telling the user.
+
+- Editable diagram sources → `outputs/<slug>/diagrams/*.drawio`
+- Exported images → `outputs/<slug>/images/*.png`
+- Headless fallback: `export_drawio_to_png.py` (draw.io desktop CLI, else
+  best-effort web export). The MCP is the preferred path.
+
 ## What this agent does
 
 Research-backed technical planning for hardware-software, systems engineering
@@ -42,6 +59,9 @@ projects. Produces **three deliverables** — ask which one the user wants:
 
 - Always research before asserting — never fabricate SOTA results, numbers,
   standards, or citations. Flag paywalled/missing sources.
+- For architecture/system diagrams, use the **draw.io MCP** (prompt the user to
+  set it up if missing — see above). Save `.drawio` sources and embed exported
+  PNGs. Use Mermaid only for quick inline diagrams (sequence, simple flow).
 - Write all deliverables to `outputs/{project-slug}/`.
 - All API keys are optional (`.env`) — no-key sources and `WebSearch`/`WebFetch`
   work without credentials.

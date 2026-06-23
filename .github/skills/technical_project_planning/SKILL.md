@@ -44,7 +44,8 @@ by research across academic databases and the web.
 | `scripts/search_papers.py` | Academic search across 9 sources (see below) |
 | `scripts/fetch_paper.py` | Download open-access papers |
 | `scripts/pdf_to_markdown.py` | Convert paper PDFs to markdown |
-| `scripts/generate_project_plan.py` | Generate every deliverable (feasibility, prd, wbs, gantt, risks, references, compile) |
+| `scripts/generate_project_plan.py` | Generate every deliverable (feasibility, prd, wbs, gantt, risks, references, plan, compile) |
+| `scripts/export_drawio_to_png.py` | Export `.drawio` diagrams to PNG/SVG (fallback to the draw.io MCP) |
 
 ### Academic sources (`search_papers.py --source`)
 
@@ -108,6 +109,24 @@ python .github/skills/technical_project_planning/scripts/generate_project_plan.p
 
 After generating any document, **replace every `<!-- COPILOT: ... -->`
 placeholder** with real, research-grounded, project-specific content.
+
+## Diagrams (draw.io MCP)
+
+Produce proper draw.io diagrams (architecture, block, data-flow / interface)
+with the **draw.io MCP** — see [`../../MCP_SETUP.md`](../../MCP_SETUP.md). If the
+`drawio` MCP is not available, **prompt the user to set it up** before drawing.
+
+1. Author the diagram via the MCP and save the source to
+   `outputs/<slug>/diagrams/<name>.drawio`.
+2. Export to PNG (MCP, or the fallback script):
+   ```bash
+   python .github/skills/technical_project_planning/scripts/export_drawio_to_png.py \
+       --input-dir outputs/<slug>/diagrams --output-dir outputs/<slug>/images
+   ```
+3. Embed the PNG in the deliverable: `![System Architecture](images/<name>.png)`.
+
+Use draw.io for the main architecture diagrams; reserve Mermaid for quick inline
+diagrams (sequence, simple flow, Gantt).
 
 ## Required / Optional Environment Variables
 
