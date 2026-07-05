@@ -1,4 +1,4 @@
-# technical-project-planner — Brief
+# agent-technical-project-planner — Brief
 
 A technical project planning agent for hardware-software, multi-disciplinary
 systems engineering projects. Given a problem statement or set of requirements,

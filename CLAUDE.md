@@ -1,4 +1,4 @@
-# CLAUDE.md — Technical Project Planner
+# CLAUDE.md — Agent Technical Project Planner
 
 Claude Code orchestrates this agent the same way VS Code Copilot Chat and
 CommandCenter do. The agent definition lives in `.github/` — read these first:
@@ -6,7 +6,7 @@ CommandCenter do. The agent definition lives in `.github/` — read these first:
 - **`.github/prompts/system.md`** — your runtime system prompt (role + rules).
 - **`.github/skills/technical_project_planning/SKILL.md`** — the source of truth
   for scripts, flags, sources, and output paths. Read before running anything.
-- **`.github/agents/technical-project-planner.agent.md`** — the agent persona.
+- **`.github/agents/agent-technical-project-planner.agent.md`** — the agent persona.
 - **`AGENTS.md`** — full orientation.
 
 ## ⚙️ First — draw.io MCP for diagrams

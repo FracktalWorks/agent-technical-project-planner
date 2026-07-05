@@ -1,4 +1,4 @@
-"""CommandCenter CI gate for technical-project-planner."""
+"""CommandCenter CI gate for agent-technical-project-planner."""
 import json
 import subprocess
 import sys
@@ -39,7 +39,7 @@ def test_system_prompt_contains_skill_and_deliverables():
 
 def test_config_json_valid():
     cfg = json.loads((REPO / "config.json").read_text(encoding="utf-8"))
-    assert cfg["name"] == "technical-project-planner"
+    assert cfg["name"] == "agent-technical-project-planner"
     assert cfg["max_mutation_attempts"] == 1
     assert isinstance(cfg.get("tags"), list) and cfg["tags"]
 

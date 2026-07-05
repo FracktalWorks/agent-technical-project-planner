@@ -1,10 +1,10 @@
 #!/bin/bash
-# Technical Project Planner - Automated Setup Script
+# Agent Technical Project Planner - Automated Setup Script
 # Run this script to set up the agent environment from scratch
 # Usage: ./setup.sh
 
 echo "============================================"
-echo "Setting up: Technical Project Planner"
+echo "Setting up: Agent Technical Project Planner"
 echo "============================================"
 echo ""
 
@@ -75,7 +75,7 @@ echo "Next steps:"
 echo "  1. Edit .env with your API keys (all optional)"
 echo "  2. Open this folder in VS Code (or Claude Code)"
 echo "  3. Set up the draw.io MCP for diagrams — see .github/MCP_SETUP.md"
-echo "  4. Select 'Technical Project Planner' from the Copilot Chat agent dropdown"
+echo "  4. Select 'Agent Technical Project Planner' from the Copilot Chat agent dropdown"
 echo ""
 echo "To activate the environment manually:"
 echo "  source .venv/bin/activate"

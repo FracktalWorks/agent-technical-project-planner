@@ -47,7 +47,7 @@ Steps:
 3. **Use it in Copilot:** open Copilot Chat → switch the mode dropdown to
    **Agent** (MCP tools are only available in Agent mode, not Ask) → click the
    **Tools** (🛠) picker → ensure the **drawio** tools are checked.
-4. Pick the **Technical Project Planner** agent and ask for a diagram — Copilot
+4. Pick the **Agent Technical Project Planner** agent and ask for a diagram — Copilot
    will call the draw.io tools, save `.drawio` sources, and export PNGs.
 
 Verify the server is healthy any time via Command Palette → *MCP: List Servers* →

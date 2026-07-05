@@ -222,7 +222,7 @@ def build_pdf():
         leftMargin=2*cm, rightMargin=2*cm,
         topMargin=2*cm,  bottomMargin=2*cm,
         title="Galvo Optical Beam Steering — Stakeholder Project Plan",
-        author="Technical Project Planner",
+        author="Agent Technical Project Planner",
         subject="Dynamic Beam Steering Optical Communication Demonstrator",
     )
 

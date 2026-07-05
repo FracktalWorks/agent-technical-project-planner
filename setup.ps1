@@ -1,9 +1,9 @@
-# Technical Project Planner - Automated Setup Script
+# Agent Technical Project Planner - Automated Setup Script
 # Run this script to set up the agent environment from scratch
 # Usage: .\setup.ps1
 
 Write-Host "============================================" -ForegroundColor Cyan
-Write-Host "Setting up: Technical Project Planner" -ForegroundColor Cyan
+Write-Host "Setting up: Agent Technical Project Planner" -ForegroundColor Cyan
 Write-Host "============================================" -ForegroundColor Cyan
 Write-Host ""
 
@@ -86,7 +86,7 @@ Write-Host "Next steps:" -ForegroundColor White
 Write-Host "  1. Edit .env with your API keys (all optional)" -ForegroundColor White
 Write-Host "  2. Open this folder in VS Code (or Claude Code)" -ForegroundColor White
 Write-Host "  3. Set up the draw.io MCP for diagrams - see .github/MCP_SETUP.md" -ForegroundColor White
-Write-Host "  4. Select 'Technical Project Planner' from the Copilot Chat agent dropdown" -ForegroundColor White
+Write-Host "  4. Select 'Agent Technical Project Planner' from the Copilot Chat agent dropdown" -ForegroundColor White
 Write-Host ""
 Write-Host "To activate the environment manually:" -ForegroundColor Gray
 Write-Host "  .\.venv\Scripts\Activate.ps1" -ForegroundColor Gray

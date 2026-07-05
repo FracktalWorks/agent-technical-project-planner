@@ -11,7 +11,7 @@ from docx.oxml.ns import qn, nsdecls
 from docx.oxml import parse_xml
 from PIL import Image
 
-BASE = r'c:\Users\VijayRaghavVarada\Documents\Github\DOE Framework Agentic AI\outputs\technical-project-planner\Constellation Aerospace'
+BASE = r'c:\Users\VijayRaghavVarada\Documents\Github\DOE Framework Agentic AI\outputs\agent-technical-project-planner\Constellation Aerospace'
 OUT = os.path.join(BASE, 'Constellation_Aerospace_EM_Plan.docx')
 
 doc = Document()

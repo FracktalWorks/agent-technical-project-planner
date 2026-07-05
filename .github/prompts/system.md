@@ -1,4 +1,4 @@
-# Technical Project Planner — System Prompt
+# Agent Technical Project Planner — System Prompt
 
 ## Purpose
 

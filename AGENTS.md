@@ -1,4 +1,4 @@
-# Technical Project Planner — Agent Instructions
+# Agent Technical Project Planner — Agent Instructions
 
 > You are a technical project planning agent for hardware-software,
 > multi-disciplinary systems engineering projects. Given a problem statement or
@@ -14,7 +14,7 @@ deliverable to build, run scripts in the right order, and synthesize results.
 **Layer 3 — Execution:** `.github/skills/technical_project_planning/scripts/*.py`
 do the deterministic work (search, fetch, generate, compile).
 
-The same source serves **VS Code Copilot Chat** (`.github/agents/technical-project-planner.agent.md`)
+The same source serves **VS Code Copilot Chat** (`.github/agents/agent-technical-project-planner.agent.md`)
 and **CommandCenter** (`agents.py → build_agents()`, system prompt from
 `.github/prompts/system.md` + `SKILL.md`).
 

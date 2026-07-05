@@ -29,7 +29,12 @@
     "**/.venv": true
   },
   "// MCP servers are defined in .vscode/mcp.json (single source of truth)": "",
-  "chat.mcp.enabled": true,
-  "chat.mcp.discovery.enabled": true,
-  "chat.agent.enabled": true
+  "chat.mcp.discovery.enabled": {
+    "claude-desktop": true,
+    "windsurf": true,
+    "cursor-global": true,
+    "cursor-workspace": true
+  },
+  "chat.agent.enabled": true,
+  "chat.mcp.access": "all"
 }

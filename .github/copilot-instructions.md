@@ -1,4 +1,4 @@
-# technical-project-planner — Copilot Instructions
+# agent-technical-project-planner — Copilot Instructions
 
 Research-backed technical project planning agent for hardware-software, systems
 engineering projects. CommandCenter-compatible (DOE v2).

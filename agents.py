@@ -1,6 +1,6 @@
 """agent-technical-project-planner — MAF Agent definitions.
 
-Research-backed technical project planning agent for hardware-software,
+Agent Technical Project Planner for hardware-software,
 multi-disciplinary systems engineering projects.
 
 Exports:
@@ -250,9 +250,9 @@ def build_agent() -> "GitHubCopilotAgent":
     from copilot.types import PermissionHandler                     # type: ignore[import]
 
     return GitHubCopilotAgent(
-        name="technical-project-planner",
+        name="agent-technical-project-planner",
         description=(
-            "Research-backed technical project planning for hardware-software "
+            "Agent Technical Project Planner for hardware-software "
             "systems engineering. Produces feasibility reports, high-level PRD + "
             "systems engineering plans, and detailed project plans."
         ),
